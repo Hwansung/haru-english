@@ -4,6 +4,7 @@ import { state, save } from '../store.js';
 import { content, diagAudio, wordAudio } from '../content.js';
 import { buildQuiz } from '../logic.js';
 import { say, stopAudio, canRecognize, recognizeOnce, recognizeMessage } from '../audio.js';
+import { char } from '../tick.js';
 
 const BANDS = 5;
 const PER_BAND = 8;
@@ -50,6 +51,7 @@ export function diagView(root) {
     const doneParts = PARTS.filter((p) => draft[p]).length;
     render(root, html`
       <section class="panel">
+        <div class="duo">${char('jun-face-think', 84)}${char('tick-point-l', 84)}</div>
         <p class="eyebrow">시작 진단</p>
         <h1 class="panel__title">${doneParts ? '이어서 진단하기' : '지금 실력을 재 봅니다'}</h1>
         <p class="panel__sub">점수를 매기려는 시험이 아닙니다. 어디서 출발할지 정하고, 4주 뒤에 얼마나 늘었는지 비교하기 위한 기록입니다. 모르는 문제는 찍지 말고 '모르겠어요'를 누르세요.</p>
@@ -308,6 +310,7 @@ export function diagResultView(root) {
   render(root, html`
     <section class="panel">
       <p class="eyebrow">진단 결과 · ${r.date}</p>
+      <div class="duo">${char('jun-face-proud', 84)}${char('tick-jump', 84)}</div>
       <h1 class="panel__title">출발점이 정해졌습니다</h1>
       <div class="card">${resultCard(r, content.diag)}</div>
       <p class="panel__sub">말하기 대답은 주간 기록에 담깁니다. 주 1회 기록을 보내 주시면 시제와 문장 구조를 함께 살펴보고 다음 주 자료에 반영합니다.</p>

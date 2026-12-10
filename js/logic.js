@@ -339,6 +339,12 @@ export function attendance() {
   return { total, week, weekCount, streak };
 }
 
+// ---- 문법 만화 진도 ----
+export function grammarStatus() {
+  const next = content.comics.find((c) => !state.gram.done[c.id]) || null;
+  return { next, doneToday: !!dayRec().p.g, doneCount: Object.keys(state.gram.done).length, total: content.comics.length };
+}
+
 // ---- 오늘의 문장 진도 ----
 export function sentenceStatus() {
   const done = new Set(state.sent.done);

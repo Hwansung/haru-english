@@ -9,6 +9,8 @@ export const content = {
   sentences: [],
   sentById: new Map(),
   diag: null,
+  comics: [],
+  comicById: new Map(),
   audioChunks: new Set(),
 };
 
@@ -42,6 +44,14 @@ export async function loadContent() {
   content.sentById = new Map(content.sentences.map((s) => [s.id, s]));
 
   content.diag = await getJSON('data/diagnostic.json').catch(() => null);
+
+  const comics = await Promise.all(
+    (idx.comics || []).map((m) => getJSON(`data/comics/${m.id}.json`).then((c) => ({ ...c, artSet: new Set(m.art || []), hasAudio: !!m.audio })).catch(() => null)),
+  );
+  // 시제 갈래(c)가 먼저, 기초 문법 갈래(b)가 다음
+  const rank = (c) => (c.track === 'basic' ? 100 : 0) + c.unit;
+  content.comics = comics.filter(Boolean).map((c) => ({ ...c, label: `${c.track === 'basic' ? '기초' : '시제'} ${c.unit}장` })).sort((a, b) => rank(a) - rank(b));
+  content.comicById = new Map(content.comics.map((c) => [c.id, c]));
 }
 
 export const targetTotal = () => content.index?.target || 3000;
@@ -57,6 +67,15 @@ export function sentenceAudio(s) {
 }
 export function diagAudio(id) {
   return content.index?.audio?.diag ? `audio/d/${id}.mp3` : null;
+}
+
+const p2 = (n) => String(n).padStart(2, '0');
+// 만화 컷 그림(도착한 것만)과 대사 음성
+export function comicArt(c, i) {
+  return c.artSet.has(i + 1) ? `img/comic/${c.id}/${p2(i + 1)}.webp` : null;
+}
+export function comicAudio(c, pi, li) {
+  return c.hasAudio ? `audio/c/${c.id}-${pi + 1}-${li + 1}.mp3` : null;
 }
 
 // 예문의 {표시}를 떼거나 빈칸으로 바꾼다

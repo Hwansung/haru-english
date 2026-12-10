@@ -4,6 +4,7 @@ import { state, settings } from '../store.js';
 import { content, wordAudio, exampleAudio, plainEx, exParts } from '../content.js';
 import { stats, nextItem, applyGrid, answer, buildQuiz, finishWords, dayRec, attended } from '../logic.js';
 import { say, stopAudio, warm } from '../audio.js';
+import { char } from '../tick.js';
 
 const POS = {
   n: '명사', v: '동사', adj: '형용사', adv: '부사', prep: '전치사', conj: '접속사',
@@ -280,8 +281,10 @@ export function wordsRun(root, mode = 'all') {
       <section class="panel done">
         ${answered ? html`
           <div class="done__stamp ${first ? 'is-fresh' : ''}"><span class="stamp stamp--big">완료</span></div>
+          ${char('jun-face-happy', 88)}
           <h1 class="panel__title">오늘 단어 끝</h1>
           <p class="panel__sub">${answered}문제를 풀었고 ${rate}%를 맞혔습니다.${first ? ' 오늘 출석 도장을 찍었어요.' : ''}</p>` : html`
+          ${char('tick-face-sleepy', 96)}
           <h1 class="panel__title">지금 풀 문제가 없습니다</h1>
           <p class="panel__sub">오늘 분량을 모두 마쳤습니다. 내일 새 분량이 열립니다.</p>`}
         ${todays.length ? html`

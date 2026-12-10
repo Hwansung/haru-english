@@ -1,0 +1,137 @@
+{
+  "id": "c6",
+  "unit": 6,
+  "title": "이어진 일과 끝난 일",
+  "sub": "have + 세 번째 모양 · for / since",
+  "place": "뉴욕 사무소",
+  "hook": "\"5년 일했어요\"라고 했더니 퇴사한 사람이 됐다? 지금까지 이어진 일에는 다리를 놓자.",
+  "panels": [
+    {
+      "art": "햇살이 드는 뉴욕 사무소 입구. 창밖으로 높은 빌딩 숲이 보인다. 매니저 사라(40대 여성, 곱슬머리, 남색 정장)가 환하게 웃으며 손을 내밀고, 준은 가방을 멘 채 조금 긴장한 얼굴로 악수한다.",
+      "ph": "office|sarah|jun:front",
+      "cap": "뉴욕 사무소 첫날.",
+      "lines": [
+        { "who": "sarah", "en": "Welcome to New York, Jun! I'm Sarah.", "ko": "뉴욕에 온 걸 환영해요, 준! 저는 사라예요." },
+        { "who": "jun", "en": "Nice to meet you, Sarah.", "ko": "만나서 반갑습니다, 사라." }
+      ]
+    },
+    {
+      "art": "사라가 커피잔을 건네며 궁금한 표정으로 묻는다. 준은 잔을 받아 들고 눈동자를 위로 굴린다. 머리 위 생각 구름 속에 숫자 없는 달력 다섯 장이 나란히 떠 있다.",
+      "ph": "office|sarah|jun:face-think",
+      "lines": [
+        { "who": "sarah", "en": "You're from the Seoul office, right? How long *have* you *worked* there?", "ko": "서울 사무소에서 오셨죠? 거기서 얼마나 일하셨어요?" },
+        { "who": "jun", "ko": "(5년 일했지. 지나온 일이니까 -ed를 붙이면 되겠다!)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 자신 있게 대답하자 사라의 눈이 동그래지고 머리 위에 물음표가 뜬다. 사라는 안타깝다는 듯 한 손을 입가에 댄다. 준은 영문을 몰라 웃는 얼굴 그대로 굳어 있다.",
+      "ph": "office|jun:face-proud|sarah",
+      "lines": [
+        { "who": "jun", "en": "I worked there for five years.", "ko": "거기서 5년째 일하고 있어요… 라고 한 건데.", "bad": true },
+        { "who": "sarah", "en": "Oh, did you quit? Where do you work now?", "ko": "아, 그만두셨어요? 지금은 어디서 일하세요?" }
+      ]
+    },
+    {
+      "art": "준의 가방에 달린 노란 시계 장식이 덜컹거리더니 팔다리가 튀어나오며 로봇 틱으로 변신한다. 준은 식은땀을 흘리며 두 손을 내젓고, 사라는 뒤에서 고개를 갸웃한다.",
+      "ph": "office|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "jun", "ko": "(첫날부터 퇴사한 사람이 돼 버렸어…!)", "think": true },
+        { "who": "tick", "ko": "잠깐! worked라고만 하면 '이미 끝난 일'로 들려. 넌 아직 다니고 있잖아." }
+      ]
+    },
+    {
+      "art": "상상 속 풍경. 넓은 파란 강을 사이에 두고 왼쪽에는 안개 낀 작은 섬, 오른쪽에는 햇빛이 드는 넓은 땅이 있다. 섬 위에는 뚜껑이 꼭 닫힌 나무 상자가 놓여 있다. 틱이 지금 땅에 서서 강 건너 섬을 가리킨다.",
+      "ph": "idea|tick:point-l|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "강 건너가 '과거 섬', 여기가 '지금 땅'이야. 끝난 일은 섬에 남아 있어. 뚜껑 닫힌 상자, 기억나지?" }
+      ],
+      "after": { "type": "timeline", "kind": "past", "en": "I *worked* there for five years.", "ko": "거기서 5년 일했다. (지금은 아니다)" }
+    },
+    {
+      "art": "과거 섬에서 지금 땅까지 튼튼한 나무 다리가 한 칸씩 놓이고 있다. 틱이 안전모를 쓰고 망치를 들고 다리 위에 서 있고, 준은 다리 끝 지금 땅에서 놀란 눈으로 바라본다. 다리 위로 작은 준 인형이 섬에서부터 걸어오고 있다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "예전에 시작해서 지금도 이어진 일은 섬에서 지금 땅까지 다리를 놓아. 재료는 have와 동사의 세 번째 모양이야." },
+        { "who": "tick", "ko": "세 번째 모양은 worked, lived처럼 대개 -ed야. been, seen, done은 따로 외워 둬." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "누가"], ["have", "다리"], ["worked", "세 번째 모양"], ["there", "어디서"], ["for five years", "얼마 동안"]], "ko": "나는 거기서 5년째 일하고 있다" }
+    },
+    {
+      "art": "완성된 다리를 옆에서 본 모습. 틱이 긴 줄자를 다리 처음부터 끝까지 펼쳐 길이를 재고 있다. 다리가 시작되는 섬 쪽 끝에는 작은 깃발이 꽂혀 있고, 준이 깃발과 줄자를 번갈아 본다.",
+      "ph": "idea|tick:stand|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "말할 땐 I've, She's처럼 줄여." },
+        { "who": "tick", "ko": "다리 길이는 for로 말하고(얼마 동안), 다리가 시작된 곳은 since로 말해(언제부터)." }
+      ],
+      "after": { "type": "timeline", "kind": "bridge", "en": "She*'s lived* here *since* 2020.", "ko": "그녀는 2020년부터 (지금까지) 여기 살고 있다." }
+    },
+    {
+      "art": "과거 섬 한가운데에 숫자 없는 달력 한 장이 커다란 못으로 땅에 박혀 있다. 그 옆에서 놓다 만 다리가 뚝 끊겨 강물로 떨어지고, 준이 끊긴 다리 끝에서 허우적거린다. 틱이 가위표 팻말을 들고 있다.",
+      "ph": "idea|tick:face-wow|jun:face-worried",
+      "lines": [
+        { "who": "tick", "ko": "yesterday, last year, in 2020처럼 '끝난 때'가 나오면 다리를 못 놓아. 섬에 못 박힌 일이거든." },
+        { "who": "jun", "en": "I have met him yesterday.", "ko": "어제 그를 만났어요… 라고 하면 다리가 끊기는구나.", "bad": true },
+        { "who": "tick", "ko": "맞아. 그럴 땐 과거 모양만 써. I met him yesterday." }
+      ],
+      "after": { "type": "timeline", "kind": "past-vs-bridge", "en": "I *worked* there in 2020. / I*'ve worked* there since 2020.", "ko": "2020년에 거기서 일했다(끝남). / 2020년부터 거기서 일하고 있다(이어짐)." }
+    },
+    {
+      "art": "다시 뉴욕 사무소. 준이 한 손을 들어 사라를 멈춰 세우고 또박또박 다시 말한다. 사라는 그제야 알겠다는 듯 손뼉을 치며 웃는다. 준의 어깨 위에 작은 틱이 앉아 있다.",
+      "ph": "office|jun:wave|sarah|tick:stand",
+      "cap": "섬에서 지금 땅까지, 다리를 놓고.",
+      "lines": [
+        { "who": "jun", "en": "Sorry! I*'ve worked* there *for* five years.", "ko": "죄송해요! 거기서 5년째 일하고 있어요.", "fix": true },
+        { "who": "sarah", "en": "Oh, you still work there! Got it.", "ko": "아, 지금도 다니시는군요! 알겠어요." }
+      ]
+    },
+    {
+      "art": "사라가 큰 창문 너머 뉴욕의 빌딩 숲을 손으로 가리키며 묻는다. 준은 창밖을 보며 고개를 젓고 설레는 표정을 짓는다. 창밖으로 노란 택시들이 줄지어 지나간다.",
+      "ph": "office|sarah|jun:face-happy|tick:point-r",
+      "lines": [
+        { "who": "sarah", "en": "*Have* you ever *been* to New York before?", "ko": "전에 뉴욕에 와 본 적 있어요?" },
+        { "who": "jun", "en": "No, I*'ve* never *been* here. It's my first time.", "ko": "아니요, 한 번도 와 본 적 없어요. 처음이에요.", "fix": true },
+        { "who": "tick", "ko": "살면서 해 본 적 있는지도 다리로 물어. ever는 '한 번이라도', never는 '한 번도 안'이야." }
+      ]
+    },
+    {
+      "art": "사라가 사무실 안쪽 책상에 앉은 동료 마이크(30대 남성, 짧은 수염, 체크 셔츠)를 가리킨다. 마이크가 멀리서 손을 흔들고, 준도 반갑게 손을 흔들어 답한다.",
+      "ph": "office|sarah|jun:wave|mike",
+      "lines": [
+        { "who": "sarah", "en": "*Have* you *met* Mike yet?", "ko": "마이크는 벌써 만나 봤어요?" },
+        { "who": "jun", "en": "Yes, I*'ve* already *met* him. I *met* him yesterday.", "ko": "네, 벌써 만났어요. 어제 만났거든요.", "fix": true },
+        { "who": "tick", "ko": "already는 '벌써', 문장 끝의 yet은 '아직, 벌써'야. yesterday가 붙자 과거 모양으로 바꾼 것도 딱 좋았어." }
+      ]
+    },
+    {
+      "art": "해 질 무렵의 뉴욕 사무소 창가. 준과 틱이 나란히 서서 노을빛에 물든 강과 그 위에 놓인 커다란 다리를 내려다본다. 준은 뿌듯한 얼굴이고 틱은 한쪽 눈을 찡긋한다.",
+      "ph": "office|tick:face-wink|jun:face-proud",
+      "cap": "다음 장: 공손하게 부탁하고 제안하려면?",
+      "lines": [
+        { "who": "tick", "ko": "끝난 일은 섬에 두고, 지금까지 이어진 일은 다리로 잇는 거야." },
+        { "who": "jun", "ko": "휴, 다리 하나로 회사에 다시 들어갔네." }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "예전에 시작해 지금까지 이어진 일은 'have/has + 동사의 세 번째 모양'으로 말하고, 끝난 때가 나오면 과거 모양을 쓴다.",
+    "rows": [
+      { "en": "I*'ve worked* here *for* five years.", "ko": "나는 여기서 5년째 일하고 있다.", "note": "have + 세 번째 모양, for는 '얼마 동안'" },
+      { "en": "She*'s lived* in Seoul *since* 2020.", "ko": "그녀는 2020년부터 서울에 살고 있다.", "note": "He/She/It은 has(줄여서 's), since는 '언제부터'" },
+      { "en": "I *haven't finished* the report *yet*.", "ko": "나는 아직 보고서를 끝내지 못했다.", "note": "부정은 haven't / hasn't, 끝의 yet은 '아직'" },
+      { "en": "How long *have* you *worked* there?", "ko": "거기서 얼마나 일하셨어요?", "note": "질문은 have/has를 '누가' 앞으로 보낸다" },
+      { "en": "*Have* you *ever been* to New York?", "ko": "뉴욕에 가 본 적 있어요?", "note": "해 본 적을 물을 때는 ever, 없으면 I've never been there." },
+      { "en": "I*'ve already seen* it.", "ko": "나는 그것을 벌써 봤다.", "note": "already는 '벌써', have와 세 번째 모양 사이에" },
+      { "en": "I *met* him yesterday.", "ko": "나는 어제 그를 만났다.", "note": "yesterday, last year, in 2020 같은 끝난 때에는 과거 모양" }
+    ],
+    "tips": [
+      "말하기 전에 '지금도 그런가?'를 스스로 물어보세요. 지금도 그렇다면 have를 넣습니다.",
+      "세 번째 모양은 대개 과거 모양과 같습니다(worked, lived, met). been, seen, done처럼 다른 것만 따로 외우세요.",
+      "for 뒤에는 길이(five years, two weeks), since 뒤에는 시작한 때(2020, Monday)가 옵니다."
+    ]
+  },
+  "quiz": [
+    { "q": "'나는 여기서 3년째 살고 있다(지금도 산다)'를 바르게 쓴 것은?", "o": ["I lived here for three years.", "I've lived here for three years.", "I live here for three years."], "a": 1, "why": "예전에 시작해 지금까지 이어진 일이므로 have + 세 번째 모양(lived)을 씁니다." },
+    { "q": "빈칸에 알맞은 것은? I ___ him last week.", "o": ["have seen", "seen", "saw"], "a": 2, "why": "last week는 끝난 때이므로 다리를 놓지 못하고 과거 모양 saw를 씁니다." },
+    { "q": "'뉴욕에 가 본 적 있어요?'를 바르게 쓴 것은?", "o": ["Have you ever been to New York?", "Did you ever went to New York?", "Have you ever be to New York?"], "a": 0, "why": "해 본 적을 물을 때는 Have you ever + 세 번째 모양(been)으로 묻습니다." }
+  ]
+}

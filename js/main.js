@@ -8,6 +8,7 @@ import { wordsView, wordsRun } from './views/words.js';
 import { sentenceView, sentenceRun } from './views/sentence.js';
 import { diagView, diagResultView } from './views/diag.js';
 import { meView } from './views/me.js';
+import { grammarView, grammarRead, grammarSum } from './views/grammar.js';
 
 const view = document.getElementById('view');
 const tabs = document.getElementById('tabs');
@@ -16,12 +17,14 @@ const ICON = {
   home: '<path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/>',
   words: '<rect x="4.5" y="6" width="12" height="13" rx="2"/><path d="M8 3.5h9.5a2 2 0 0 1 2 2V16"/>',
   sentence: '<path d="M4 9v6"/><path d="M8 6v12"/><path d="M12 9.5v5"/><path d="M16 4.5v15"/><path d="M20 9v6"/>',
+  grammar: '<path d="M5 5.5h6a2 2 0 0 1 2 2V19a2 2 0 0 0-2-2H5z"/><path d="M19 5.5h-4a2 2 0 0 0-2 2V19a2 2 0 0 1 2-2h4z"/>',
   me: '<path d="M5 19V5"/><path d="M5 19h14"/><path d="M9 16v-4"/><path d="M13 16V8"/><path d="M17 16v-6"/>',
 };
 const TABS = [
   { key: 'home', href: '#/', label: '홈' },
   { key: 'words', href: '#/words', label: '단어' },
   { key: 'sentence', href: '#/sentence', label: '문장' },
+  { key: 'grammar', href: '#/grammar', label: '문법' },
   { key: 'me', href: '#/me', label: '기록' },
 ];
 
@@ -34,6 +37,9 @@ function match(path) {
   if (a === 'words') return { tab: 'words', draw: (el) => wordsView(el) };
   if (a === 'sentence' && b === 'run') return { tab: 'sentence', run: true, draw: (el) => sentenceRun(el, c) };
   if (a === 'sentence') return { tab: 'sentence', draw: (el) => sentenceView(el) };
+  if (a === 'grammar' && b === 'read') return { tab: 'grammar', run: true, draw: (el) => grammarRead(el, c) };
+  if (a === 'grammar' && b === 'sum') return { tab: 'grammar', run: true, draw: (el) => grammarSum(el, c) };
+  if (a === 'grammar') return { tab: 'grammar', draw: (el) => grammarView(el) };
   if (a === 'diag' && b === 'result') return { tab: 'me', run: true, draw: (el) => diagResultView(el) };
   if (a === 'diag') return { tab: 'me', run: true, draw: (el) => diagView(el) };
   if (a === 'me') return { tab: 'me', draw: (el) => meView(el) };

@@ -69,6 +69,7 @@ export function weeklyReport(days = 14) {
     sentences,
     sentenceProgress: `${state.sent.done.length}/${content.sentences.length}`,
     speak,
+    grammar: { done: Object.keys(state.gram.done), quiz: state.gram.quiz },
     diag,
   };
 }

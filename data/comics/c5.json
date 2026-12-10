@@ -1,0 +1,134 @@
+{
+  "id": "c5",
+  "unit": 5,
+  "title": "앞으로 할 일",
+  "sub": "will(I'll) · be going to",
+  "place": "뉴욕 택시와 호텔",
+  "hook": "'할게요'와 '하기로 했어요'는 다르다. 지금 막 정했는지, 이미 정해 뒀는지를 전구와 표로 구분하자.",
+  "panels": [
+    {
+      "art": "뉴욕 거리의 노란 택시 뒷좌석. 마이크(30대 남성, 곱슬머리, 파란 셔츠)가 창밖의 호텔 건물을 가리키고, 옆자리의 준은 여행 가방을 안고 창밖 고층 건물을 올려다보며 감탄한다.",
+      "ph": "taxi|mike|jun:face-happy",
+      "cap": "뉴욕 도착 날.",
+      "lines": [
+        { "who": "mike", "en": "Here we are, Jun. This is your hotel.", "ko": "다 왔어요, 준. 여기가 호텔이에요." },
+        { "who": "jun", "en": "Wow! Thank you, Mike.", "ko": "와! 고마워요, 마이크." }
+      ]
+    },
+    {
+      "art": "호텔 로비. 준의 재킷 주머니에서 휴대전화가 요란하게 울리며 진동 표시가 퍼진다. 준은 양손에 가방을 든 채 엉거주춤 서 있고, 마이크는 주머니를 가리키다가 고개를 갸웃한다.",
+      "ph": "hotel|jun:face-worried|mike",
+      "lines": [
+        { "who": "mike", "en": "Jun, your phone is ringing.", "ko": "준, 전화 와요." },
+        { "who": "jun", "en": "I am going to get it.", "ko": "제가 받을게요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Oh… was that your plan?", "ko": "어… 받기로 계획해 뒀어요?" }
+      ]
+    },
+    {
+      "art": "로비 소파 앞. 마이크가 수첩을 펴 들고 묻고, 준은 자신 없는 표정으로 뒷머리를 긁는다. 준의 머리 위 생각 구름에는 동그라미가 쳐진 달력 한 칸과 악수하는 두 손 아이콘이 또렷하게 떠 있다.",
+      "ph": "hotel|mike|jun:face-puzzled",
+      "lines": [
+        { "who": "mike", "en": "Do you have plans for tomorrow?", "ko": "내일 계획 있어요?" },
+        { "who": "jun", "en": "I will meet Sarah tomorrow… maybe?", "ko": "내일 세라를 만나기로 했어요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Maybe? So it's not decided yet?", "ko": "아마도요? 아직 안 정했어요?" }
+      ]
+    },
+    {
+      "art": "로비의 커다란 벽시계가 덜컹거리더니 시계 모양 로봇 틱이 튀어나와 준 앞에 착지한다. 한 손에는 빛나는 전구, 다른 손에는 기차표처럼 생긴 종이 표를 들고 있다. 준이 놀라 가방을 떨어뜨린다.",
+      "ph": "hotel|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "jun", "ko": "(세라랑은 지난주에 벌써 약속했는데…)", "think": true },
+        { "who": "tick", "ko": "잠깐! '지금 막 정한 일'과 '이미 정해 둔 일'이 서로 바뀌었어." }
+      ]
+    },
+    {
+      "art": "상상 공간. 울리는 전화기를 본 준의 머리 위에 커다란 전구가 번쩍 켜지며 빛줄기가 사방으로 퍼진다. 준은 눈을 크게 뜨고 전화기로 손을 뻗는다. 틱이 전구를 가리킨다.",
+      "ph": "idea|tick:point-r|jun:face-basic",
+      "lines": [
+        { "who": "tick", "ko": "지금 이 자리에서 막 정한 일은 전구야. 머리 위에 번쩍! 이럴 땐 will을 써." }
+      ],
+      "after": { "type": "timeline", "kind": "will", "en": "I *will* get it.", "ko": "내가 받을게. (지금 막 정함)" }
+    },
+    {
+      "art": "상상 공간. 준이 무거운 상자를 든 친구 인형에게 손을 내밀어 돕고, 다른 쪽에서는 새끼손가락을 걸어 약속한다. 두 장면 모두 준의 머리 위에 작은 전구가 켜져 있다. 틱이 전구를 닦으며 웃는다.",
+      "ph": "idea|tick:face-smile|jun:wave",
+      "lines": [
+        { "who": "tick", "ko": "약속하거나 '내가 해 줄게' 할 때도 전구야. 말할 때는 I will을 줄여서 I'll이라고 해." }
+      ],
+      "after": { "type": "formula", "slots": [["I'll", "내가 ~할게"], ["help", "돕다"], ["you", "너를"]], "ko": "내가 도와줄게" }
+    },
+    {
+      "art": "상상 속 기차역 매표소 앞. 준이 주머니에서 미리 사 둔 종이 표를 꺼내 자랑스럽게 들어 보인다. 표에는 글자 없이 체크 표시와 악수하는 손 그림만 있다. 틱이 역무원 모자를 쓰고 표에 구멍을 뚫는다.",
+      "ph": "idea|tick:point-l|jun:face-proud",
+      "lines": [
+        { "who": "tick", "ko": "전에 이미 정해 둔 계획은 사 둔 표야. 주머니에 표가 있으면 am, is, are 뒤에 going to를 써." }
+      ],
+      "after": { "type": "timeline", "kind": "plan", "en": "I *am going to* meet Sarah tomorrow.", "ko": "나는 내일 세라를 만날 거다. (이미 정해 둠)" }
+    },
+    {
+      "art": "틱이 커다란 귀 모양 나팔을 귀에 대고 듣는 시늉을 한다. 나팔 속으로 음표와 소리 물결이 빠르게 빨려 들어간다. 준은 한 손에 전구, 한 손에 표를 들고 번갈아 보며 고개를 끄덕인다.",
+      "ph": "idea|tick:face-wink|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "말할 때는 going to가 빨라져서 gonna로 들려. 들리면 '아, 표가 있구나' 하면 돼." },
+        { "who": "jun", "ko": "전화는 전구, 내일 회의는 표구나!" }
+      ]
+    },
+    {
+      "art": "다시 호텔 로비. 준의 주머니에서 전화가 또 울린다. 준의 머리 위에 작은 전구가 번쩍 켜지고, 준은 가방을 내려놓고 재빨리 전화기를 꺼낸다. 마이크가 웃으며 지켜본다.",
+      "ph": "hotel|jun:face-happy|mike",
+      "cap": "전화가 다시 울린다.",
+      "lines": [
+        { "who": "mike", "en": "Jun, your phone again!", "ko": "준, 또 전화 와요!" },
+        { "who": "jun", "en": "*I'll* get it!", "ko": "제가 받을게요!", "fix": true }
+      ]
+    },
+    {
+      "art": "준이 주머니에서 표를 꺼내 보이듯 자신 있게 손을 들어 대답한다. 어깨 위의 작은 틱이 종이 표를 흔든다. 마이크는 수첩에 체크 표시를 하며 고개를 끄덕인다.",
+      "ph": "hotel|mike|jun:face-proud|tick:stand",
+      "lines": [
+        { "who": "mike", "en": "So, what about tomorrow?", "ko": "그래서, 내일은요?" },
+        { "who": "jun", "en": "I *am going to* meet Sarah at ten.", "ko": "10시에 세라를 만날 거예요.", "fix": true },
+        { "who": "mike", "en": "Great, it's all set!", "ko": "좋아요, 다 정해졌네요!" }
+      ]
+    },
+    {
+      "art": "호텔 프런트 앞. 제복을 입은 호텔 직원이 짐수레를 밀고 와 준의 큰 여행 가방에 손을 뻗는다. 준은 미소 지으며 작은 가방 하나를 직접 어깨에 멘다. 두 사람 머리 위에 작은 전구가 하나씩 켜져 있다.",
+      "ph": "hotel|staff|jun:front",
+      "lines": [
+        { "who": "staff", "en": "*I'll* carry your bags, sir.", "ko": "짐은 제가 들어 드리겠습니다." },
+        { "who": "jun", "en": "Thank you! *I'll* take this one.", "ko": "고마워요! 이건 제가 들게요.", "fix": true }
+      ]
+    },
+    {
+      "art": "밤의 호텔 방. 창밖으로 뉴욕의 야경이 반짝인다. 준이 침대에 걸터앉아 하품하며 기지개를 켜고, 틱은 협탁 위에서 전구와 표를 나란히 내려놓는다. 따뜻한 스탠드 불빛.",
+      "ph": "hotel|tick:face-sleepy|jun:face-happy",
+      "cap": "다음 장: 지금까지 이어진 일은 어떻게 말할까?",
+      "lines": [
+        { "who": "tick", "ko": "막 정했으면 전구 will, 정해 뒀으면 표 going to. 이것만 기억해." },
+        { "who": "jun", "en": "Okay. I *won't* forget!", "ko": "알았어. 안 잊을게!", "fix": true }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "지금 막 정한 일·약속·해 주겠다는 말은 will(I'll), 전에 이미 정해 둔 계획은 am/is/are going to로 말한다.",
+    "rows": [
+      { "en": "*I'll* get it.", "ko": "내가 받을게.", "note": "지금 막 정한 일: will (말할 때는 I'll)" },
+      { "en": "*I'll* call you tomorrow.", "ko": "내일 전화할게.", "note": "약속, 해 주겠다는 말도 will" },
+      { "en": "I *won't* be late.", "ko": "늦지 않을게.", "note": "부정: will not을 줄여 won't" },
+      { "en": "*Will* you help me?", "ko": "도와줄래요?", "note": "질문: Will을 맨 앞으로" },
+      { "en": "I *am going to* meet Sarah tomorrow.", "ko": "나는 내일 세라를 만날 거다.", "note": "이미 정해 둔 계획: am/is/are going to" },
+      { "en": "I *am not going to* take a taxi.", "ko": "나는 택시를 타지 않을 거다.", "note": "부정: am/is/are 뒤에 not" },
+      { "en": "*Are* you *going to* meet Sarah?", "ko": "세라를 만날 건가요?", "note": "질문: am/is/are를 맨 앞으로" }
+    ],
+    "tips": [
+      "말하기 전에 스스로 물어보세요. '지금 막 정했나(전구), 전에 정해 뒀나(표)?'",
+      "will과 going to 뒤에는 항상 동사를 그대로 씁니다: I'll call, I am going to meet.",
+      "원어민은 going to를 gonna처럼 빠르게 말합니다. 들을 때만 알아 두고, 쓸 때는 going to로 쓰세요."
+    ]
+  },
+  "quiz": [
+    { "q": "전화가 울립니다. '내가 받을게'로 알맞은 것은?", "o": ["I am going to get it.", "I get it.", "I'll get it."], "a": 2, "why": "지금 이 자리에서 막 정한 일이므로 will(I'll)을 씁니다." },
+    { "q": "지난주에 이미 잡아 둔 내일 약속을 말할 때 알맞은 것은?", "o": ["I am going to meet Sarah tomorrow.", "I am meet Sarah tomorrow.", "I met Sarah tomorrow."], "a": 0, "why": "전에 정해 둔 계획이므로 am going to를 씁니다." },
+    { "q": "'늦지 않을게요'라고 약속할 때 알맞은 것은?", "o": ["I don't be late.", "I won't be late.", "I am not late."], "a": 1, "why": "앞으로의 일을 약속하는 말이므로 will의 부정인 won't를 씁니다." }
+  ]
+}

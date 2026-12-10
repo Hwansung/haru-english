@@ -2,7 +2,7 @@
 
 const DB_NAME = 'haru-english';
 const STORE = 'kv';
-const KEYS = ['meta', 'cards', 'log', 'days', 'sent', 'diag', 'speak'];
+const KEYS = ['meta', 'cards', 'log', 'days', 'sent', 'diag', 'speak', 'gram'];
 
 const defaults = () => ({
   meta: {
@@ -18,6 +18,7 @@ const defaults = () => ({
   sent: { done: [], att: {} },
   diag: [],
   speak: [],
+  gram: { done: {}, quiz: {} },   // 문법 만화: 읽은 장과 확인 문제 점수
 });
 
 export const state = defaults();
@@ -71,6 +72,8 @@ function mergeDefaults(loaded) {
   base.meta.settings = { ...defaults().meta.settings, ...(base.meta.settings || {}) };
   if (!base.sent.done) base.sent.done = [];
   if (!base.sent.att) base.sent.att = {};
+  if (!base.gram.done) base.gram.done = {};
+  if (!base.gram.quiz) base.gram.quiz = {};
   return base;
 }
 

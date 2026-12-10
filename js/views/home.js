@@ -1,8 +1,8 @@
 // 홈: 오늘의 표(조각 세 개), 이번 주 출석 도장, 단어 진행
 import { html, render, on, dayKey, prettyDate } from '../util.js';
 import { state, save, settings } from '../store.js';
-import { stats, attendance, sentenceStatus, dayRec } from '../logic.js';
-import { tickSVG } from '../tick.js';
+import { stats, attendance, sentenceStatus, grammarStatus, dayRec } from '../logic.js';
+import { char } from '../tick.js';
 import { nav } from '../nav.js';
 
 const DOW = ['월', '화', '수', '목', '금', '토', '일'];
@@ -20,8 +20,9 @@ export function weekRow(att) {
 
 function tickLine(att, today) {
   if (!att.total) return '안녕하세요, 틱이에요. 아래 표에서 하나만 골라 시작해 봐요.';
-  if (today.p.s && today.p.w) return '오늘 조각을 둘이나 끝냈어요. 내일 또 만나요.';
-  if (today.p.s || today.p.w) return '오늘 출석 도장을 찍었어요. 시간이 남으면 하나 더 해도 좋아요.';
+  const n = ['s', 'w', 'g'].filter((k) => today.p[k]).length;
+  if (n >= 2) return n === 3 ? '오늘 표를 전부 썼어요. 정말 대단해요.' : '오늘 조각을 둘이나 끝냈어요. 내일 또 만나요.';
+  if (n === 1) return '오늘 출석 도장을 찍었어요. 시간이 남으면 하나 더 해도 좋아요.';
   return '조각 하나만 해도 오늘 출석이에요.';
 }
 
@@ -32,6 +33,8 @@ export function homeView(root) {
   const ss = sentenceStatus();
   const today = dayRec(key);
   const s = settings();
+  const gs = grammarStatus();
+  const pieces = ['s', 'w', 'g'].filter((k) => today.p[k]).length;
   const needDiag = !state.diag.length && !state.meta.diagSkipped;
   const draft = state.meta.diagDraft;
 
@@ -96,9 +99,37 @@ export function homeView(root) {
           : html`<a class="btn btn--ghost" href="#/words">보기</a>`}
       </li>`;
 
+  const gramStub = today.p.g
+    ? html`
+      <li class="stub is-done">
+        <div class="stub__body">
+          <p class="stub__code">문법 · 오늘 완료</p>
+          <h3 class="stub__title">문법 만화</h3>
+          <a class="stub__link" href="#/grammar">${gs.next ? `다음은 ${gs.next.label} · 지도 보기` : '한 장 정리 다시 보기'}</a>
+        </div>
+        <span class="stamp" aria-hidden="true">완료</span>
+      </li>`
+    : gs.next ? html`
+      <li class="stub">
+        <div class="stub__body">
+          <p class="stub__code">문법 만화 · ${gs.next.label} · 약 10분</p>
+          <h3 class="stub__title">${gs.next.title}</h3>
+          <p class="stub__meta">${gs.next.sub}</p>
+        </div>
+        <a class="btn" href="#/grammar/read/${gs.next.id}">읽기</a>
+      </li>` : html`
+      <li class="stub">
+        <div class="stub__body">
+          <p class="stub__code">문법 만화 · ${gs.doneCount}/${gs.total}장 완료</p>
+          <h3 class="stub__title">한 장 정리 다시 보기</h3>
+          <p class="stub__meta">말로 대답하기 연습은 다음 업데이트에서 열립니다.</p>
+        </div>
+        <a class="btn btn--ghost" href="#/grammar">지도</a>
+      </li>`;
+
   render(root, html`
     <header class="hello">
-      ${tickSVG(76)}
+      ${char(pieces >= 2 ? 'tick-jump' : pieces === 1 ? 'tick-wave' : 'tick-stand', 84)}
       <div class="hello__text">
         <p class="hello__date">${prettyDate(key)}</p>
         <p class="bubble">${tickLine(att, today)}</p>
@@ -114,13 +145,7 @@ export function homeView(root) {
         <ul class="stubs">
           ${sentStub}
           ${wordStub}
-          <li class="stub is-locked">
-            <div class="stub__body">
-              <p class="stub__code">문법·말하기 · 약 10분</p>
-              <h3 class="stub__title">만화와 시간선, 문장으로 대답하기</h3>
-              <p class="stub__meta">다음 업데이트에서 열립니다.</p>
-            </div>
-          </li>
+          ${gramStub}
         </ul>
       </section>
 

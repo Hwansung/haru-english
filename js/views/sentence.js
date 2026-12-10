@@ -4,6 +4,7 @@ import { state, save, settings } from '../store.js';
 import { content, sentenceAudio } from '../content.js';
 import { sentenceStatus, markPiece, attended } from '../logic.js';
 import { say, stopAudio, canRecognize, recognizeOnce, recognizeMessage } from '../audio.js';
+import { char } from '../tick.js';
 
 const plain = (s) => s.en.replace(/[\[\]]/g, '');
 
@@ -122,7 +123,7 @@ export function sentenceRun(root, id) {
       <section class="panel">
         ${steps(0)}
         <p class="scene">${s.scene}</p>
-        <p class="speaker">${s.speaker}</p>
+        <div class="listener">${char('jun-listen', 128)}<p class="speaker">${s.speaker}</p></div>
         <div class="hidden-line" aria-hidden="true">
           ${toks.map((t) => html`<span style="width:${Math.max(2, t.word.length) * 0.62}em"></span>`)}
         </div>
@@ -277,6 +278,7 @@ export function sentenceRun(root, id) {
     render(root, html`
       <section class="panel done">
         <div class="done__stamp ${first ? 'is-fresh' : ''}"><span class="stamp stamp--big">완료</span></div>
+        ${char('jun-wave', 120)}
         <h1 class="panel__title">제${s.ep}편 완료</h1>
         <p class="panel__sub">${first ? (fresh ? '오늘 출석 도장을 찍었어요. ' : '') + '내일 다음 편이 열립니다.' : '다시 듣기를 마쳤습니다.'}</p>
         <p class="script en">${plain(s)}</p>

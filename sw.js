@@ -1,7 +1,7 @@
 // 오프라인 동작을 위한 서비스 워커.
 // 앱 파일과 학습 자료: 인터넷이 되면 새 것을 받고, 안 되면 저장해 둔 것을 쓴다.
 // 음성 파일: 한 번 받은 것은 저장해 두고 그대로 쓴다.
-const APP = 'haru-app-v1';
+const APP = 'haru-app-v2';
 const AUDIO = 'haru-audio-v1';
 
 const SHELL = [
@@ -28,6 +28,7 @@ const SHELL = [
   'js/views/sentence.js',
   'js/views/diag.js',
   'js/views/me.js',
+  'js/views/grammar.js',
   'data/index.json',
   'data/diagnostic.json',
 ];
@@ -42,6 +43,7 @@ self.addEventListener('install', (event) => {
       const files = [
         ...(idx.words || []).map((f) => `data/words/${f}`),
         ...(idx.sentences || []).map((f) => `data/sentences/${f}`),
+        ...(idx.comics || []).map((m) => `data/comics/${m.id}.json`),
       ];
       await Promise.all(files.map((f) => cache.add(f).catch(() => {})));
     } catch { /* 다음에 열 때 다시 받는다 */ }
@@ -89,7 +91,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.includes('/audio/')) {
+  if (url.pathname.includes('/audio/') || url.pathname.includes('/img/')) {
     event.respondWith(audioFirst(request));
     return;
   }

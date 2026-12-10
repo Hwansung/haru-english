@@ -1,0 +1,140 @@
+{
+  "id": "c7",
+  "unit": 7,
+  "title": "공손한 부탁과 제안",
+  "sub": "Could you…? · I'd like · Let's",
+  "place": "뉴욕 회의실과 식당",
+  "hook": "문법은 맞는데 왜 분위기가 싸해질까? 말에도 온도가 있다.",
+  "panels": [
+    {
+      "art": "뉴욕 사무소의 유리벽 회의실. 동료 마이크(30대 남성, 짧은 수염, 체크 셔츠)가 화면의 막대 그래프를 가리키며 빠르게 말한다. 입에서 말풍선 여러 개가 쏟아져 나온다. 준은 노트를 든 채 눈이 빙글빙글 돈다.",
+      "ph": "meeting|mike|jun:face-puzzled",
+      "cap": "출장 둘째 날, 회의실.",
+      "lines": [
+        { "who": "mike", "en": "So we'll move the launch to May, okay?", "ko": "그래서 출시를 5월로 옮길 거예요, 괜찮죠?" },
+        { "who": "jun", "ko": "(너무 빨라서 하나도 못 알아들었어.)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 무표정하게 손가락 하나를 들고 짧게 말한다. 마이크는 말을 멈추고 어색하게 굳고, 옆자리의 매니저 사라(40대 여성, 곱슬머리, 남색 정장)는 눈썹을 치켜올린다. 회의실 공기 속에 눈송이가 떠다닌다.",
+      "ph": "meeting|jun:front|mike|sarah",
+      "lines": [
+        { "who": "jun", "en": "Repeat.", "ko": "다시 말씀해 주세요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Uh… okay.", "ko": "어… 네." }
+      ]
+    },
+    {
+      "art": "저녁의 아늑한 뉴욕 식당. 촛불이 켜진 식탁에 준과 사라가 마주 앉아 있다. 앞치마를 두른 직원이 수첩을 들고 웃으며 다가온다. 준은 손을 번쩍 들고 당당하게 말한다.",
+      "ph": "restaurant|staff|jun:wave|sarah",
+      "cap": "그날 저녁, 식당.",
+      "lines": [
+        { "who": "staff", "en": "Hi! Are you ready to order?", "ko": "안녕하세요! 주문하시겠어요?" },
+        { "who": "jun", "en": "I want water. Give me the menu.", "ko": "물 주세요. 메뉴판 좀 주세요… 라고 한 건데.", "bad": true }
+      ]
+    },
+    {
+      "art": "직원의 웃음이 사라지고 표정이 딱딱하게 굳는다. 사라는 민망한 듯 물잔만 내려다본다. 식탁 위 노란 소금통이 덜컹거리더니 팔다리가 튀어나오며 로봇 틱으로 변신한다. 준이 깜짝 놀란다.",
+      "ph": "restaurant|staff|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "staff", "en": "…Sure.", "ko": "…네." },
+        { "who": "tick", "ko": "잠깐! 문법은 하나도 안 틀렸어. 말이 너무 세서 명령처럼 들린 거야." }
+      ]
+    },
+    {
+      "art": "상상 속 공간. 틱이 자기 키만 한 커다란 온도계를 세워 들고 있다. 온도계 눈금은 맨 아래 파란 칸에 머물러 있고 바닥에는 얼음이 얼어 있다. 준은 팔짱을 낀 채 덜덜 떨며 입김을 내뿜는다.",
+      "ph": "idea|tick:point-r|jun:face-worried",
+      "lines": [
+        { "who": "tick", "ko": "말에도 온도가 있어. 'Repeat.', 'Give me…'처럼 바로 시키는 말은 얼음장이야." },
+        { "who": "jun", "ko": "나는 '주세요'라고 한 건데, '내놔'로 들렸구나." }
+      ]
+    },
+    {
+      "art": "온도계 눈금이 파란 칸에서 노란 칸을 지나 따뜻한 주황 칸까지 올라간다. 바닥에는 한 걸음씩 뒤로 물러서는 발자국 세 개가 찍혀 있고, 준이 한 걸음 물러서서 공손히 손을 모은다. 바닥의 얼음이 녹아 꽃이 핀다.",
+      "ph": "idea|tick:point-l|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "시키지 말고 물어봐. 그러면 온도가 올라가. Can you…?는 미지근, Could you…? / Would you…?는 따뜻해." },
+        { "who": "tick", "ko": "여기서 could, would는 끝난 일이 아니야. 한 걸음 물러서서 묻는 공손한 말이야." }
+      ],
+      "after": { "type": "formula", "slots": [["Could you", "~해 주시겠어요"], ["send me", "보내다"], ["the file?", "무엇을"]], "ko": "파일 좀 보내 주시겠어요?" }
+    },
+    {
+      "art": "화면이 둘로 나뉜다. 왼쪽에는 발을 구르며 손을 내미는 떼쟁이 아이 모습의 준과 파란 온도계, 오른쪽에는 단정하게 손을 든 어른 준과 주황 온도계. 틱이 가운데에서 오른쪽을 향해 엄지를 든다.",
+      "ph": "idea|tick:face-smile|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "I want는 아이가 조르는 말처럼 들려. 어른은 I'd like라고 해. I would like를 줄인 말이야." },
+        { "who": "tick", "ko": "please는 문장 맨 끝에 붙이면 제일 자연스러워." }
+      ],
+      "after": { "type": "formula", "slots": [["I'd like", "~을 원해요"], ["some water,", "무엇을"], ["please.", "부탁해요"]], "ko": "물 좀 주세요." }
+    },
+    {
+      "art": "커다란 문 앞에 선 준이 문을 벌컥 열지 않고 조심스럽게 두드린다. 문 위에는 물음표 모양 초인종이 달려 있다. 틱이 문 옆에서 따뜻한 주황 칸에 멈춘 온도계를 들고 고개를 끄덕인다.",
+      "ph": "idea|tick:stand|jun:side",
+      "lines": [
+        { "who": "tick", "ko": "내가 해도 되는지 물을 땐 you를 I로만 바꿔. Can I…?는 편하게, Could I…?는 더 공손하게." },
+        { "who": "jun", "ko": "문을 벌컥 열지 말고 먼저 두드리라는 거구나." }
+      ],
+      "after": { "type": "formula", "slots": [["Could I", "~해도 될까요"], ["see", "보다"], ["the menu?", "무엇을"]], "ko": "메뉴판 좀 볼 수 있을까요?" }
+    },
+    {
+      "art": "다시 식당. 준이 살짝 손을 들고 부드럽게 웃으며 직원에게 말한다. 직원의 얼굴이 다시 환해지며 메뉴판과 물병을 건넨다. 사라가 안심한 듯 미소 짓는다.",
+      "ph": "restaurant|jun:face-happy|staff|sarah",
+      "cap": "온도를 올려서, 다시.",
+      "lines": [
+        { "who": "jun", "en": "Excuse me. *I'd like* some water, please.", "ko": "저기요. 물 좀 주세요.", "fix": true },
+        { "who": "jun", "en": "And *could I* see the menu?", "ko": "그리고 메뉴판 좀 볼 수 있을까요?", "fix": true },
+        { "who": "staff", "en": "Of course! Here you go.", "ko": "그럼요! 여기 있습니다." }
+      ]
+    },
+    {
+      "art": "식사를 마친 식탁. 사라가 디저트 메뉴판을 펼쳐 준에게 내민다. 준은 눈을 반짝이며 치즈케이크 그림을 가리키고, 포크 두 개를 들어 보인다. 틱은 물잔 뒤에 숨어 엿본다.",
+      "ph": "restaurant|sarah|jun:face-happy|tick:face-wink",
+      "lines": [
+        { "who": "sarah", "en": "*Would you like* some dessert?", "ko": "디저트 좀 드실래요?" },
+        { "who": "jun", "en": "Yes, please. *How about* sharing the cheesecake?", "ko": "네, 좋아요. 치즈케이크를 나눠 먹는 건 어때요?", "fix": true },
+        { "who": "tick", "ko": "권할 땐 Would you like…?, 같이 하자고 할 땐 How about 뒤에 -ing를 붙여." }
+      ]
+    },
+    {
+      "art": "다음 날 회의실. 마이크가 또 빠르게 말하다가, 준이 미안한 표정으로 살짝 손을 들자 멈춘다. 마이크는 머리를 긁적이며 웃고, 사라는 흐뭇하게 고개를 끄덕인다. 회의실 공기 속 눈송이가 햇살로 바뀌어 있다.",
+      "ph": "meeting|jun:wave|mike|tick:stand",
+      "cap": "다음 날, 다시 회의실.",
+      "lines": [
+        { "who": "jun", "en": "Sorry, *could you* say that again?", "ko": "죄송한데, 다시 한번 말씀해 주시겠어요?", "fix": true },
+        { "who": "mike", "en": "Sure! Sorry, I talk too fast.", "ko": "그럼요! 미안해요, 제가 말이 너무 빠르죠." },
+        { "who": "tick", "ko": "더 천천히 듣고 싶으면 Sorry, could you speak more slowly? 라고 하면 돼." }
+      ]
+    },
+    {
+      "art": "출장 마지막 날 저녁, 불빛이 켜진 뉴욕 거리. 준, 사라, 마이크가 어깨동무를 하고 휴대전화로 함께 사진을 찍는다. 준의 여행 가방 위에 틱이 올라서서 두 팔을 번쩍 든다. 모두 활짝 웃는다.",
+      "ph": "street|mike|jun:face-proud|tick:wave",
+      "cap": "출장은 무사히 끝났다. 순서와 때, 그리고 따뜻한 한마디면 충분했다.",
+      "lines": [
+        { "who": "mike", "en": "*Shall we* take a picture?", "ko": "우리 사진 한 장 찍을까요?" },
+        { "who": "jun", "en": "Yes, *let's* do it! Thank you for everything.", "ko": "네, 찍어요! 모든 게 감사했어요.", "fix": true },
+        { "who": "tick", "ko": "Shall we…?는 '우리 ~할까?', Let's…는 '같이 하자'야. 준, 정말 잘 해냈어!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "시키는 말 대신 묻는 말로 바꾸면 공손해진다. 부탁은 Could you…?, 원하는 것은 I'd like…, 같이 하자는 말은 Let's…로 한다.",
+    "rows": [
+      { "en": "*Could you* send me the file?", "ko": "파일 좀 보내 주시겠어요?", "note": "부탁: Could you / Would you + 동사 (Can you는 편한 사이)" },
+      { "en": "*I'd like* some water, please.", "ko": "물 좀 주세요.", "note": "I want 대신 I'd like, please는 맨 끝에" },
+      { "en": "*Could I* see the menu?", "ko": "메뉴판 좀 볼 수 있을까요?", "note": "허락 구하기: Can I / Could I + 동사" },
+      { "en": "*Would you like* some coffee?", "ko": "커피 좀 드실래요?", "note": "상대에게 권할 때" },
+      { "en": "*Let's* take a break.", "ko": "잠깐 쉽시다.", "note": "같이 하자: Let's + 동사 (물을 땐 Shall we…?)" },
+      { "en": "*How about* having lunch together?", "ko": "같이 점심 먹는 건 어때요?", "note": "제안: How about + 동사-ing" },
+      { "en": "Sorry, *could you* say that again?", "ko": "죄송한데, 다시 말씀해 주시겠어요?", "note": "못 알아들었을 때. 더 천천히는 Could you speak more slowly?" }
+    ],
+    "tips": [
+      "Repeat. / Give me… 는 문법이 틀린 말이 아니라 너무 센 말입니다. 처음 만난 사람이나 일하는 자리에서는 묻는 말로 바꾸세요.",
+      "여기서 could, would는 끝난 일이 아니라 한 걸음 물러선 공손한 말입니다.",
+      "please는 문장 끝에 붙이는 것이 가장 무난합니다. Could you please send it?처럼 you 뒤에 넣어도 됩니다."
+    ]
+  },
+  "quiz": [
+    { "q": "식당에서 물을 부탁할 때 가장 공손한 말은?", "o": ["Give me water.", "I want water.", "I'd like some water, please."], "a": 2, "why": "I want나 명령하는 말은 너무 세게 들리므로 I'd like와 please를 씁니다." },
+    { "q": "회의에서 상대의 말을 못 알아들었을 때 알맞은 말은?", "o": ["Sorry, could you say that again?", "Repeat.", "Say again."], "a": 0, "why": "시키는 말이 아니라 Could you…?로 물어야 공손하게 들립니다." },
+    { "q": "빈칸에 알맞은 것은? How about ___ lunch together?", "o": ["have", "having", "to have"], "a": 1, "why": "How about 뒤에는 동사에 -ing를 붙인 모양이 옵니다." }
+  ]
+}
