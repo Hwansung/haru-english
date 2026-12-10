@@ -1,0 +1,88 @@
+{
+  "id": "c4",
+  "items": [
+    {
+      "who": "mike",
+      "q": "Hi, Jun! What are you doing?",
+      "qko": "안녕, 준! 지금 뭐 하고 있어요?",
+      "cue": "비행기를 기다리는 중이라고 대답하세요. (기다리다: wait for)",
+      "model": ["I am waiting for my flight.", "I'm waiting for my flight.", "I'm waiting for my flight right now.", "Right now I'm waiting for my flight."],
+      "need": [
+        { "re": "\\b(i am|i'm) (now |just |still )?waiting\\b", "tip": "지금 하는 중인 일은 am + -ing입니다: I am waiting …" },
+        { "re": "\\bwaiting for (my |the |a )?(flight|plane)\\b", "tip": "'무엇을' 기다리는지 붙이세요: waiting for my flight" }
+      ],
+      "wrong": ["I wait for my flight.", "I waiting for my flight.", "I am wait for my flight.", "Waiting."]
+    },
+    {
+      "who": "mike",
+      "q": "How do you usually get to work?",
+      "qko": "보통 회사에 어떻게 가요?",
+      "cue": "보통 지하철을 탄다고 대답하세요. (타다: take)",
+      "model": ["I usually take the subway.", "I take the subway.", "I take the subway every day.", "Usually I take the subway."],
+      "need": [
+        { "re": "\\bi (usually |always |often )?take\\b", "tip": "늘 하는 일은 동사 그대로 말합니다: I take …" },
+        { "re": "\\btake (the |a )?subway\\b", "tip": "'무엇을'은 동사 뒤에 붙입니다: take the subway" }
+      ],
+      "avoid": [
+        { "re": "\\btaking\\b", "tip": "-ing는 지금 하는 중일 때만 씁니다. 늘 하는 일은 동사 그대로: I usually take the subway." }
+      ],
+      "wrong": ["I am taking the subway.", "I'm usually taking the subway.", "I usually taking the subway.", "Subway."]
+    },
+    {
+      "who": "staff",
+      "q": "Do you want coffee?",
+      "qko": "커피 드릴까요?",
+      "cue": "네, 커피를 좋아한다고 대답하세요.",
+      "model": ["Yes, please. I like coffee.", "Yes, I like coffee.", "I like coffee."],
+      "need": [
+        { "re": "\\bi (really )?like (the )?coffee\\b", "tip": "마음 상태(like)는 -ing 없이 동사 그대로 말합니다: I like coffee." }
+      ],
+      "avoid": [
+        { "re": "\\bliking\\b", "tip": "like는 동작이 아니라 마음 상태라서 -ing를 붙이지 않습니다: I like coffee." }
+      ],
+      "wrong": ["I am liking coffee.", "I liking coffee.", "I'm like coffee.", "Yes."]
+    },
+    {
+      "who": "mike",
+      "q": "Does Emma work a lot?",
+      "qko": "에마는 일을 많이 해요?",
+      "cue": "네, 그녀는 매일 일한다고 대답하세요.",
+      "model": ["Yes, she works every day.", "She works every day.", "Emma works every day."],
+      "need": [
+        { "re": "\\b(she|emma) works\\b", "tip": "늘 하는 일이고 she이므로 동사에 꼬리 s를 붙입니다: She works …" },
+        { "re": "\\bevery ?day\\b", "tip": "늘 하는 일의 신호 말을 붙이세요: … every day" }
+      ],
+      "avoid": [
+        { "re": "\\bworking\\b|\\bis work\\b", "tip": "늘 하는 일은 -ing가 아니라 동사 + s입니다: She works every day." }
+      ],
+      "wrong": ["She work every day.", "She is work every day.", "She is working every day.", "Every day."]
+    },
+    {
+      "who": "mike",
+      "q": "What is Emma doing now?",
+      "qko": "에마는 지금 뭐 하고 있어요?",
+      "cue": "그녀는 지금 통화하는 중이라고 대답하세요. (통화하다: talk on the phone)",
+      "model": ["She is talking on the phone.", "She's talking on the phone right now.", "Emma is talking on the phone now.", "She is talking on the phone now."],
+      "need": [
+        { "re": "\\b(she is|she's|emma is|emma's) (now |still |just )?talking\\b", "tip": "she가 지금 하는 중인 일은 is + -ing입니다: She is talking …" },
+        { "re": "\\bon (the |her |a )?phone\\b", "tip": "'통화하다'는 talk on the phone입니다." }
+      ],
+      "wrong": ["She talks on the phone now.", "She talking on the phone.", "She is talk on the phone.", "She talk on the phone right now."]
+    },
+    {
+      "who": "mike",
+      "q": "Are you working at the airport?",
+      "qko": "공항에서 일하고 있는 거예요?",
+      "cue": "아니라고, 지금 일하는 중이 아니라고 대답하세요.",
+      "model": ["No, I'm not working now.", "I am not working right now.", "No, I am not working now.", "Right now I'm not working."],
+      "need": [
+        { "re": "\\b(i am|i'm) not working\\b", "tip": "지금 하는 중이 아니라면 am 뒤에 not, 그리고 -ing: I am not working." },
+        { "re": "\\bnow\\b", "tip": "'지금'을 붙이세요: … now / right now" }
+      ],
+      "avoid": [
+        { "re": "\\b(don't|do not|dont) work", "tip": "지금 하는 중인 일의 부정은 don't가 아니라 am not + -ing: I am not working now." }
+      ],
+      "wrong": ["I don't working now.", "I not working now.", "No, I don't work now.", "I am not work now.", "No."]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "c3",
+  "items": [
+    {
+      "who": "mike",
+      "q": "What did you do yesterday?",
+      "qko": "어제 뭐 했어요?",
+      "cue": "어제 은행에 갔다고 대답하세요.",
+      "model": ["I went to the bank yesterday.", "Yesterday I went to the bank.", "I went to the bank."],
+      "need": [
+        { "re": "\\bi went\\b", "tip": "끝난 일이니 go에 특별 도장을 찍으세요: I went …" },
+        { "re": "\\bwent to (the |a |my )?bank\\b", "tip": "'어디로'는 동사 뒤에 붙입니다: went to the bank" }
+      ],
+      "avoid": [
+        { "re": "\\b(goed|wented)\\b|\\bi go\\b|\\bdid went\\b", "tip": "go의 '끝' 도장은 went 하나입니다: I went to the bank." }
+      ],
+      "wrong": ["Yesterday I go to the bank.", "I go to the bank yesterday.", "I goed to the bank yesterday.", "Bank."]
+    },
+    {
+      "who": "mike",
+      "q": "Did you book the flight?",
+      "qko": "비행기 표 예약했어요?",
+      "cue": "어젯밤에 비행기 표를 예약했다고 대답하세요.",
+      "model": ["Yes, I booked the flight last night.", "I booked the flight last night.", "Last night I booked the flight.", "I booked it last night."],
+      "need": [
+        { "re": "\\bi booked\\b", "tip": "끝난 일이니 동사에 -ed 도장을 찍으세요: I booked …" },
+        { "re": "\\blast night\\b", "tip": "'끝난 때'를 붙여 보세요: … last night" }
+      ],
+      "avoid": [
+        { "re": "\\bi book\\b|\\bdid booked\\b", "tip": "last night은 끝난 때 신호입니다. 도장을 찍으세요: I booked the flight." }
+      ],
+      "wrong": ["I book the flight last night.", "Last night I book the flight.", "I am book the flight last night.", "Yes."]
+    },
+    {
+      "who": "mike",
+      "q": "Did you call the hotel?",
+      "qko": "호텔에 전화했어요?",
+      "cue": "아니라고, 호텔에 전화하지 않았다고 대답하세요.",
+      "model": ["No, I didn't call the hotel.", "I did not call the hotel.", "No, I didn't call them."],
+      "need": [
+        { "re": "\\bi (didn't|did not|didnt) call\\b", "tip": "끝난 일의 부정은 didn't + 동사 원래 모양입니다: I didn't call …" }
+      ],
+      "avoid": [
+        { "re": "\\bcalled\\b", "tip": "도장은 한 번만 찍습니다. didn't 뒤는 원래 모양: I didn't call the hotel." }
+      ],
+      "wrong": ["I didn't called the hotel.", "I no called the hotel.", "I don't call the hotel.", "I not call the hotel.", "No."]
+    },
+    {
+      "who": "mike",
+      "q": "What did you buy for the trip?",
+      "qko": "출장 가려고 뭘 샀어요?",
+      "cue": "이틀 전에 여행 가방을 샀다고 대답하세요. (여행 가방: suitcase)",
+      "model": ["I bought a suitcase two days ago.", "Two days ago I bought a suitcase.", "I bought a big suitcase two days ago."],
+      "need": [
+        { "re": "\\bi bought\\b", "tip": "끝난 일이니 buy에 특별 도장을 찍으세요: I bought …" },
+        { "re": "\\bbought (a |the |my |one |new |big )*(suitcase|suit case)\\b", "tip": "'무엇을'은 동사 뒤에 붙입니다: bought a suitcase" },
+        { "re": "\\b(2|two) days ago\\b", "tip": "'끝난 때'를 붙이세요: … two days ago" }
+      ],
+      "avoid": [
+        { "re": "\\b(buyed|boughted)\\b|\\bi buy\\b", "tip": "buy의 '끝' 도장은 bought입니다: I bought a suitcase." }
+      ],
+      "wrong": ["I buy a suitcase two days ago.", "I buyed a suitcase two days ago.", "Two days ago I buy a suitcase.", "Suitcase."]
+    },
+    {
+      "who": "mike",
+      "q": "I am so tired today.",
+      "qko": "저 오늘 너무 피곤해요.",
+      "cue": "마이크에게 어젯밤에 잘 잤는지 물어보세요.",
+      "model": ["Did you sleep well last night?", "Did you sleep well?", "Oh, did you sleep well last night?"],
+      "need": [
+        { "re": "\\bdid you sleep\\b", "tip": "끝난 일을 물을 땐 Did를 맨 앞에, 동사는 원래 모양: Did you sleep …?" }
+      ],
+      "avoid": [
+        { "re": "\\b(slept|sleeped)\\b|\\bdo you\\b", "tip": "Did가 도장을 들었으니 동사는 원래 모양입니다: Did you sleep well?" }
+      ],
+      "wrong": ["Did you slept well last night?", "You sleep well last night?", "Do you sleep well last night?", "You slept well?"]
+    },
+    {
+      "who": "mike",
+      "q": "I had a very busy weekend.",
+      "qko": "저는 주말에 아주 바빴어요.",
+      "cue": "마이크에게 지난 주말에 일했는지 물어보세요.",
+      "model": ["Did you work last weekend?", "Oh, did you work last weekend?", "Did you work last weekend, Mike?"],
+      "need": [
+        { "re": "\\bdid you work\\b", "tip": "Did를 맨 앞에 세우고 동사는 원래 모양으로: Did you work …?" },
+        { "re": "\\blast weekend\\b", "tip": "'끝난 때'를 맨 뒤에 붙이세요: … last weekend" }
+      ],
+      "avoid": [
+        { "re": "\\bworked\\b|\\bdo you\\b", "tip": "도장은 Did가 대신 듭니다. 동사는 원래 모양: Did you work last weekend?" }
+      ],
+      "wrong": ["Did you worked last weekend?", "Do you worked last weekend?", "You work last weekend?", "You worked last weekend?", "Do you work last weekend?"]
+    }
+  ]
+}

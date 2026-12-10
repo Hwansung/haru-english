@@ -109,6 +109,16 @@ export function homeView(root) {
         </div>
         <span class="stamp" aria-hidden="true">완료</span>
       </li>`
+    : gs.nextSpeak ? html`
+      <li class="stub">
+        <div class="stub__body">
+          <p class="stub__code">말로 대답하기 · ${gs.nextSpeak.label} · 약 5분</p>
+          <h3 class="stub__title">${gs.nextSpeak.title}</h3>
+          <p class="stub__meta">읽은 만화의 형태로 질문 여섯 개에 대답합니다.</p>
+          ${gs.next ? html`<a class="stub__link" href="#/grammar/read/${gs.next.id}">다음 만화 먼저 읽기</a>` : ''}
+        </div>
+        <a class="btn" href="#/grammar/speak/${gs.nextSpeak.id}">시작</a>
+      </li>`
     : gs.next ? html`
       <li class="stub">
         <div class="stub__body">
@@ -122,7 +132,7 @@ export function homeView(root) {
         <div class="stub__body">
           <p class="stub__code">문법 만화 · ${gs.doneCount}/${gs.total}장 완료</p>
           <h3 class="stub__title">한 장 정리 다시 보기</h3>
-          <p class="stub__meta">말로 대답하기 연습은 다음 업데이트에서 열립니다.</p>
+          <p class="stub__meta">만화와 말로 대답하기를 모두 마쳤습니다. 다시 해 보세요.</p>
         </div>
         <a class="btn btn--ghost" href="#/grammar">지도</a>
       </li>`;

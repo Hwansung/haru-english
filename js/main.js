@@ -9,6 +9,7 @@ import { sentenceView, sentenceRun } from './views/sentence.js';
 import { diagView, diagResultView } from './views/diag.js';
 import { meView } from './views/me.js';
 import { grammarView, grammarRead, grammarSum } from './views/grammar.js';
+import { speakView } from './views/speak.js';
 
 const view = document.getElementById('view');
 const tabs = document.getElementById('tabs');
@@ -38,6 +39,7 @@ function match(path) {
   if (a === 'sentence' && b === 'run') return { tab: 'sentence', run: true, draw: (el) => sentenceRun(el, c) };
   if (a === 'sentence') return { tab: 'sentence', draw: (el) => sentenceView(el) };
   if (a === 'grammar' && b === 'read') return { tab: 'grammar', run: true, draw: (el) => grammarRead(el, c) };
+  if (a === 'grammar' && b === 'speak') return { tab: 'grammar', run: true, draw: (el) => speakView(el, c) };
   if (a === 'grammar' && b === 'sum') return { tab: 'grammar', run: true, draw: (el) => grammarSum(el, c) };
   if (a === 'grammar') return { tab: 'grammar', draw: (el) => grammarView(el) };
   if (a === 'diag' && b === 'result') return { tab: 'me', run: true, draw: (el) => diagResultView(el) };

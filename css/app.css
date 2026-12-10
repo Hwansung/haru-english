@@ -989,6 +989,23 @@ button { cursor: pointer; }
 .runbar button.runbar__close { cursor: pointer; }
 .runbar button.runbar__close[aria-pressed="false"] { background: var(--sky-deep); }
 
+/* ---------- 말로 대답하기 ---------- */
+.talk .bub { max-width: 100%; }
+.cue { display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 8px; border: 2px dashed var(--ink); border-radius: 12px; background: var(--taxi-soft); }
+.cue p { font-size: 16px; font-weight: 600; line-height: 1.45; }
+.cue b { display: block; font-size: 12px; color: var(--ink-soft); }
+.heard.is-ok { border: 2px solid var(--ok); }
+.heard.is-miss { border: 2px solid var(--stamp); }
+.verdict { font-weight: 700; }
+.verdict--ok { color: var(--ok); }
+.verdict--miss { color: var(--stamp); }
+.tips { display: grid; gap: 6px; }
+.tips li { padding: 9px 12px; border-left: 4px solid var(--stamp); border-radius: 0 8px 8px 0; background: var(--card); font-size: 15px; }
+.model { display: grid; gap: 4px; padding: 12px 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--card); }
+.model__en { padding: 0; border: 0; background: none; font-size: 21px; font-weight: 600; line-height: 1.35; text-align: left; }
+.model__en::after { content: " \25B6"; font-family: var(--ui); font-size: 11px; color: var(--ink-soft); vertical-align: 2px; }
+.station .row { flex-wrap: wrap; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

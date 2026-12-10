@@ -167,6 +167,7 @@ export function grammarView(root) {
               <div class="row">
                 <a class="btn ${isNext ? '' : 'btn--ghost'}" href="#/grammar/read/${c.id}">${isDone ? '다시 읽기' : '만화 읽기'}</a>
                 <a class="btn btn--ghost" href="#/grammar/sum/${c.id}">한 장 정리</a>
+                ${content.speakById.has(c.id) ? html`<a class="btn btn--ghost" href="#/grammar/speak/${c.id}">말로 대답${state.gram.speak[c.id] ? ` ${state.gram.speak[c.id][0]}/${state.gram.speak[c.id][1]}` : ''}</a>` : ''}
               </div>
             </div>
             ${isDone ? html`<span class="stamp" aria-label="읽음">완료</span>` : ''}
@@ -190,6 +191,7 @@ export function grammarSum(root, id) {
     </div>
     <div class="panel">
       ${summaryCard(c)}
+      ${content.speakById.has(c.id) ? html`<a class="btn btn--wide" href="#/grammar/speak/${c.id}">말로 대답하기</a>` : ''}
       <a class="btn btn--wide btn--ghost" href="#/grammar/read/${c.id}">만화로 보기</a>
     </div>`);
 }
@@ -281,7 +283,8 @@ export function grammarRead(root, id) {
       <p class="panel__title">${c.label} 읽기 끝 · ${score} / ${answers.length}</p>
       <p class="panel__sub">${fresh ? '오늘 출석 도장을 찍었어요. ' : ''}${first && next ? `다음 정거장은 ${next.label} '${next.title}'입니다.` : '한 장 정리는 문법 지도에서 언제든 다시 볼 수 있어요.'}</p>
       <div class="stack">
-        <a class="btn btn--wide" href="#/">홈으로</a>
+        ${content.speakById.has(c.id) ? html`<a class="btn btn--wide" href="#/grammar/speak/${c.id}">배운 것 말로 대답하기</a>` : ''}
+        <a class="btn btn--wide ${content.speakById.has(c.id) ? 'btn--ghost' : ''}" href="#/">홈으로</a>
         <a class="btn btn--wide btn--ghost" href="#/grammar">문법 지도</a>
       </div>`);
     root.querySelector('[data-end]').scrollIntoView({ behavior: 'smooth', block: 'center' });

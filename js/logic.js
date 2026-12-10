@@ -342,7 +342,9 @@ export function attendance() {
 // ---- 문법 만화 진도 ----
 export function grammarStatus() {
   const next = content.comics.find((c) => !state.gram.done[c.id]) || null;
-  return { next, doneToday: !!dayRec().p.g, doneCount: Object.keys(state.gram.done).length, total: content.comics.length };
+  // 만화는 읽었지만 아직 말로 대답해 보지 않은 장
+  const nextSpeak = content.comics.find((c) => state.gram.done[c.id] && content.speakById.has(c.id) && !state.gram.speak[c.id]) || null;
+  return { next, nextSpeak, doneToday: !!dayRec().p.g, doneCount: Object.keys(state.gram.done).length, total: content.comics.length };
 }
 
 // ---- 오늘의 문장 진도 ----

@@ -1,0 +1,82 @@
+{
+  "id": "c7",
+  "items": [
+    {
+      "who": "staff",
+      "q": "Hi! What can I get for you?",
+      "qko": "안녕하세요! 뭘 드릴까요?",
+      "cue": "물을 달라고 공손하게 말하세요. (I want는 너무 센 말)",
+      "model": ["I'd like some water, please.", "I would like some water, please.", "I'd like a glass of water.", "Could I have some water, please?"],
+      "need": [
+        { "re": "\\b(i'd like|i would like|(could|can|may) i (please )?(have|get))\\b", "tip": "원하는 것은 I'd like로 말합니다: I'd like some water, please." },
+        { "re": "\\bwater\\b", "tip": "무엇을 원하는지 붙이세요: I'd like some water." }
+      ],
+      "avoid": [
+        { "re": "\\bi want\\b|\\bgive me\\b", "tip": "I want / Give me는 너무 셉니다. I'd like some water, please.로 바꾸세요." }
+      ],
+      "wrong": ["I want water.", "Give me water.", "Water, please.", "I like some water."]
+    },
+    {
+      "who": "staff",
+      "q": "Are you ready to order?",
+      "qko": "주문하시겠어요?",
+      "cue": "메뉴판을 볼 수 있는지 공손하게 물어보세요.",
+      "model": ["Could I see the menu?", "Could I see the menu, please?", "Can I see the menu, please?", "May I have the menu?"],
+      "need": [
+        { "re": "\\b(could|can|may) i (please )?(see|have|get|look at)\\b", "tip": "허락을 구할 땐 Could I + 동사로 묻습니다: Could I see the menu?" },
+        { "re": "\\bmenu\\b", "tip": "무엇을 볼지 붙이세요: Could I see the menu?" }
+      ],
+      "avoid": [
+        { "re": "\\bi want\\b|\\bgive me\\b", "tip": "시키는 말 대신 묻는 말로: Could I see the menu?" }
+      ],
+      "wrong": ["Give me the menu.", "I want the menu.", "Menu, please.", "Could you see the menu?"]
+    },
+    {
+      "who": "mike",
+      "q": "So we'll move the launch to May, okay?",
+      "qko": "그럼 출시를 5월로 옮기는 거예요, 괜찮죠?",
+      "cue": "못 알아들었어요. 다시 말해 달라고 공손하게 부탁하세요.",
+      "model": ["Sorry, could you say that again?", "Could you say that again, please?", "Could you repeat that, please?", "Sorry, would you say that again?"],
+      "need": [
+        { "re": "\\b(could|would|can) you (please )?(say|repeat)\\b", "tip": "부탁은 Could you + 동사로 묻습니다: Could you say that again?" }
+      ],
+      "wrong": ["Repeat.", "Say again.", "Say that again, please.", "Could I say that again?"]
+    },
+    {
+      "who": "mike",
+      "q": "We've been in this meeting for three hours. I'm tired.",
+      "qko": "이 회의를 세 시간째 하고 있어요. 피곤하네요.",
+      "cue": "잠깐 쉬자고 제안하세요. (쉬다: take a break)",
+      "model": ["Let's take a break.", "Let's take a short break.", "Shall we take a break?"],
+      "need": [
+        { "re": "\\b(let's|lets|let us|shall we) (take|have)\\b", "tip": "같이 하자는 말은 Let's + 동사입니다: Let's take a break." },
+        { "re": "\\b(break|rest)\\b", "tip": "'쉬다'는 take a break입니다: Let's take a break." }
+      ],
+      "wrong": ["Take a break.", "We take a break.", "Let's taking a break.", "Break."]
+    },
+    {
+      "who": "sarah",
+      "q": "It's almost noon. I'm getting hungry.",
+      "qko": "거의 정오네요. 배가 고파지는데요.",
+      "cue": "같이 점심 먹는 건 어떠냐고 How about으로 제안하세요.",
+      "model": ["How about having lunch together?", "How about eating lunch together?", "How about having lunch?"],
+      "need": [
+        { "re": "\\bhow about (having|eating|getting|grabbing)\\b", "tip": "How about 뒤에는 동사에 -ing를 붙입니다: How about having lunch?" },
+        { "re": "\\blunch\\b", "tip": "무엇을 하자는지 붙이세요: How about having lunch together?" }
+      ],
+      "wrong": ["How about have lunch together?", "How about to have lunch together?", "How about we lunch?", "Lunch together."]
+    },
+    {
+      "who": "mike",
+      "q": "I finished the sales file this morning.",
+      "qko": "오늘 아침에 매출 파일을 끝냈어요.",
+      "cue": "그 파일을 나에게 보내 달라고 공손하게 부탁하세요.",
+      "model": ["Could you send me the file?", "Could you send me the file, please?", "Could you please send it to me?", "Would you send me the file?"],
+      "need": [
+        { "re": "\\b(could|would|can) you (please )?send\\b", "tip": "부탁은 Could you + 동사로 묻습니다: Could you send me the file?" },
+        { "re": "\\bsend (me (the|that|your) (sales )?file|me (it|that)|(it|that|the file|the sales file|that file) to me)\\b", "tip": "send 뒤에 '누구에게 + 무엇을' 순서로: send me the file" }
+      ],
+      "wrong": ["Send me the file.", "Please send me the file.", "You send me the file.", "Could I send you the file?", "Could you send the file me?"]
+    }
+  ]
+}

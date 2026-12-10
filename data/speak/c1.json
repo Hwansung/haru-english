@@ -1,0 +1,89 @@
+{
+  "id": "c1",
+  "items": [
+    {
+      "who": "emma",
+      "q": "What do you drink every morning?",
+      "qko": "매일 아침에 뭘 마셔요?",
+      "cue": "커피를 마신다고 대답하세요.",
+      "model": ["I drink coffee every morning.", "I drink coffee."],
+      "need": [
+        { "re": "\\bi drink\\b", "tip": "'누가 + 한다'부터 시작하세요: I drink …" },
+        { "re": "\\bdrink (a |some |a cup of )?coffee\\b", "tip": "'무엇을'은 동사 바로 뒤에 옵니다: drink coffee" }
+      ],
+      "avoid": [
+        { "re": "\\bcoffee drink\\b", "tip": "한국어 순서입니다. 동사가 둘째 자리로: I drink coffee." }
+      ],
+      "wrong": ["I coffee drink.", "Coffee."]
+    },
+    {
+      "who": "emma",
+      "q": "What do you do at work?",
+      "qko": "회사에서 무슨 일을 해요?",
+      "cue": "보고서를 쓴다고 대답하세요.",
+      "model": ["I write reports.", "I write reports at work."],
+      "need": [
+        { "re": "\\bi write\\b", "tip": "'누가 + 한다'부터: I write …" },
+        { "re": "\\bwrite (a |the |many |some )?reports?\\b", "tip": "'무엇을'은 동사 뒤에: write reports" }
+      ],
+      "avoid": [
+        { "re": "\\breports? write\\b", "tip": "동사가 둘째 자리로: I write reports." }
+      ],
+      "wrong": ["I reports write.", "Reports."]
+    },
+    {
+      "who": "emma",
+      "q": "How are you today?",
+      "qko": "오늘 어때요?",
+      "cue": "피곤하다고 대답하세요.",
+      "model": ["I am tired.", "I'm tired today."],
+      "need": [
+        { "re": "\\b(i am|i'm)\\b.*\\btired\\b", "tip": "상태를 말할 땐 둘째 자리에 am이 들어갑니다: I am tired." }
+      ],
+      "wrong": ["I tired.", "Tired."]
+    },
+    {
+      "who": "emma",
+      "q": "Who is Mike?",
+      "qko": "마이크가 누구예요?",
+      "cue": "그는 내 동료라고 대답하세요. (동료: coworker)",
+      "model": ["He is my coworker.", "Mike is my coworker.", "He's my coworker."],
+      "need": [
+        { "re": "\\b(he is|he's|mike is|mike's)\\b", "tip": "'누가 + is'부터: He is …" },
+        { "re": "\\bmy (coworker|co worker|colleague)\\b", "tip": "is 뒤에 '무엇이다'를 붙입니다: my coworker" }
+      ],
+      "wrong": ["He my coworker.", "My coworker."]
+    },
+    {
+      "who": "emma",
+      "q": "What do you study these days?",
+      "qko": "요즘 뭘 공부해요?",
+      "cue": "매일 영어를 공부한다고 대답하세요.",
+      "model": ["I study English every day."],
+      "need": [
+        { "re": "\\bi study english\\b", "tip": "누가 + 한다 + 무엇을: I study English" },
+        { "re": "\\bstudy english every ?day\\b", "tip": "'언제'는 맨 뒤에 붙입니다: … every day" }
+      ],
+      "avoid": [
+        { "re": "\\bevery ?day (i )?study\\b|\\bi every ?day\\b", "tip": "'언제'를 문장 맨 뒤로 보내세요: I study English every day." }
+      ],
+      "wrong": ["I every day study English.", "I English study every day."]
+    },
+    {
+      "who": "emma",
+      "q": "Tell me about your team.",
+      "qko": "팀에 대해 말해 줘요.",
+      "cue": "우리는 매주 회의를 한다고 말하세요.",
+      "model": ["We have a meeting every week.", "We have meetings every week."],
+      "need": [
+        { "re": "\\bwe have\\b", "tip": "'누가 + 한다'부터: We have …" },
+        { "re": "\\bhave (a meeting|meetings)\\b", "tip": "'무엇을'은 동사 뒤에: have a meeting" },
+        { "re": "\\bevery week\\b", "tip": "'언제'는 맨 뒤에: every week" }
+      ],
+      "avoid": [
+        { "re": "\\bwe every week\\b|\\bmeetings? have\\b", "tip": "누가 + 한다 + 무엇을 + 언제: We have a meeting every week." }
+      ],
+      "wrong": ["We every week have a meeting.", "We a meeting have every week."]
+    }
+  ]
+}

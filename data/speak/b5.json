@@ -1,0 +1,88 @@
+{
+  "id": "b5",
+  "items": [
+    {
+      "who": "emma",
+      "q": "When is your New York trip?",
+      "qko": "뉴욕 출장이 언제예요?",
+      "cue": "5월에 있다고 대답하세요.",
+      "model": ["It is in May.", "It's in May.", "The trip is in May."],
+      "need": [
+        { "re": "\\bin may\\b", "tip": "달 앞에는 상자의 in을 씁니다: in May" }
+      ],
+      "avoid": [
+        { "re": "\\b(on|at) may\\b", "tip": "달은 긴 덩어리라 in입니다: in May" }
+      ],
+      "wrong": ["It is on May.", "It is at May.", "It is May.", "May."]
+    },
+    {
+      "who": "emma",
+      "q": "When is your meeting with Mike?",
+      "qko": "마이크와의 회의가 언제예요?",
+      "cue": "월요일 3시에 있다고 대답하세요.",
+      "model": ["It is on Monday at 3 o'clock.", "It's on Monday at three.", "The meeting is on Monday at 3 o'clock.", "It is at 3 o'clock on Monday."],
+      "need": [
+        { "re": "\\bon monday\\b", "tip": "요일 앞에는 면의 on을 씁니다: on Monday" },
+        { "re": "\\bat (3|three)\\b", "tip": "시각 앞에는 점의 at을 씁니다: at 3 o'clock" }
+      ],
+      "avoid": [
+        { "re": "\\b(in|at) monday\\b", "tip": "요일은 on입니다: on Monday" },
+        { "re": "\\b(in|on) (3|three)\\b", "tip": "시각은 at입니다: at 3 o'clock" }
+      ],
+      "wrong": ["It is on Monday in 3 o'clock.", "It is in Monday at 3 o'clock.", "It is on Monday on three o'clock.", "It is Monday 3 o'clock.", "Monday."]
+    },
+    {
+      "who": "sarah",
+      "q": "How do you go to the office?",
+      "qko": "사무실에 어떻게 가요?",
+      "cue": "택시로 사무실에 간다고 대답하세요.",
+      "model": ["I go to the office by taxi.", "I go to work by taxi."],
+      "need": [
+        { "re": "\\bgo to (the |my |our )?(office|work)\\b", "tip": "'~로' 가는 곳 앞에는 to를 붙입니다: go to the office" },
+        { "re": "\\bby (taxi|cab)\\b", "tip": "타고 가는 것 앞에는 by를 붙입니다: by taxi" }
+      ],
+      "wrong": ["I go office taxi.", "I go to the office taxi.", "I go office by taxi.", "I go to the office with taxi.", "Taxi."]
+    },
+    {
+      "who": "mike",
+      "q": "What is the meeting about?",
+      "qko": "회의는 뭐에 대한 거예요?",
+      "cue": "뉴욕 출장에 대한 것이라고 대답하세요. (출장: trip)",
+      "model": ["It is about the New York trip.", "It's about the New York trip.", "The meeting is about the New York trip."],
+      "need": [
+        { "re": "\\b(it is|it's|meeting is|meeting's)\\b", "tip": "'누가 + is'부터: It is …" },
+        { "re": "\\babout (the |my |our )?(new york )?(business )?trip\\b", "tip": "'~에 대해'는 명사 앞에 about을 붙입니다: about the New York trip" }
+      ],
+      "wrong": ["It is the New York trip.", "It is for about New York.", "New York trip."]
+    },
+    {
+      "who": "mike",
+      "q": "Wow, coffee! Is this for Sarah?",
+      "qko": "와, 커피네요! 이거 사라 줄 거예요?",
+      "cue": "아니요, 당신을 위한 것이라고 대답하세요.",
+      "model": ["No, it is for you.", "No, it's for you.", "This is for you.", "This coffee is for you."],
+      "need": [
+        { "re": "\\b(it is|it's|this is|that is|that's|coffee is)\\b", "tip": "'누가 + is'부터: It is …" },
+        { "re": "\\bfor you\\b", "tip": "'~를 위한'은 for입니다: for you" }
+      ],
+      "wrong": ["No, it is you.", "No, it is to you.", "No, it is your.", "You."]
+    },
+    {
+      "who": "sarah",
+      "q": "Tell me about your Friday.",
+      "qko": "금요일 일정을 말해 줘요.",
+      "cue": "금요일에 사무실에서 마이크와 함께 일한다고 말하세요.",
+      "model": ["I work with Mike at the office on Friday.", "I work with Mike in the office on Friday.", "On Friday, I work with Mike at the office."],
+      "need": [
+        { "re": "\\bwith mike\\b", "tip": "'~와 함께'는 with입니다: with Mike" },
+        { "re": "\\b(at|in) (the |our |my )?office\\b", "tip": "장소 앞에 at이나 in을 붙입니다: at the office" },
+        { "re": "\\bon friday\\b", "tip": "요일 앞에는 on을 씁니다: on Friday" }
+      ],
+      "avoid": [
+        { "re": "\\b(in|at) friday\\b", "tip": "요일은 on입니다: on Friday" },
+        { "re": "\\bon (the |our |my )?office\\b", "tip": "사무실은 at the office 또는 in the office입니다." }
+      ],
+      "wrong": ["I work Mike office Friday.", "I work with Mike at the office in Friday.", "I work with Mike on the office on Friday.", "I work with Mike at the office Friday.", "I work Mike at the office on Friday."]
+    }
+  ]
+}

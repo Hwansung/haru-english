@@ -1,0 +1,86 @@
+{
+  "id": "b1",
+  "items": [
+    {
+      "who": "emma",
+      "q": "What do you like, Jun?",
+      "qko": "준, 뭘 좋아해요?",
+      "cue": "커피를 좋아한다고 문장으로 대답하세요.",
+      "model": ["I like coffee.", "I really like coffee."],
+      "need": [
+        { "re": "\\bi (really |just )?like\\b", "tip": "주어(누가) + 동사(한다)부터 시작하세요: I like …" },
+        { "re": "\\blike (hot |iced |black )?coffee\\b", "tip": "목적어(무엇을)는 동사 바로 뒤에 앉습니다: like coffee" }
+      ],
+      "avoid": [
+        { "re": "\\bcoffee like\\b", "tip": "한국어 순서입니다. 목적어를 동사 뒤로: I like coffee." }
+      ],
+      "wrong": ["I coffee like.", "I like.", "Coffee."]
+    },
+    {
+      "who": "emma",
+      "q": "Who calls Mike every morning?",
+      "qko": "매일 아침 누가 마이크에게 전화해요?",
+      "cue": "내가 마이크에게 전화한다고 대답하세요.",
+      "model": ["I call Mike every morning.", "I call Mike.", "I call him every morning."],
+      "need": [
+        { "re": "\\bi call (mike|him)\\b", "tip": "전화하는 사람이 맨 앞, 받는 사람이 동사 뒤: I call Mike." }
+      ],
+      "avoid": [
+        { "re": "\\b(mike|he|him) calls? (i|me)\\b|\\bme call\\b", "tip": "자리가 바뀌면 뜻이 바뀝니다. 내가 거는 것이니: I call Mike." }
+      ],
+      "wrong": ["Mike call I.", "Mike calls me.", "I Mike call.", "Me call Mike.", "Mike."]
+    },
+    {
+      "who": "emma",
+      "q": "Who calls you at night?",
+      "qko": "밤에는 누가 준에게 전화해요?",
+      "cue": "마이크가 나에게 전화한다고 대답하세요.",
+      "model": ["Mike calls me at night.", "Mike calls me.", "He calls me at night."],
+      "need": [
+        { "re": "\\b(mike|he) calls? me\\b", "tip": "전화하는 Mike가 주어 자리, 받는 나는 동사 뒤에서 me: Mike calls me." }
+      ],
+      "avoid": [
+        { "re": "\\bcalls? i\\b|\\b(i|me) calls?\\b", "tip": "목적어 자리에서는 I가 me로 바뀌고 동사 뒤에 앉습니다: Mike calls me." }
+      ],
+      "wrong": ["Mike calls I.", "I call Mike.", "Me calls Mike.", "Mike me calls.", "Mike."]
+    },
+    {
+      "who": "emma",
+      "q": "How is Mike these days?",
+      "qko": "마이크는 요즘 어때요?",
+      "cue": "마이크는 바쁘다고 대답하세요.",
+      "model": ["Mike is busy.", "He is busy.", "He's busy these days.", "Mike is very busy."],
+      "need": [
+        { "re": "\\b(mike is|mike's|he is|he's) (very |really |so |always |pretty )?busy\\b", "tip": "주어 + be동사 + 보어(어떻다): Mike is busy." }
+      ],
+      "wrong": ["Mike busy.", "Mike busy is.", "Busy."]
+    },
+    {
+      "who": "emma",
+      "q": "Is Mike your boss?",
+      "qko": "마이크가 준의 상사예요?",
+      "cue": "아니요, 그는 내 친구라고 대답하세요.",
+      "model": ["No, he is my friend.", "No, he's my friend.", "Mike is my friend.", "He is my good friend."],
+      "need": [
+        { "re": "\\b(he is|he's|mike is|mike's)\\b", "tip": "주어 뒤에 be동사가 있어야 문장이 됩니다: He is …" },
+        { "re": "\\b(is|he's|mike's) (just )?(my|a) (good |close |old )?friend\\b", "tip": "be동사 뒤에 보어(무엇이다)를 앉히세요: He is my friend." }
+      ],
+      "wrong": ["No, he my friend.", "He my friend is.", "My friend."]
+    },
+    {
+      "who": "emma",
+      "q": "Does Mike help you with English?",
+      "qko": "마이크가 영어를 도와줘요?",
+      "cue": "네, 마이크가 매일 나를 도와준다고 대답하세요.",
+      "model": ["Yes, Mike helps me every day.", "Yes, he helps me every day.", "He helps me with English every day."],
+      "need": [
+        { "re": "\\b(mike|he) helps? me\\b", "tip": "돕는 Mike가 주어 자리, 도움받는 나는 동사 뒤에서 me: Mike helps me." },
+        { "re": "\\bevery ?day\\b", "tip": "'언제'는 문장 맨 뒤에 붙입니다: … every day." }
+      ],
+      "avoid": [
+        { "re": "\\bhelps? i\\b|\\b(i|me) helps?\\b|\\b(mike|he) every ?day\\b|\\bevery ?day helps?\\b", "tip": "주어 + 동사 + 목적어 + 언제 순서로: Mike helps me every day." }
+      ],
+      "wrong": ["Mike helps I every day.", "I help Mike every day.", "Mike me helps every day.", "He every day helps me.", "Every day."]
+    }
+  ]
+}

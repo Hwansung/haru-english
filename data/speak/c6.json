@@ -1,0 +1,79 @@
+{
+  "id": "c6",
+  "items": [
+    {
+      "who": "sarah",
+      "q": "How long have you worked at the Seoul office?",
+      "qko": "서울 사무소에서 얼마나 일하셨어요?",
+      "cue": "거기서 5년째 일하고 있다고 대답하세요. (지금도 다녀요)",
+      "model": ["I've worked there for five years.", "I have worked there for five years.", "I've worked at the Seoul office for five years."],
+      "need": [
+        { "re": "\\b(i've|ive|i have) (worked|been working)\\b", "tip": "지금도 이어진 일이니 have를 넣으세요: I've worked …" },
+        { "re": "\\bfor (5|five) years\\b", "tip": "'얼마 동안'은 for 뒤에 길이를 붙입니다: for five years" }
+      ],
+      "wrong": ["I worked there for five years.", "I work there for five years.", "Five years."]
+    },
+    {
+      "who": "mike",
+      "q": "Tell me about Emma. How long has she worked in Seoul?",
+      "qko": "에마 얘기 좀 해 줘요. 그녀는 서울에서 얼마나 일했어요?",
+      "cue": "그녀는 2015년부터 거기서 일하고 있다고 대답하세요.",
+      "model": ["She's worked there since 2015.", "She has worked there since 2015.", "Emma has worked in Seoul since 2015."],
+      "need": [
+        { "re": "\\b(she's|shes|she has|emma has|emma's) (worked|been working)\\b", "tip": "She는 has를 씁니다(줄여서 's): She's worked …" },
+        { "re": "\\bsince (2015|twenty fifteen|two thousand (and )?fifteen)\\b", "tip": "'언제부터'는 since 뒤에 시작한 때를 붙입니다: since 2015" }
+      ],
+      "wrong": ["She worked there since 2015.", "She have worked there since 2015.", "She's worked there for 2015.", "Since 2015."]
+    },
+    {
+      "who": "sarah",
+      "q": "Have you ever been to New York before?",
+      "qko": "전에 뉴욕에 와 본 적 있어요?",
+      "cue": "아니요, 여기 와 본 적이 한 번도 없다고 문장으로 대답하세요.",
+      "model": ["No, I've never been here.", "No, I have never been to New York.", "I've never been here before.", "No, I haven't been here before."],
+      "need": [
+        { "re": "\\b((i've|ive|i have) never|(i haven't|i have not) (ever )?) ?been\\b", "tip": "해 본 적이 없으면 have + never + been: I've never been here." }
+      ],
+      "wrong": ["No, I never been here.", "No, I've never went here.", "I didn't never be here.", "Never."]
+    },
+    {
+      "who": "mike",
+      "q": "Have you finished the report yet?",
+      "qko": "보고서 벌써 끝냈어요?",
+      "cue": "아니요, 아직 못 끝냈다고 문장으로 대답하세요.",
+      "model": ["No, I haven't finished it yet.", "I have not finished it yet.", "I haven't finished the report yet."],
+      "need": [
+        { "re": "\\b(i haven't|i havent|i have not|i've not) finished\\b", "tip": "부정은 haven't + 세 번째 모양: I haven't finished it." },
+        { "re": "\\byet\\b", "tip": "'아직'은 문장 끝에 yet을 붙입니다: … yet." }
+      ],
+      "wrong": ["No, I didn't finished it yet.", "I don't finish it yet.", "I haven't finish it yet.", "Not yet."]
+    },
+    {
+      "who": "mike",
+      "q": "Have you seen the new meeting room yet?",
+      "qko": "새 회의실 벌써 봤어요?",
+      "cue": "네, 벌써 봤다고 대답하세요. (벌써: already)",
+      "model": ["Yes, I've already seen it.", "Yes, I have already seen it.", "I've already seen the meeting room.", "I've seen it already."],
+      "need": [
+        { "re": "\\b(i've|ive|i have) (already )?seen\\b", "tip": "see의 세 번째 모양은 seen입니다: I've seen it." },
+        { "re": "\\balready\\b", "tip": "'벌써'는 have와 세 번째 모양 사이에 already를 넣습니다: I've already seen it." }
+      ],
+      "wrong": ["Yes, I already see it.", "I've already saw it.", "I've already see it.", "Yes, I did."]
+    },
+    {
+      "who": "sarah",
+      "q": "Have you met Mike yet?",
+      "qko": "마이크는 벌써 만났어요?",
+      "cue": "벌써 만났다고 하고, 어제 만났다고 한 문장 더 말하세요.",
+      "model": ["Yes, I've already met him. I met him yesterday.", "I have already met him. I met him yesterday.", "Yes, I've met Mike. I met him yesterday."],
+      "need": [
+        { "re": "\\b(i've|ive|i have) (already )?met\\b", "tip": "먼저 have로 다리를 놓으세요: I've already met him." },
+        { "re": "\\bi met (him|mike) yesterday\\b", "tip": "yesterday는 끝난 때라서 과거 모양만 씁니다: I met him yesterday." }
+      ],
+      "avoid": [
+        { "re": "\\b(i've|ive|i have) (already )?met (him|mike) (already )?yesterday\\b", "tip": "끝난 때(yesterday)에는 have를 빼세요: I met him yesterday." }
+      ],
+      "wrong": ["Yes, I've already met him yesterday.", "I have met him yesterday.", "I met him yesterday.", "Yes, I already meet him. I meet him yesterday."]
+    }
+  ]
+}

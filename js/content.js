@@ -11,6 +11,7 @@ export const content = {
   diag: null,
   comics: [],
   comicById: new Map(),
+  speakById: new Map(),
   audioChunks: new Set(),
 };
 
@@ -52,6 +53,12 @@ export async function loadContent() {
   const rank = (c) => (c.track === 'basic' ? 100 : 0) + c.unit;
   content.comics = comics.filter(Boolean).map((c) => ({ ...c, label: `${c.track === 'basic' ? '기초' : '시제'} ${c.unit}장` })).sort((a, b) => rank(a) - rank(b));
   content.comicById = new Map(content.comics.map((c) => [c.id, c]));
+
+  // 말로 대답하기: 만화가 공개된 장만
+  const speak = await Promise.all(
+    (idx.speak || []).filter((m) => content.comicById.has(m.id)).map((m) => getJSON(`data/speak/${m.id}.json`).then((d) => ({ ...d, hasAudio: !!m.audio })).catch(() => null)),
+  );
+  content.speakById = new Map(speak.filter(Boolean).map((d) => [d.id, d]));
 }
 
 export const targetTotal = () => content.index?.target || 3000;
@@ -73,6 +80,10 @@ const p2 = (n) => String(n).padStart(2, '0');
 // 만화 컷 그림(도착한 것만)과 대사 음성
 export function comicArt(c, i) {
   return c.artSet.has(i + 1) ? `img/comic/${c.id}/${p2(i + 1)}.webp` : null;
+}
+// 말하기 연습의 질문(q)과 모범 대답(a) 음성
+export function speakAudio(set, i, kind) {
+  return set.hasAudio ? `audio/k/${set.id}-${i + 1}-${kind}.mp3` : null;
 }
 export function comicAudio(c, pi, li) {
   return c.hasAudio ? `audio/c/${c.id}-${pi + 1}-${li + 1}.mp3` : null;

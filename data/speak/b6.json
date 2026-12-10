@@ -1,0 +1,89 @@
+{
+  "id": "b6",
+  "items": [
+    {
+      "who": "mike",
+      "q": "Here, Jun. This is for you.",
+      "qko": "여기요, 준. 이거 당신 주려고요.",
+      "cue": "이게 뭐냐고 물어보세요.",
+      "model": ["What is this?", "What's this?", "What is it?"],
+      "need": [
+        { "re": "^(\\w+ ){0,3}(what is|what's) (this|it|that)\\b", "tip": "의문사를 맨 앞에 두고 is를 바로 붙이세요: What is this?" }
+      ],
+      "avoid": [
+        { "re": "\\b(this|it|that) is what\\b", "tip": "한국어 순서입니다. 의문사를 맨 앞으로: What is this?" }
+      ],
+      "wrong": ["This is what?", "What this?", "What this is?", "What?"]
+    },
+    {
+      "who": "mike",
+      "q": "Hi, Jun! I'm Mike. Nice to meet you.",
+      "qko": "안녕하세요, 준! 저는 마이크예요. 만나서 반가워요.",
+      "cue": "마이크에게 어디에 사는지 물어보세요.",
+      "model": ["Where do you live?", "Nice to meet you. Where do you live?"],
+      "need": [
+        { "re": "\\bwhere do you live\\b", "tip": "의문사 + 도우미 do + 주어 + 동사 순서입니다: Where do you live?" }
+      ],
+      "avoid": [
+        { "re": "\\blive where\\b", "tip": "한국어 순서입니다. 의문사를 맨 앞으로: Where do you live?" }
+      ],
+      "wrong": ["You live where?", "Where you live?", "Where are you live?", "Do you live where?", "Where?"]
+    },
+    {
+      "who": "mike",
+      "q": "Sorry, sorry! I'm here now.",
+      "qko": "미안, 미안해요! 이제 왔어요.",
+      "cue": "왜 늦었는지 물어보세요.",
+      "model": ["Why are you late?", "Why are you so late?"],
+      "need": [
+        { "re": "\\bwhy are you (so |very )?late\\b", "tip": "의문사 뒤에 주어가 바로 오지 않습니다. Why + are + you: Why are you late?" }
+      ],
+      "avoid": [
+        { "re": "\\blate why\\b", "tip": "의문사를 맨 앞으로: Why are you late?" }
+      ],
+      "wrong": ["Why you are late?", "Why you late?", "You are late why?", "Why do you late?", "Why?"]
+    },
+    {
+      "who": "mike",
+      "q": "My home is far from the office.",
+      "qko": "우리 집은 사무실에서 멀어요.",
+      "cue": "회사에 어떻게 가는지 물어보세요.",
+      "model": ["How do you go to work?", "How do you get to work?", "How do you go to the office?", "How do you come to work?"],
+      "need": [
+        { "re": "\\bhow do you (go|get|come|commute) to (work|the office)\\b", "tip": "의문사 + 도우미 do + 주어 + 동사 순서입니다: How do you go to work?" }
+      ],
+      "avoid": [
+        { "re": "\\b(work|office) how\\b", "tip": "의문사를 맨 앞으로: How do you go to work?" }
+      ],
+      "wrong": ["You go to work how?", "How you go to work?", "How are you go to work?", "How does you go to work?", "How?"]
+    },
+    {
+      "who": "sarah",
+      "q": "We have a team meeting today.",
+      "qko": "오늘 팀 회의가 있어요.",
+      "cue": "회의가 언제 시작하는지 물어보세요.",
+      "model": ["When does the meeting start?", "When does it start?", "What time does the meeting start?"],
+      "need": [
+        { "re": "\\b(when|what time) does (the |our |this )?(team )?(meeting|it) (start|begin)\\b", "tip": "주어가 it이나 the meeting이면 도우미는 does, 동사는 원래 모양입니다: When does the meeting start?" }
+      ],
+      "avoid": [
+        { "re": "\\b(start|starts|begin|begins) when\\b", "tip": "의문사를 맨 앞으로: When does the meeting start?" }
+      ],
+      "wrong": ["The meeting starts when?", "When the meeting starts?", "When do the meeting start?", "When does the meeting starts?", "When is the meeting start?", "When?"]
+    },
+    {
+      "who": "sarah",
+      "q": "Welcome, Jun. This is our New York office.",
+      "qko": "어서 와요, 준. 여기가 우리 뉴욕 사무실이에요.",
+      "cue": "누가 여기서 일하는지 물어보세요.",
+      "model": ["Who works here?", "Who works in this office?"],
+      "need": [
+        { "re": "^(\\w+ ){0,3}who works (here|in (this|the) office|at (this|the) office)\\b", "tip": "who가 주어이면 도우미 없이 바로 동사 + s입니다: Who works here?" }
+      ],
+      "avoid": [
+        { "re": "\\bwho (do|does)\\b", "tip": "who가 주어일 때는 do/does를 넣지 않습니다: Who works here?" }
+      ],
+      "wrong": ["Who does work here?", "Who work here?", "Who do work here?", "Works here who?", "Here works who?", "Who?"]
+    }
+  ]
+}

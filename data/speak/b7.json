@@ -1,0 +1,83 @@
+{
+  "id": "b7",
+  "items": [
+    {
+      "who": "emma",
+      "q": "Why do you like your job?",
+      "qko": "왜 당신 일을 좋아해요?",
+      "cue": "재미있기 때문에 내 일을 좋아한다고 because로 이어 대답하세요.",
+      "model": ["I like my job because it is fun.", "I like my job because it's fun.", "I like it because it's fun."],
+      "need": [
+        { "re": "\\bi (really )?(like|love) (my job|my work|it)\\b", "tip": "한 단어로 끝내지 말고 주어와 동사부터: I like my job …" },
+        { "re": "\\bbecause (it is|it's|my job is|the job is|my work is) (very |so |really )?fun\\b", "tip": "because 뒤에도 주어와 동사가 있어야 합니다: because it is fun" }
+      ],
+      "avoid": [
+        { "re": "\\bbecause\\b.*\\bso (i|it|we)\\b", "tip": "because와 so는 한 문장에 같이 쓰지 않습니다. because만 쓰세요." }
+      ],
+      "wrong": ["Fun.", "Because fun.", "I like my job because fun.", "Because it is fun.", "I like my job because is fun."]
+    },
+    {
+      "who": "emma",
+      "q": "Tell me about your work.",
+      "qko": "당신 일에 대해 말해 줘요.",
+      "cue": "내 일을 좋아하고, 우리 팀도 좋아한다고 and로 이어 말하세요.",
+      "model": ["I like my job, and I like my team.", "I love my job, and I love my team."],
+      "need": [
+        { "re": "\\bi (really )?(like|love) my (job|work)\\b", "tip": "앞 문장부터 주어와 동사로: I like my job …" },
+        { "re": "\\band i (really )?(like|love) my team\\b", "tip": "고리 and 뒤에도 주어와 동사를 넣으세요: and I like my team" }
+      ],
+      "wrong": ["I like my job and my team.", "I like my job, and like my team.", "Job and team."]
+    },
+    {
+      "who": "mike",
+      "q": "Do you have time now?",
+      "qko": "지금 시간 있어요?",
+      "cue": "바빠서 시간이 없다고 so로 이어 대답하세요.",
+      "model": ["I am busy, so I don't have time.", "I'm busy, so I don't have much time.", "Sorry, I'm busy, so I do not have time."],
+      "need": [
+        { "re": "\\b(i am|i'm) (very |so |really |too )?busy\\b", "tip": "이유를 먼저 온전한 문장으로: I am busy …" },
+        { "re": "\\bso i (don't|dont|do not) have\\b", "tip": "고리 so 뒤에도 주어를 빼지 않습니다: so I don't have time" }
+      ],
+      "avoid": [
+        { "re": "\\bbecause\\b", "tip": "because와 so는 한 문장에 같이 쓰지 않습니다: I am busy, so I don't have time." }
+      ],
+      "wrong": ["Because I am busy, so I don't have time.", "I am busy, so don't have time.", "I busy, so no time.", "Busy."]
+    },
+    {
+      "who": "sarah",
+      "q": "Are you ready for New York?",
+      "qko": "뉴욕 갈 준비 됐어요?",
+      "cue": "영어가 완벽하지 않지만 준비됐다고 but으로 이어 대답하세요. (완벽한: perfect)",
+      "model": ["My English is not perfect, but I am ready.", "My English isn't perfect, but I'm ready."],
+      "need": [
+        { "re": "\\bmy english (is not|isn't|isnt) perfect\\b", "tip": "앞 문장에도 주어와 동사를: My English is not perfect …" },
+        { "re": "\\bbut (i am|i'm) ready\\b", "tip": "고리 but 뒤에도 주어와 동사를 넣으세요: but I am ready" }
+      ],
+      "wrong": ["My English is not perfect, but ready.", "My English not perfect, but I ready.", "Not perfect, but ready.", "Yes."]
+    },
+    {
+      "who": "mike",
+      "q": "What do you do when you are tired?",
+      "qko": "피곤할 때 뭘 해요?",
+      "cue": "피곤할 때 커피를 마신다고 when으로 이어 대답하세요.",
+      "model": ["When I am tired, I drink coffee.", "When I'm tired, I drink coffee.", "I drink coffee when I am tired.", "I drink coffee when I'm tired."],
+      "need": [
+        { "re": "\\bwhen (i am|i'm) (very |so |really )?tired\\b", "tip": "when 뒤에도 주어와 동사가 있어야 합니다: when I am tired" },
+        { "re": "\\bi drink (a cup of |some |a )?coffee\\b", "tip": "나머지 문장에도 주어를 빼지 않습니다: I drink coffee" }
+      ],
+      "wrong": ["When tired, I drink coffee.", "When I tired, I drink coffee.", "When I am tired, drink coffee.", "I drink coffee.", "Coffee."]
+    },
+    {
+      "who": "sarah",
+      "q": "Do you walk to the office every day?",
+      "qko": "매일 사무실까지 걸어와요?",
+      "cue": "비가 오면 택시를 탄다고 if로 이어 대답하세요.",
+      "model": ["I take a taxi if it rains.", "If it rains, I take a taxi.", "No, I take a taxi if it rains."],
+      "need": [
+        { "re": "\\bi take (a |the )?(taxi|cab)\\b", "tip": "주어와 동사를 갖춘 문장으로: I take a taxi …" },
+        { "re": "\\bif (it rains?|it is raining|it's raining)\\b", "tip": "if 뒤에도 주어와 동사가 있어야 합니다: if it rains" }
+      ],
+      "wrong": ["I take a taxi if rain.", "If rains, I take a taxi.", "If it rains, take a taxi.", "I take a taxi.", "Taxi."]
+    }
+  ]
+}

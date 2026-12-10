@@ -1,0 +1,93 @@
+{
+  "id": "c2",
+  "items": [
+    {
+      "who": "mike",
+      "q": "Are you busy now?",
+      "qko": "지금 바빠요?",
+      "cue": "아니라고, 바쁘지 않다고 대답하세요.",
+      "model": ["No, I'm not busy.", "I am not busy.", "No, I'm not busy now.", "No, I'm not."],
+      "need": [
+        { "re": "\\b(i'm|i am) not\\b", "tip": "등호 바로 뒤에 not 딱지를 붙이세요: I am not busy." }
+      ],
+      "avoid": [
+        { "re": "\\b(don't|do not|dont) busy\\b|\\bno busy\\b", "tip": "busy는 상태라서 도우미 do가 아니라 등호를 씁니다: I am not busy." }
+      ],
+      "wrong": ["I no busy.", "I not busy.", "I don't busy.", "No."]
+    },
+    {
+      "who": "mike",
+      "q": "Do you like coffee?",
+      "qko": "커피 좋아해요?",
+      "cue": "아니라고, 커피를 안 좋아한다고 대답하세요.",
+      "model": ["No, I don't like coffee.", "I do not like coffee.", "I don't like coffee."],
+      "need": [
+        { "re": "\\bi (don't|do not|dont) (really )?like\\b", "tip": "'한다' 문장의 부정은 도우미가 not을 들고 옵니다: I don't like …" },
+        { "re": "\\blike (the )?coffee\\b", "tip": "'무엇을'은 동사 뒤에 붙입니다: don't like coffee" }
+      ],
+      "avoid": [
+        { "re": "\\b(i'm|i am) not like\\b|\\bno like\\b", "tip": "like는 '한다' 동사라서 don't를 씁니다: I don't like coffee." }
+      ],
+      "wrong": ["I no like coffee.", "I'm not like coffee.", "I not like coffee.", "No."]
+    },
+    {
+      "who": "mike",
+      "q": "I get up at five every day.",
+      "qko": "저는 매일 다섯 시에 일어나요.",
+      "cue": "마이크에게 피곤한지 물어보세요.",
+      "model": ["Are you tired?", "Are you tired now?", "Wow, are you tired?"],
+      "need": [
+        { "re": "\\bare you (very |so |really )?tired\\b", "tip": "등호 are를 맨 앞으로 보내서 물으세요: Are you tired?" }
+      ],
+      "avoid": [
+        { "re": "\\bdo you\\b|\\byou are\\b", "tip": "tired는 상태라서 Do 없이 등호만 앞으로 보냅니다: Are you tired?" }
+      ],
+      "wrong": ["You are tired?", "Do you tired?", "Do you are tired?", "You tired?"]
+    },
+    {
+      "who": "mike",
+      "q": "I don't drink coffee in the evening.",
+      "qko": "저는 저녁에는 커피를 안 마셔요.",
+      "cue": "마이크에게 차를 좋아하는지 물어보세요. (차: tea)",
+      "model": ["Do you like tea?", "Oh, do you like tea?"],
+      "need": [
+        { "re": "\\bdo you like\\b", "tip": "'한다' 문장은 도우미 Do를 맨 앞에 세워 묻습니다: Do you like …?" },
+        { "re": "\\blike (hot |green )?(tea|tee)\\b", "tip": "동사 뒤에 '무엇을'을 붙이세요: like tea" }
+      ],
+      "avoid": [
+        { "re": "\\bare you\\b", "tip": "등호와 도우미는 함께 쓰지 않습니다. like는 Do로 묻습니다: Do you like tea?" }
+      ],
+      "wrong": ["You like tea?", "Are you like tea?", "Do you are like tea?", "Tea?"]
+    },
+    {
+      "who": "mike",
+      "q": "Sarah is my boss. She drinks tea every day.",
+      "qko": "사라는 제 상사예요. 그녀는 매일 차를 마셔요.",
+      "cue": "그녀가 커피를 좋아하는지 물어보세요.",
+      "model": ["Does she like coffee?", "Does Sarah like coffee?", "Does she like coffee, too?"],
+      "need": [
+        { "re": "\\bdoes (she|sarah|sara) like\\b", "tip": "she이면 도우미가 Does이고 동사는 원래 모양입니다: Does she like …?" },
+        { "re": "\\blike (the )?coffee\\b", "tip": "동사 뒤에 '무엇을'을 붙이세요: like coffee" }
+      ],
+      "avoid": [
+        { "re": "\\blikes\\b|\\bis she\\b", "tip": "꼬리 s는 도우미 Does가 가져갑니다. 동사는 원래 모양: Does she like coffee?" }
+      ],
+      "wrong": ["Does she likes coffee?", "Do she like coffee?", "She likes coffee?", "Is she like coffee?"]
+    },
+    {
+      "who": "mike",
+      "q": "Does your boss like long meetings?",
+      "qko": "당신 팀장님은 긴 회의를 좋아해요?",
+      "cue": "아니라고, 그녀는 긴 회의를 안 좋아한다고 대답하세요.",
+      "model": ["No, she doesn't like long meetings.", "She does not like long meetings.", "She doesn't like long meetings."],
+      "need": [
+        { "re": "\\b(she|emma|my boss) (doesn't|does not|doesnt) (really )?like\\b", "tip": "she의 부정은 doesn't + 동사 원래 모양입니다: She doesn't like …" },
+        { "re": "\\blike (the |a )?(long )?meetings?\\b", "tip": "동사 뒤에 '무엇을'을 붙이세요: like long meetings" }
+      ],
+      "avoid": [
+        { "re": "\\blikes\\b", "tip": "꼬리 s는 도우미가 가져갑니다(likes 아님): She doesn't like long meetings." }
+      ],
+      "wrong": ["She doesn't likes long meetings.", "She don't like long meetings.", "She no like long meetings.", "She isn't like long meetings."]
+    }
+  ]
+}

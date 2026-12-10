@@ -18,7 +18,7 @@ const defaults = () => ({
   sent: { done: [], att: {} },
   diag: [],
   speak: [],
-  gram: { done: {}, quiz: {} },   // 문법 만화: 읽은 장과 확인 문제 점수
+  gram: { done: {}, quiz: {}, speak: {} },   // 문법 만화: 읽은 장과 확인 문제 점수
 });
 
 export const state = defaults();
@@ -74,6 +74,7 @@ function mergeDefaults(loaded) {
   if (!base.sent.att) base.sent.att = {};
   if (!base.gram.done) base.gram.done = {};
   if (!base.gram.quiz) base.gram.quiz = {};
+  if (!base.gram.speak) base.gram.speak = {};
   return base;
 }
 

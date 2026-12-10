@@ -1,0 +1,82 @@
+{
+  "id": "b2",
+  "items": [
+    {
+      "who": "emma",
+      "q": "How do you feel today, Jun?",
+      "qko": "준, 오늘 기분이 어때요?",
+      "cue": "행복하다고 문장으로 대답하세요.",
+      "model": ["I am happy.", "I'm happy today.", "I'm very happy."],
+      "need": [
+        { "re": "\\b(i am|i'm|im) (very |really |so )?happy\\b", "tip": "am 뒤에서 주어를 설명하는 말은 형용사입니다: I am happy." }
+      ],
+      "wrong": ["I am happily.", "I happy.", "Happy."]
+    },
+    {
+      "who": "emma",
+      "q": "Where do you study English?",
+      "qko": "영어는 어디서 공부해요?",
+      "cue": "큰 방에서 공부한다고 대답하세요.",
+      "model": ["We study in a big room.", "I study in a big room.", "I study English in a big room."],
+      "need": [
+        { "re": "\\b(i|we) study\\b", "tip": "'누가 + 한다'부터 시작하세요: We study …" },
+        { "re": "\\b(a|the) (very |really )?big (class)?room\\b", "tip": "형용사는 명사 바로 앞에 옵니다: a big room" }
+      ],
+      "avoid": [
+        { "re": "\\broom (very |really )?big\\b", "tip": "한국어와 같이 꾸미는 말이 앞입니다: a big room" }
+      ],
+      "wrong": ["We study in a room big.", "A room big.", "Big."]
+    },
+    {
+      "who": "emma",
+      "q": "How does your teacher speak?",
+      "qko": "선생님은 어떻게 말해요?",
+      "cue": "선생님은 아주 빠르게 말한다고 대답하세요. (빠른: quick)",
+      "model": ["The teacher speaks very quickly.", "My teacher speaks very quickly.", "She speaks very quickly.", "He speaks quickly."],
+      "need": [
+        { "re": "\\b(teacher|he|she) (speaks?|talks?)\\b", "tip": "명사 + 동사부터: The teacher speaks …" },
+        { "re": "\\bquickly\\b", "tip": "동사를 꾸밀 땐 부사입니다. quick에 ly를 붙이세요: speaks quickly" }
+      ],
+      "wrong": ["The teacher speaks very quick.", "The teacher is quickly.", "Very quick.", "Quickly."]
+    },
+    {
+      "who": "emma",
+      "q": "Is Mike a good driver?",
+      "qko": "마이크는 운전을 잘해요?",
+      "cue": "네, 그는 조심해서 운전한다고 대답하세요. (조심스러운: careful)",
+      "model": ["Yes, he drives carefully.", "He drives very carefully.", "Yes, Mike drives carefully."],
+      "need": [
+        { "re": "\\b(he|mike) (always |really )?drives?\\b", "tip": "명사 + 동사부터: He drives …" },
+        { "re": "\\bdrives? (his car |the car )?(very |really |so )?carefully\\b", "tip": "동사 drives를 꾸미는 말은 부사입니다: drives carefully" }
+      ],
+      "wrong": ["Yes, he drives careful.", "He is carefully.", "He drives very careful.", "Careful."]
+    },
+    {
+      "who": "emma",
+      "q": "You know Sarah, right? How is her Korean?",
+      "qko": "사라 알죠? 그녀의 한국어는 어때요?",
+      "cue": "그녀는 한국어를 잘한다고 대답하세요. (동사 speak를 쓰세요)",
+      "model": ["She speaks Korean well.", "She speaks Korean very well.", "Sarah speaks Korean really well."],
+      "need": [
+        { "re": "\\b(she|sarah) speaks? korean\\b", "tip": "누가 + 한다 + 무엇을: She speaks Korean …" },
+        { "re": "\\bspeaks? korean (very |really |so |pretty |quite )?well\\b", "tip": "동사를 꾸미는 '잘'은 good이 아니라 well입니다: speaks Korean well" }
+      ],
+      "wrong": ["She speaks Korean good.", "She speaks Korean very good.", "She speaks well Korean.", "She is well.", "Good."]
+    },
+    {
+      "who": "emma",
+      "q": "You speak English well, Jun. What's your secret?",
+      "qko": "준은 영어를 잘하네요. 비결이 뭐예요?",
+      "cue": "매일 열심히 공부한다고 대답하세요. (열심히: hard)",
+      "model": ["I study hard every day.", "I study English hard every day.", "I study very hard every day."],
+      "need": [
+        { "re": "\\bi study (english )?(very |really |so )?hard\\b", "tip": "부사는 동사 뒤에 옵니다. '열심히'는 hard 그대로: I study hard." },
+        { "re": "\\bevery ?day\\b", "tip": "'언제'는 맨 뒤에 붙입니다: … every day." }
+      ],
+      "avoid": [
+        { "re": "\\bhardly\\b", "tip": "hardly는 '거의 ~않다'입니다. '열심히'는 hard: I study hard." }
+      ],
+      "wrong": ["I study hardly every day.", "I hard study every day.", "I am hard every day.", "Hard."]
+    }
+  ]
+}

@@ -47,7 +47,7 @@ export function weeklyReport(days = 14) {
 
   const speak = state.speak
     .filter((x) => x.ts >= fromTs)
-    .map((x) => ({ date: dayKey(new Date(x.ts)), kind: x.kind, id: x.id, q: x.q, text: x.text, ratio: x.ratio }));
+    .map((x) => ({ date: dayKey(new Date(x.ts)), kind: x.kind, id: x.id, q: x.q, text: x.text, ratio: x.ratio, ok: x.ok }));
 
   const diag = state.diag[state.diag.length - 1] || null;
 
@@ -69,7 +69,7 @@ export function weeklyReport(days = 14) {
     sentences,
     sentenceProgress: `${state.sent.done.length}/${content.sentences.length}`,
     speak,
-    grammar: { done: Object.keys(state.gram.done), quiz: state.gram.quiz },
+    grammar: { done: Object.keys(state.gram.done), quiz: state.gram.quiz, speak: state.gram.speak },
     diag,
   };
 }

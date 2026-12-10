@@ -1,0 +1,89 @@
+{
+  "id": "c5",
+  "items": [
+    {
+      "who": "mike",
+      "q": "Jun, your phone is ringing.",
+      "qko": "준, 전화 왔어요.",
+      "cue": "내가 받겠다고 말하세요. (받다: get)",
+      "model": ["I'll get it.", "I will get it.", "Oh, I'll get it."],
+      "need": [
+        { "re": "\\b(i'll|i will) get\\b", "tip": "지금 막 정한 일은 will로 말합니다: I'll get it." }
+      ],
+      "avoid": [
+        { "re": "\\bgoing to\\b|\\bgonna\\b", "tip": "going to는 전에 정해 둔 계획입니다. 지금 막 정했으니: I'll get it." }
+      ],
+      "wrong": ["I am going to get it.", "I get it.", "I'm going to get it.", "I will getting it.", "Okay."]
+    },
+    {
+      "who": "sarah",
+      "q": "The meeting is at ten tomorrow. Don't be late.",
+      "qko": "회의는 내일 열 시예요. 늦지 마세요.",
+      "cue": "늦지 않겠다고 약속하세요.",
+      "model": ["I won't be late.", "I will not be late.", "Okay, I won't be late."],
+      "need": [
+        { "re": "\\bi (won't|will not|wont) be late\\b", "tip": "앞으로의 약속을 부정할 땐 will not을 줄인 won't: I won't be late." }
+      ],
+      "wrong": ["I don't be late.", "I am not late.", "I not be late.", "I won't late.", "Okay."]
+    },
+    {
+      "who": "mike",
+      "q": "Wow, you have three big bags!",
+      "qko": "와, 큰 가방이 세 개나 있네요!",
+      "cue": "마이크에게 도와주겠냐고 부탁하세요.",
+      "model": ["Will you help me?", "Will you help me, Mike?", "Will you please help me?", "Yes. Will you help me, please?"],
+      "need": [
+        { "re": "\\bwill you (please )?help\\b", "tip": "질문은 Will을 맨 앞으로 보냅니다: Will you help me?" }
+      ],
+      "avoid": [
+        { "re": "\\bhelping\\b|\\bto help\\b", "tip": "will 뒤에는 동사를 그대로 씁니다: Will you help me?" }
+      ],
+      "wrong": ["You will help me?", "Do you help me?", "Will you helping me?", "You help me?", "Help me."]
+    },
+    {
+      "who": "mike",
+      "q": "Do you have plans for tomorrow?",
+      "qko": "내일 계획 있어요?",
+      "cue": "내일 사라를 만나기로 되어 있다고(정해 둔 계획) 대답하세요.",
+      "model": ["I am going to meet Sarah tomorrow.", "I'm going to meet Sarah tomorrow.", "Yes, I'm going to meet Sarah at ten.", "Tomorrow I'm going to meet Sarah."],
+      "need": [
+        { "re": "\\b(i am|i'm) (going to|gonna) meet\\b", "tip": "이미 정해 둔 계획은 am going to + 동사 그대로: I am going to meet …" },
+        { "re": "\\bmeet (with )?(sarah|sara)\\b", "tip": "'누구를'은 동사 뒤에 붙입니다: meet Sarah" }
+      ],
+      "avoid": [
+        { "re": "\\b(i will|i'll)\\b", "tip": "will은 지금 막 정한 일입니다. 정해 둔 계획은: I am going to meet Sarah." }
+      ],
+      "wrong": ["I will meet Sarah tomorrow.", "I going to meet Sarah tomorrow.", "I am meet Sarah tomorrow.", "I am going to meeting Sarah tomorrow.", "I meet Sarah tomorrow."]
+    },
+    {
+      "who": "mike",
+      "q": "I have a very busy day tomorrow.",
+      "qko": "저는 내일 아주 바빠요.",
+      "cue": "마이크에게 내일 사라를 만날 계획인지 물어보세요.",
+      "model": ["Are you going to meet Sarah tomorrow?", "Are you going to meet Sarah?", "Oh, are you going to meet Sarah tomorrow?"],
+      "need": [
+        { "re": "\\bare you (going to|gonna) meet\\b", "tip": "계획을 물을 땐 are를 맨 앞으로: Are you going to meet …?" },
+        { "re": "\\bmeet (with )?(sarah|sara)\\b", "tip": "'누구를'은 동사 뒤에 붙입니다: meet Sarah" }
+      ],
+      "avoid": [
+        { "re": "\\bdo you\\b|\\byou are\\b", "tip": "going to 질문은 Do 없이 are만 앞으로 보냅니다: Are you going to meet Sarah?" }
+      ],
+      "wrong": ["You are going to meet Sarah tomorrow?", "Do you going to meet Sarah?", "Are you going meet Sarah?", "Are you going to meeting Sarah?", "You going to meet Sarah?"]
+    },
+    {
+      "who": "mike",
+      "q": "Are you going to take a taxi to the office?",
+      "qko": "사무실까지 택시 탈 거예요?",
+      "cue": "아니라고, 택시를 타지 않을 거라고(정해 둔 계획) 대답하세요.",
+      "model": ["No, I'm not going to take a taxi.", "I am not going to take a taxi.", "No, I'm not going to take a taxi tomorrow."],
+      "need": [
+        { "re": "\\b(i am|i'm) not (going to|gonna) take\\b", "tip": "계획의 부정은 am 뒤에 not: I am not going to take …" },
+        { "re": "\\btake (a |the )?(taxi|cab)\\b", "tip": "going to 뒤에는 동사 그대로 + 무엇을: take a taxi" }
+      ],
+      "avoid": [
+        { "re": "\\b(don't|do not|dont|won't|wont) going\\b", "tip": "going to의 부정은 am not입니다: I am not going to take a taxi." }
+      ],
+      "wrong": ["I don't going to take a taxi.", "I not going to take a taxi.", "I am not going to taking a taxi.", "I am not going take a taxi.", "No."]
+    }
+  ]
+}

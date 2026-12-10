@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10.1450",
+ "version": "2026-12-10.1503",
  "target": 3009,
  "words": [
   "ngsl-0001.json",
@@ -285,6 +285,64 @@
     11,
     12
    ],
+   "audio": true
+  }
+ ],
+ "speak": [
+  {
+   "id": "b1",
+   "audio": true
+  },
+  {
+   "id": "b2",
+   "audio": true
+  },
+  {
+   "id": "b3",
+   "audio": true
+  },
+  {
+   "id": "b4",
+   "audio": true
+  },
+  {
+   "id": "b5",
+   "audio": true
+  },
+  {
+   "id": "b6",
+   "audio": true
+  },
+  {
+   "id": "b7",
+   "audio": true
+  },
+  {
+   "id": "c1",
+   "audio": true
+  },
+  {
+   "id": "c2",
+   "audio": true
+  },
+  {
+   "id": "c3",
+   "audio": true
+  },
+  {
+   "id": "c4",
+   "audio": true
+  },
+  {
+   "id": "c5",
+   "audio": true
+  },
+  {
+   "id": "c6",
+   "audio": true
+  },
+  {
+   "id": "c7",
    "audio": true
   }
  ],

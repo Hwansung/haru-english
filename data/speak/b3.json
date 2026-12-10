@@ -1,0 +1,86 @@
+{
+  "id": "b3",
+  "items": [
+    {
+      "who": "emma",
+      "q": "Do you have a meeting today?",
+      "qko": "오늘 회의 있어요?",
+      "cue": "회의가 하나 있다고 대답하세요.",
+      "model": ["Yes, I have a meeting.", "I have a meeting today."],
+      "need": [
+        { "re": "\\bi have\\b", "tip": "'누가 + 한다'부터 시작하세요: I have …" },
+        { "re": "\\bhave a meeting\\b", "tip": "셀 수 있는 명사 하나는 혼자 쓰지 않습니다. a를 붙이세요: a meeting" }
+      ],
+      "wrong": ["I have meeting.", "I have a meetings.", "Meeting."]
+    },
+    {
+      "who": "sarah",
+      "q": "What do you have for me?",
+      "qko": "저한테 줄 게 뭐예요?",
+      "cue": "당신에게 줄 이메일이 하나 있다고 대답하세요.",
+      "model": ["I have an email for you.", "I have an email."],
+      "need": [
+        { "re": "\\bi have\\b", "tip": "'누가 + 한다'부터 시작하세요: I have …" },
+        { "re": "\\ban e ?mail\\b", "tip": "모음 소리 앞에서는 a가 아니라 an입니다: an email" }
+      ],
+      "avoid": [
+        { "re": "\\ba e ?mail\\b", "tip": "email은 모음 소리로 시작하니 an을 씁니다: an email" }
+      ],
+      "wrong": ["I have a email for you.", "I have email for you.", "Email."]
+    },
+    {
+      "who": "mike",
+      "q": "I have a blue pen and a red pen. Which one?",
+      "qko": "파란 펜이랑 빨간 펜이 있어요. 어느 거요?",
+      "cue": "(서로 아는) 그 파란 펜이 필요하다고 대답하세요.",
+      "model": ["I need the blue pen.", "I need the blue pen, please."],
+      "need": [
+        { "re": "\\bi need\\b", "tip": "'누가 + 한다'부터 시작하세요: I need …" },
+        { "re": "\\bthe blue (pen|one)\\b", "tip": "너도 나도 아는 바로 그것에는 the를 붙입니다: the blue pen" }
+      ],
+      "wrong": ["I need blue pen.", "I need a blue pen.", "Blue pen."]
+    },
+    {
+      "who": "emma",
+      "q": "How many meetings do you have today?",
+      "qko": "오늘 회의가 몇 개 있어요?",
+      "cue": "회의가 두 개 있다고 대답하세요.",
+      "model": ["I have two meetings.", "I have two meetings today."],
+      "need": [
+        { "re": "\\bi have\\b", "tip": "'누가 + 한다'부터 시작하세요: I have …" },
+        { "re": "\\b(2|two|to|too) meetings\\b", "tip": "여럿이면 명사 뒤에 s를 붙입니다: two meetings" }
+      ],
+      "wrong": ["I have two meeting.", "I have 2 meeting today.", "Two."]
+    },
+    {
+      "who": "sarah",
+      "q": "What do you need for the meeting?",
+      "qko": "회의에 뭐가 필요해요?",
+      "cue": "정보가 좀 필요하다고 대답하세요. (정보: information)",
+      "model": ["I need some information.", "I need some information for the meeting.", "I need information."],
+      "need": [
+        { "re": "\\bi need\\b", "tip": "'누가 + 한다'부터 시작하세요: I need …" },
+        { "re": "\\bneed (some |more |a little )?information\\b", "tip": "information은 셀 수 없는 명사라 a와 s 없이 씁니다: some information" }
+      ],
+      "avoid": [
+        { "re": "\\binformations\\b|\\ban? information\\b", "tip": "셀 수 없는 명사에는 a와 s를 붙이지 않습니다: some information" }
+      ],
+      "wrong": ["I need an information.", "I need many informations.", "I need some informations.", "Information."]
+    },
+    {
+      "who": "staff",
+      "q": "Anything to drink?",
+      "qko": "마실 것 드릴까요?",
+      "cue": "커피 한 잔과 물을 좀 달라고 말하세요.",
+      "model": ["A cup of coffee and some water, please.", "A cup of coffee and a glass of water, please.", "I want a cup of coffee and some water."],
+      "need": [
+        { "re": "\\ba cup of coffee\\b", "tip": "셀 수 없는 명사는 그릇으로 셉니다: a cup of coffee" },
+        { "re": "\\b(some|a glass of|a bottle of|a cup of) water\\b", "tip": "water는 셀 수 없는 명사입니다. some water 또는 a glass of water라고 하세요." }
+      ],
+      "avoid": [
+        { "re": "\\ba water\\b|\\bwaters\\b|\\bcoffees\\b", "tip": "셀 수 없는 명사에는 a와 s를 붙이지 않습니다: some water" }
+      ],
+      "wrong": ["A coffee and a water, please.", "A cup of coffee and a water, please.", "Coffee and water, please.", "Coffee."]
+    }
+  ]
+}
