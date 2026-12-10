@@ -1,0 +1,141 @@
+{
+  "id": "b7",
+  "track": "basic",
+  "unit": 7,
+  "title": "문장 잇기",
+  "sub": "and · but · or · so · because · when · if",
+  "place": "서울 사무실, 출장 전날 밤",
+  "hook": "한 단어로만 답하고 있나요? 고리 하나만 걸면 짧은 문장 두 개가 긴 문장 하나가 된다.",
+  "panels": [
+    {
+      "art": "밤의 서울 사무실. 책상 옆에 여행 가방이 세워져 있고, 준이 헤드셋을 쓰고 노트북 앞에 앉아 있다. 화면 속에는 뉴욕 동료 마이크(30대 남성, 곱슬머리, 파란 셔츠)가 머그잔을 들고 궁금한 얼굴로 묻는다. 책상 구석에 노란 자명종 시계가 놓여 있다.",
+      "ph": "office|jun:front|mike",
+      "cap": "출장 전날 밤, 마이크와 마지막 화상 통화.",
+      "lines": [
+        { "who": "mike", "en": "Jun, why do you like your job?", "ko": "준, 왜 지금 하는 일을 좋아해요?" }
+      ]
+    },
+    {
+      "art": "준이 굳은 얼굴로 짧게 대답하고 입을 꾹 다문다. 준의 입에서 나온 말풍선은 콩알만큼 작다. 화면 속 마이크는 더 듣고 싶다는 듯 손을 귀에 대고 몸을 앞으로 기울인다.",
+      "ph": "office|jun:face-worried|mike",
+      "cap": "하고 싶은 말은 많은데, 한 단어만 나온다.",
+      "lines": [
+        { "who": "jun", "en": "Fun.", "ko": "재미있으니까요… 라고 길게 말하고 싶었는데.", "bad": true },
+        { "who": "mike", "en": "Just… fun? Tell me more!", "ko": "그냥… 재미요? 더 말해 줘요!" },
+        { "who": "jun", "ko": "(문장이 하나씩 뚝뚝 끊겨. 어떻게 이어 붙이지?)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 식은땀을 흘리며 길게 말해 보려고 애쓴다. 준의 머리 위에 쇠고리 두 개가 서로 엉켜 매듭이 된 그림이 떠 있다. 화면 속 마이크는 눈이 빙글빙글 도는 표정으로 머리를 긁적인다.",
+      "ph": "office|jun:face-puzzled|mike",
+      "lines": [
+        { "who": "mike", "en": "Okay. Do you have time now?", "ko": "알겠어요. 지금 시간 있어요?" },
+        { "who": "jun", "en": "Because I am busy, so I don't have time.", "ko": "바빠서 시간이 없어요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Because… so…? I'm lost.", "ko": "왜냐하면… 그래서…? 헷갈리네요." }
+      ]
+    },
+    {
+      "art": "책상 구석의 노란 자명종 시계가 팔다리를 펴고 로봇 틱으로 변해 노트북 옆으로 폴짝 뛰어오른다. 틱의 손에는 반짝이는 쇠고리 하나가 들려 있다. 준은 헤드셋의 마이크 부분을 손으로 가리고 틱 쪽으로 몸을 숙인다.",
+      "ph": "office|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "tick", "ko": "잠깐! 아까는 고리가 없어서 끊겼고, 이번엔 고리를 두 개나 걸어서 엉켰어." },
+        { "who": "jun", "ko": "고리? 혹시 또 그 문장 기차 얘기야?" }
+      ]
+    },
+    {
+      "art": "상상 속 파란 하늘 위의 기찻길. 사람 인형과 톱니바퀴를 실은 짧은 장난감 기차 두 대가 떨어져 서 있고, 역무원 모자를 쓴 틱이 그 사이에 커다란 금색 연결 고리를 철컥 걸어 한 대의 긴 기차로 만든다. 고리에서 반짝이는 빛이 난다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "짧은 문장 기차 두 대를 이어 주는 고리가 있어. 접속사(잇는 말)라고 해. and는 '그리고' 고리야." },
+        { "who": "tick", "ko": "고리 양쪽에는 각각 주어와 동사가 있는 온전한 문장이 와." }
+      ],
+      "after": { "type": "formula", "slots": [["I like my job,", "문장 1"], ["and", "접속사 (그리고)"], ["I like my team", "문장 2"]], "ko": "나는 내 일을 좋아하고, 우리 팀도 좋아한다" }
+    },
+    {
+      "art": "틱이 색깔이 다른 연결 고리 세 개를 선반에서 꺼내 보인다. 빨간 고리에는 서로 반대를 향한 화살표 한 쌍, 파란 고리에는 두 갈래로 갈라지는 길, 초록 고리에는 앞으로 뻗는 굵은 화살표 아이콘이 새겨져 있다. 준이 초록 고리를 받아 들고 살펴본다.",
+      "ph": "idea|tick:wave|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "고리를 바꾸면 뜻이 달라져. but은 '하지만', or는 '아니면', so는 '그래서'야." },
+        { "who": "jun", "ko": "but은 반대, or는 둘 중 하나, so는 결과구나." }
+      ],
+      "after": { "type": "formula", "slots": [["I am tired,", "문장 1"], ["so", "접속사 (그래서)"], ["I go home early", "결과"]], "ko": "나는 피곤해서 일찍 집에 간다" }
+    },
+    {
+      "art": "긴 기차 두 대가 위아래로 나란히 서 있다. 위 기차는 초록 고리 뒤 칸에 집 아이콘이, 아래 기차는 보라색 고리 뒤 칸에 하품하는 얼굴 풍선이 실려 있다. 그 옆에는 고리 두 개가 한꺼번에 걸려 엉킨 기차가 가위표를 달고 멈춰 있다. 틱이 엉킨 기차를 가리킨다.",
+      "ph": "idea|tick:point-l|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "because는 '왜냐하면' 고리야. so 뒤에는 결과가, because 뒤에는 이유가 와. 방향이 반대지." },
+        { "who": "tick", "ko": "둘을 한 문장에 같이 걸면 엉켜. because나 so, 하나만 써." }
+      ],
+      "after": { "type": "formula", "slots": [["I go home early", "결과"], ["because", "접속사 (왜냐하면)"], ["I am tired", "이유"]], "ko": "나는 피곤하기 때문에 일찍 집에 간다" }
+    },
+    {
+      "art": "고리가 앞머리에 달린 기차 칸 하나를 틱이 번쩍 들어 긴 기차의 앞에 붙였다가 뒤에 붙였다가 한다. 앞에 붙일 때는 두 칸 사이에 작은 쉼표 모양 받침대가 끼워진다. 준이 눈을 크게 뜨고 손뼉을 친다.",
+      "ph": "idea|tick:face-wink|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "when은 '~할 때', if는 '~하면'이야. 이 고리는 자기 칸을 데리고 앞에 와도, 뒤에 와도 돼." },
+        { "who": "tick", "ko": "앞에 오면 그 칸 끝에 쉼표를 찍어. 뒤에 오면 쉼표는 필요 없어." }
+      ],
+      "after": { "type": "formula", "slots": [["When", "접속사 (~할 때)"], ["I am tired,", "문장 1 + 쉼표"], ["I drink coffee", "문장 2"]], "ko": "나는 피곤할 때 커피를 마신다" }
+    },
+    {
+      "art": "다시 사무실. 준이 두 주먹을 맞대어 고리를 거는 시늉을 한 뒤 화면 속 마이크를 똑바로 바라보며 말한다. 틱은 노트북 옆에서 금색 고리를 들어 보이고, 화면 속 마이크는 놀라서 눈썹을 치켜올린다.",
+      "ph": "office|jun:face-think|mike|tick:stand",
+      "cap": "문장 하나, 고리, 그리고 문장 하나 더.",
+      "lines": [
+        { "who": "mike", "en": "So, why do you like your job?", "ko": "그래서, 왜 지금 하는 일을 좋아해요?" },
+        { "who": "jun", "en": "I like my job *because* it is fun.", "ko": "일이 재미있어서 좋아해요.", "fix": true },
+        { "who": "mike", "en": "Wow, a full sentence!", "ko": "와, 완전한 문장이네요!" }
+      ]
+    },
+    {
+      "art": "준이 책상 위에 높이 쌓인 서류 더미와 옆에 세워 둔 여행 가방을 번갈아 가리키며 웃는다. 화면 속 마이크는 고개를 끄덕이며 손가락 하나를 세워 보인다. 틱이 노트북 뒤에서 엄지를 든다.",
+      "ph": "office|jun:wave|mike|tick:face-smile",
+      "lines": [
+        { "who": "mike", "en": "Do you have time now?", "ko": "지금 시간 있어요?" },
+        { "who": "jun", "en": "I am busy, *so* I don't have much time.", "ko": "바빠서 시간이 많지는 않아요.", "fix": true },
+        { "who": "mike", "en": "Got it. One last question, then!", "ko": "알겠어요. 그럼 마지막 질문 하나만요!" }
+      ]
+    },
+    {
+      "art": "준이 가슴을 펴고 여행 가방 손잡이를 꼭 쥔 채 대답한다. 화면 속 마이크는 환하게 웃으며 주먹을 화면 쪽으로 내밀고, 준도 주먹을 내밀어 화면 너머로 맞댄다. 틱이 준의 어깨 위에서 빙글 돈다.",
+      "ph": "office|jun:face-proud|mike|tick:spin",
+      "lines": [
+        { "who": "mike", "en": "Are you ready for New York?", "ko": "뉴욕 올 준비 됐어요?" },
+        { "who": "jun", "en": "My English is not perfect, *but* I am ready.", "ko": "제 영어가 완벽하진 않지만, 준비는 됐어요.", "fix": true },
+        { "who": "mike", "en": "Great! *If* you need help, I am here.", "ko": "좋아요! 도움이 필요하면 제가 여기 있어요." }
+      ]
+    },
+    {
+      "art": "이른 아침의 거리. 준이 여행 가방을 끌고 공항버스 정류장으로 씩씩하게 걸어간다. 어깨 위의 틱이 금색 고리를 깃발처럼 흔들고, 하늘에는 비행기 한 대가 날아가며 그 뒤로 구름이 길게 이어진 기차 모양을 이룬다.",
+      "ph": "street|jun:walk|tick:wave",
+      "cap": "준비 끝. 길어진 문장 기차가 이제 뉴욕으로 출발한다.",
+      "lines": [
+        { "who": "jun", "en": "*When* I am nervous, I smile, *and* I speak slowly.", "ko": "긴장될 때는 웃고, 천천히 말하는 거야.", "fix": true },
+        { "who": "tick", "ko": "주어, 동사, 그리고 고리. 이제 네 문장은 얼마든지 길어져. 가자, 뉴욕으로!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "접속사는 문장 두 개를 잇는 고리다. 고리 양쪽에는 각각 주어와 동사가 있는 온전한 문장이 온다.",
+    "rows": [
+      { "en": "I like my job, *and* I like my team.", "ko": "나는 내 일을 좋아하고, 우리 팀도 좋아한다.", "note": "접속사 and(그리고): 비슷한 말을 더한다" },
+      { "en": "My English is not perfect, *but* I am ready.", "ko": "내 영어는 완벽하지 않지만, 나는 준비됐다.", "note": "접속사 but(하지만): 반대되는 말을 잇는다" },
+      { "en": "We take a taxi, *or* we walk.", "ko": "우리는 택시를 타거나, 아니면 걷는다.", "note": "접속사 or(아니면): 둘 중 하나" },
+      { "en": "I am tired, *so* I go home early.", "ko": "나는 피곤해서 일찍 집에 간다.", "note": "접속사 so(그래서): so 뒤에 결과" },
+      { "en": "I go home early *because* I am tired.", "ko": "나는 피곤하기 때문에 일찍 집에 간다.", "note": "접속사 because(왜냐하면): because 뒤에 이유" },
+      { "en": "*When* I am tired, I drink coffee.", "ko": "나는 피곤할 때 커피를 마신다.", "note": "접속사 when(~할 때): 앞에 오면 쉼표를 찍는다" },
+      { "en": "I take a taxi *if* it rains.", "ko": "비가 오면 나는 택시를 탄다.", "note": "접속사 if(~하면): 뒤에 오면 쉼표가 없다" }
+    ],
+    "tips": [
+      "because와 so는 한 문장에 같이 쓰지 않습니다. Because I am busy, so…가 아니라 둘 중 하나만 고르세요.",
+      "한 단어로 답하고 싶을 때 주어와 동사를 갖춘 문장으로 말하고 because를 붙여 보세요. Fun. → I like it because it is fun.",
+      "고리 뒤에도 주어를 빼지 않습니다. I am tired, so go home이 아니라 so I go home입니다."
+    ]
+  },
+  "quiz": [
+    { "q": "'나는 바빠서 시간이 없다'를 바르게 쓴 것은?", "o": ["Because I am busy, so I have no time.", "I am busy, so I have no time.", "I am busy, because I have no time."], "a": 1, "why": "so 뒤에 결과가 오며, because와 so는 한 문장에 같이 쓰지 않습니다." },
+    { "q": "'나는 피곤할 때 커피를 마신다'를 바르게 쓴 것은?", "o": ["When I am tired, I drink coffee.", "When I tired, I drink coffee.", "When am tired, I drink coffee."], "a": 0, "why": "when 덩어리 안에도 주어(I)와 동사(am)가 모두 있어야 하고, 앞에 오면 쉼표를 찍습니다." },
+    { "q": "'나는 내 일이 재미있어서 좋아한다'를 바르게 쓴 것은?", "o": ["I like my job so it is fun.", "I like my job because fun.", "I like my job because it is fun."], "a": 2, "why": "because 뒤에는 이유가 주어와 동사를 갖춘 문장(it is fun)으로 와야 합니다." }
+  ]
+}

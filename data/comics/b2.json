@@ -1,0 +1,138 @@
+{
+  "id": "b2",
+  "track": "basic",
+  "unit": 2,
+  "title": "낱말의 종류",
+  "sub": "명사 · 동사 · 형용사 · 부사",
+  "place": "서울 사무실",
+  "hook": "낱말마다 직업이 있다. 직업이 다른 낱말을 앉히면 문장이 삐걱거린다.",
+  "panels": [
+    {
+      "art": "점심 무렵의 서울 사무실 휴게 공간. 팀장 에마(40대 여성, 단발머리, 청록색 재킷)가 머그잔을 들고 준에게 다정하게 묻는다. 준은 영어 교재를 옆구리에 끼고 밝게 웃는다. 탁자 위에 노란 자명종 시계가 놓여 있다.",
+      "ph": "office|emma|jun:face-happy",
+      "cap": "준은 요즘 퇴근 후 영어 수업을 듣는다.",
+      "lines": [
+        { "who": "emma", "en": "Jun, how is your English class?", "ko": "준, 영어 수업은 어때요?" },
+        { "who": "jun", "en": "It is good!", "ko": "좋아요!" }
+      ]
+    },
+    {
+      "art": "준이 두 팔을 크게 벌려 넓은 방을 설명하는 몸짓을 한다. 에마는 고개를 갸웃하며 한쪽 눈썹을 올린다. 두 사람 사이에 방 아이콘과 커다란 화살표 아이콘이 어긋난 순서로 떠 있다.",
+      "ph": "office|jun:wave|emma",
+      "lines": [
+        { "who": "jun", "en": "We study in a room big.", "ko": "큰 방에서 공부해요… 라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "A room… big?", "ko": "방이… 크다고요?" }
+      ]
+    },
+    {
+      "art": "준이 식은땀을 흘리며 말을 잇고, 에마는 다음 말을 기다리듯 몸을 앞으로 기울이고 손바닥을 내민다. 에마의 머리 위에 커다란 물음표와 말줄임표 풍선이 떠 있다.",
+      "ph": "office|jun:face-worried|emma",
+      "lines": [
+        { "who": "jun", "en": "The teacher speaks very quick. But I am happily.", "ko": "선생님 말이 아주 빨라요. 그래도 저는 행복해요… 라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "You are happily… what?", "ko": "행복하게… 뭘 한다고요?" }
+      ]
+    },
+    {
+      "art": "탁자 위 노란 자명종 시계가 팔다리를 펴고 로봇 틱으로 변신해 폴짝 뛰어오른다. 준은 에마 몰래 몸을 돌려 틱에게 속삭이고, 에마는 뒤에서 머그잔을 든 채 기다린다.",
+      "ph": "office|tick:jump|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "잠깐! 낱말마다 직업이 있어. 지금은 직업이 다른 낱말을 그 자리에 앉혔어." },
+        { "who": "jun", "ko": "낱말한테 직업이 있다고?" }
+      ]
+    },
+    {
+      "art": "상상 속의 알록달록한 낱말 마을. 길 왼쪽에는 커다란 이름표를 목에 건 주민들(사람, 의자, 전구 모양)이 서 있고, 오른쪽에는 엔진을 등에 메고 달리는 주민들이 있다. 틱이 마을 안내원 모자를 쓰고 양쪽을 소개한다.",
+      "ph": "idea|tick:wave|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "여기는 낱말 마을이야. 명사는 이름표야. 사람, 물건, 생각의 이름이지. teacher, room, idea처럼." },
+        { "who": "tick", "ko": "동사는 엔진이야. 움직임이나 상태를 말해. speak, study, is처럼." }
+      ],
+      "after": { "type": "formula", "slots": [["The teacher", "명사 (이름)"], ["speaks", "동사 (움직임)"]], "ko": "선생님이 말한다" }
+    },
+    {
+      "art": "낱말 마을의 광장. 커다란 색칠 붓을 든 주민이 이름표를 건 작은 집 모양 주민 바로 앞에 서서 집을 크고 화려하게 칠하고 있다. 붓 주민은 항상 집 주민의 앞쪽에 붙어 선다. 틱이 붓을 가리킨다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "형용사는 색칠 붓이야. 명사가 '어떤' 것인지 칠해 줘. big, happy, quick처럼." },
+        { "who": "tick", "ko": "붓은 명사 바로 앞에 서. 한국어 '큰 방'과 순서가 같아." }
+      ],
+      "after": { "type": "formula", "slots": [["a", "하나"], ["big", "형용사 (어떤)"], ["room", "명사 (이름)"]], "ko": "큰 방" }
+    },
+    {
+      "art": "낱말 마을의 다리 위. 가운데에 등호(=) 모양 주민이 서 있고, 왼쪽에는 이름표를 건 사람 모양 주민, 오른쪽에는 색칠 붓을 든 주민이 서 있다. 붓에서 나온 물감이 등호를 건너 왼쪽 주민을 환한 노란색으로 물들인다.",
+      "ph": "idea|tick:point-l|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "형용사는 am, is, are 뒤에서도 일해. 주어가 '어떤지' 설명하는 거야." },
+        { "who": "jun", "ko": "아, 그래서 I am happily가 아니라 I am happy구나." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "명사 자리 (누가)"], ["am", "be동사"], ["happy", "형용사 (어떤)"]], "ko": "나는 행복하다" }
+    },
+    {
+      "art": "낱말 마을의 작업장. 엔진을 멘 주민의 등에 둥근 조절 손잡이가 달려 있고, 손잡이 주민이 그것을 돌리자 엔진이 빨라졌다 느려졌다 한다. 손잡이 주민은 엔진 뒤쪽에 붙어 있다. 틱이 손잡이를 돌리는 시늉을 한다.",
+      "ph": "idea|tick:stand|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "부사는 동사에 붙는 조절 손잡이야. '어떻게'를 알려 주고, 주로 동사 뒤나 문장 끝에 와." },
+        { "who": "tick", "ko": "형용사에 ly를 붙이면 부사가 돼. quick은 quickly, careful은 carefully." },
+        { "who": "tick", "ko": "very, really도 부사야. 형용사나 다른 부사 앞에서 '얼마나'를 조절해." }
+      ],
+      "after": { "type": "formula", "slots": [["He", "누가"], ["speaks", "동사 (움직임)"], ["quickly", "부사 (어떻게)"]], "ko": "그는 빠르게 말한다" }
+    },
+    {
+      "art": "다시 사무실. 틱이 탁자 위에서 모양이 조금 다른 손잡이 세 개를 저글링하듯 던져 올린다. 하나는 별 모양, 하나는 번개 모양, 하나는 망치 모양이다. 준이 수첩에 받아 적으며 고개를 끄덕인다.",
+      "ph": "office|tick:face-wink|jun:face-think",
+      "cap": "ly를 안 붙이는 부사도 있다.",
+      "lines": [
+        { "who": "tick", "ko": "예외도 있어. good의 부사는 well이야. fast와 hard는 ly 없이 그대로 부사로 써." }
+      ],
+      "after": { "type": "formula", "slots": [["She", "누가"], ["speaks", "동사"], ["English", "명사 (무엇을)"], ["well", "부사 (어떻게)"]], "ko": "그녀는 영어를 잘한다" }
+    },
+    {
+      "art": "준이 에마 쪽으로 돌아서서 두 팔로 넓은 방을 그려 보이며 또박또박 말한다. 에마가 환하게 웃으며 고개를 끄덕인다. 준의 어깨 위에 작은 틱이 색칠 붓을 들고 앉아 있다.",
+      "ph": "office|jun:wave|emma|tick:face-smile",
+      "cap": "형용사는 명사 앞에.",
+      "lines": [
+        { "who": "jun", "en": "We study in *a big room*.", "ko": "저희는 큰 방에서 공부해요.", "fix": true },
+        { "who": "emma", "en": "Oh, a big room. Nice!", "ko": "아, 큰 방이요. 좋네요!" }
+      ]
+    },
+    {
+      "art": "준이 손을 입 앞에서 빠르게 움직여 말이 빠른 선생님을 흉내 낸 뒤 가슴에 손을 얹고 웃는다. 에마가 손뼉을 치며 칭찬한다. 틱은 준의 어깨에서 조절 손잡이를 돌리는 시늉을 한다.",
+      "ph": "office|jun:face-proud|emma|tick:face-happy",
+      "lines": [
+        { "who": "jun", "en": "The teacher speaks *very quickly*. But I am *happy*.", "ko": "선생님이 아주 빠르게 말해요. 그래도 저는 행복해요.", "fix": true },
+        { "who": "emma", "en": "Good! You speak English *well*, Jun.", "ko": "좋아요! 준은 영어를 잘하네요." }
+      ]
+    },
+    {
+      "art": "준이 주먹을 불끈 쥐고 의욕 넘치는 표정을 짓는다. 에마는 웃으며 엄지를 든다. 틱이 준의 머리 위로 뛰어올라 한 손가락을 세우고 주의를 준다. 창밖으로 점심 햇살이 들어온다.",
+      "ph": "office|jun:face-proud|emma|tick:jump",
+      "cap": "다음 장: 명사는 왜 혼자 못 다닐까? a와 the.",
+      "lines": [
+        { "who": "jun", "en": "Thank you! I study *hard*.", "ko": "감사합니다! 저 열심히 공부해요.", "fix": true },
+        { "who": "tick", "ko": "잘했어! hard는 그대로 '열심히'야. hardly라고 하면 '거의 안 한다'가 되니까 조심해!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "명사는 이름, 동사는 움직임·상태, 형용사는 명사를 꾸미고, 부사는 동사·형용사·문장을 꾸민다. 형용사는 명사 앞, 부사는 주로 동사 뒤나 문장 끝에 온다.",
+    "rows": [
+      { "en": "The *teacher* *speaks*.", "ko": "선생님이 말한다.", "note": "명사(이름) + 동사(움직임·상태)" },
+      { "en": "a *big* room", "ko": "큰 방", "note": "형용사는 명사 바로 앞에서 꾸민다" },
+      { "en": "The room is *big*.", "ko": "그 방은 크다.", "note": "형용사는 be동사 뒤에서 주어를 설명한다" },
+      { "en": "He speaks *slowly*.", "ko": "그는 천천히 말한다.", "note": "부사는 동사를 꾸민다 (어떻게)" },
+      { "en": "quick → *quickly*, careful → *carefully*", "ko": "빠른 → 빠르게, 조심스러운 → 조심스럽게", "note": "형용사 + ly = 부사" },
+      { "en": "It is *very* big. I *really* like it.", "ko": "그것은 아주 크다. 나는 그것을 정말 좋아한다.", "note": "부사 very, really는 '얼마나'를 조절한다" },
+      { "en": "She speaks English *well*. He works *hard*.", "ko": "그녀는 영어를 잘한다. 그는 열심히 일한다.", "note": "예외 부사: good → well, hard·fast는 그대로" }
+    ],
+    "tips": [
+      "am, is, are 뒤에서 주어를 설명할 때는 형용사를 씁니다. I am happy. (happily 아님)",
+      "speak, work, drive 같은 동사를 꾸밀 때는 부사를 씁니다. He speaks quickly. (quick 아님)",
+      "hard는 '열심히', hardly는 '거의 ~않다'로 뜻이 전혀 다릅니다."
+    ]
+  },
+  "quiz": [
+    { "q": "'그녀는 조심해서 운전한다'를 바르게 쓴 것은?", "o": ["She drives careful.", "She carefully drive.", "She drives carefully."], "a": 2, "why": "동사 drives를 꾸미는 말은 부사라서 careful에 ly를 붙인 carefully를 동사 뒤에 씁니다." },
+    { "q": "'나는 행복하다'를 바르게 쓴 것은?", "o": ["I am happy.", "I am happily.", "I happy am."], "a": 0, "why": "be동사 am 뒤에서 주어가 어떤지 설명하는 말은 형용사 happy입니다." },
+    { "q": "'큰 방'을 바르게 쓴 것은?", "o": ["a room big", "a big room", "a bigly room"], "a": 1, "why": "형용사 big은 명사 room 바로 앞에 옵니다." }
+  ]
+}

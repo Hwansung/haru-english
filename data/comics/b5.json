@@ -1,0 +1,137 @@
+{
+  "id": "b5",
+  "track": "basic",
+  "unit": 5,
+  "title": "자리와 때를 알려 주는 말",
+  "sub": "at · on · in · to · from · with · for · by · about",
+  "place": "서울, 회사 앞 식당",
+  "hook": "'월요일에', '사무실로'의 '에'와 '로'는 영어에서 어디로 갔을까? 명사 앞에 붙는다.",
+  "panels": [
+    {
+      "art": "점심시간의 밝은 식당. 팀장 에마(40대 여성, 단발머리, 청록색 재킷)와 준이 마주 앉아 있다. 에마가 숟가락을 든 채 벽에 걸린 숫자 없는 달력을 눈짓으로 가리키며 묻는다. 식탁 위 준의 가방 옆에 노란 자명종 시계가 놓여 있다.",
+      "ph": "restaurant|emma|jun:front",
+      "cap": "점심시간, 회사 앞 식당.",
+      "lines": [
+        { "who": "emma", "en": "Jun, when is your meeting with Mike?", "ko": "준, 마이크와 회의가 언제예요?" }
+      ]
+    },
+    {
+      "art": "준이 젓가락을 든 채 자신 있게 대답한다. 준의 머리 위에 숫자 없는 달력 아이콘과 해 뜨는 아이콘이 둥둥 떠 있지만 서로 이어지지 않고 따로 논다. 에마는 고개를 갸웃한다.",
+      "ph": "restaurant|jun:face-basic|emma",
+      "lines": [
+        { "who": "jun", "en": "Meeting is Monday at morning.", "ko": "회의는 월요일 아침에 있어요… 라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "Sorry, when?", "ko": "미안해요, 언제요?" }
+      ]
+    },
+    {
+      "art": "준이 식은땀을 흘리며 손목시계를 톡톡 두드리고 말을 잇는다. 에마의 머리 위 생각 구름 속에 택시 모양으로 생긴 우스꽝스러운 사무실 건물이 바퀴를 달고 굴러간다. 에마는 어리둥절한 표정이다.",
+      "ph": "restaurant|jun:face-worried|emma",
+      "lines": [
+        { "who": "jun", "en": "In 9 o'clock. I go office taxi.", "ko": "9시에요. 택시로 사무실에 가요… 라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "An office taxi? What is that?", "ko": "사무실 택시요? 그게 뭐예요?" }
+      ]
+    },
+    {
+      "art": "식탁 위 노란 자명종 시계가 팔다리를 펴고 로봇 틱으로 변해 물컵 옆으로 폴짝 뛰어오른다. 준은 손으로 입을 가리고 틱 쪽으로 몸을 숙인다. 에마는 영문을 모른 채 국을 떠먹는다.",
+      "ph": "restaurant|tick:jump|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "잠깐! 낱말은 다 맞았어. 명사 앞에 붙는 작은 말이 빠지거나 바뀌었을 뿐이야." },
+        { "who": "jun", "ko": "작은 말? '~에', '~로' 같은 거?" }
+      ]
+    },
+    {
+      "art": "상상 속 하얀 공간. 커다란 건물 모양 블록 하나가 가운데 놓여 있고, 작은 자석 조각이 그 블록의 앞쪽에 철컥 달라붙는다. 옆에는 같은 블록의 뒤쪽에 자석이 붙은 그림이 흐릿하게 비교되어 있다. 틱이 앞에 붙은 자석을 가리킨다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "명사 앞에 붙어서 어디, 언제, 어떻게를 알려 주는 말이 있어. 그게 전치사(앞에 붙는 말)야." },
+        { "who": "tick", "ko": "한국어는 '서울에서'처럼 뒤에 붙지만, 영어는 in Seoul처럼 앞에 붙어." }
+      ],
+      "after": { "type": "formula", "slots": [["in", "전치사 (~에서)"], ["Seoul", "명사"]], "ko": "서울에서" }
+    },
+    {
+      "art": "상상 속 공간에 세 가지 물건이 나란히 놓여 있다. 왼쪽은 지도에 꽂힌 빨간 핀 하나, 가운데는 넓은 책상 판 위에 얹힌 공, 오른쪽은 뚜껑이 열린 상자 안에 들어 있는 공. 크기가 점점 커진다. 틱이 세 물건을 차례로 짚는다.",
+      "ph": "idea|tick:point-l|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "크기 세 가지만 기억해. at은 콕 찍은 점, on은 닿아 있는 면, in은 안에 들어간 상자야." },
+        { "who": "jun", "ko": "점, 면, 상자. 점점 커지네." }
+      ],
+      "after": { "type": "formula", "slots": [["at the door", "점: 문 앞에"], ["on the desk", "면: 책상 위에"], ["in the box", "상자: 상자 안에"]], "ko": "문 앞에 · 책상 위에 · 상자 안에" }
+    },
+    {
+      "art": "같은 세 가지 물건 위에 시간 소품이 얹혀 있다. 빨간 핀 위에는 숫자 없는 시계의 바늘 끝, 책상 판 위에는 숫자 없는 달력에서 뜯어낸 네모 한 칸, 상자 안에는 숫자 없는 달력 한 장이 통째로 들어 있다. 준이 손가락으로 크기를 재 본다.",
+      "ph": "idea|tick:stand|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "시간도 똑같아. 시각은 점이라 at, 요일과 날짜는 면이라 on, 달과 해는 상자라 in." },
+        { "who": "jun", "ko": "그럼 아침, 오후처럼 긴 덩어리도 상자네. in the morning!" }
+      ],
+      "after": { "type": "formula", "slots": [["at 9 o'clock", "시각 = 점"], ["on Monday", "요일 = 면"], ["in May", "달 = 상자"]], "ko": "9시에 · 월요일에 · 5월에" }
+    },
+    {
+      "art": "상상 속 갈림길에 표지판 여섯 개가 서 있다. 표지판에는 글자 대신 그림이 있다. 앞으로 뻗은 화살표, 출발점에서 나오는 화살표, 손잡은 두 사람, 리본 달린 선물, 택시, 말풍선. 틱이 교통경찰 모자를 쓰고 호루라기를 분다.",
+      "ph": "idea|tick:wave|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "to는 '~로', from은 '~에서부터'. with는 '~와 함께', for는 '~를 위해'." },
+        { "who": "tick", "ko": "by는 '~을 타고, ~로'. by taxi, by email처럼. about은 '~에 대해'야." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "주어"], ["go", "동사"], ["to the office", "어디로"], ["by taxi", "무엇으로"]], "ko": "나는 택시로 사무실에 간다" }
+    },
+    {
+      "art": "다시 식당. 틱이 물컵 뒤에 숨어 작은 블록 두 개를 문장 기차의 맨 뒤 칸에 차례로 붙이는 시늉을 한다. 준이 고개를 끄덕이고 에마를 똑바로 보며 입을 연다. 에마가 귀를 기울인다.",
+      "ph": "restaurant|tick:stand|jun:face-think|emma",
+      "cap": "전치사 덩어리는 문장 뒤쪽에.",
+      "lines": [
+        { "who": "tick", "ko": "전치사 덩어리는 보통 문장 뒤쪽에 붙여. '어디'가 먼저, '언제'가 그 뒤야." },
+        { "who": "jun", "en": "The meeting is *on* Monday *in* the morning.", "ko": "회의는 월요일 아침에 있어요.", "fix": true }
+      ],
+      "after": { "type": "formula", "slots": [["I", "주어"], ["work", "동사"], ["in Seoul", "어디서"], ["on Monday", "언제"]], "ko": "나는 월요일에 서울에서 일한다" }
+    },
+    {
+      "art": "에마가 환하게 웃으며 손목시계를 가리켜 묻는다. 준은 창밖에 지나가는 노란 택시를 손으로 가리키며 대답한다. 에마의 생각 구름 속 택시 모양 사무실이 평범한 사무실 건물과 택시로 나뉜다.",
+      "ph": "restaurant|emma|jun:wave",
+      "lines": [
+        { "who": "emma", "en": "I see! What time?", "ko": "그렇군요! 몇 시에요?" },
+        { "who": "jun", "en": "*At* 9 o'clock. I go *to* the office *by* taxi.", "ko": "9시에요. 저는 택시로 사무실에 가요.", "fix": true }
+      ]
+    },
+    {
+      "art": "준이 수첩을 펴 보이며 비행기 그림을 가리킨다. 에마는 고개를 끄덕이며 휴대폰의 편지 봉투 아이콘을 손가락으로 톡 친다. 틱은 물컵 뒤에서 엄지를 든다.",
+      "ph": "restaurant|jun:face-proud|emma|tick:face-smile",
+      "lines": [
+        { "who": "emma", "en": "Is the meeting *about* the trip?", "ko": "회의는 출장에 대한 거예요?" },
+        { "who": "jun", "en": "Yes. It is *about* the New York trip.", "ko": "네. 뉴욕 출장에 대한 거예요.", "fix": true },
+        { "who": "emma", "en": "Good. Please send the file *to* me *by* email.", "ko": "좋아요. 파일은 이메일로 저에게 보내 주세요." }
+      ]
+    },
+    {
+      "art": "식당 계산대 앞. 준이 포장 커피 한 잔을 두 손으로 에마에게 내민다. 에마는 놀라며 기쁘게 받는다. 준의 가방 위에서 틱이 빙글 돌며 좋아한다.",
+      "ph": "restaurant|jun:face-happy|emma|tick:spin",
+      "cap": "다음 장: 궁금한 것은 어떻게 물을까?",
+      "lines": [
+        { "who": "jun", "en": "This coffee is *for* you. It is *from* me.", "ko": "이 커피는 팀장님을 위한 거예요. 제가 드리는 거예요.", "fix": true },
+        { "who": "emma", "en": "Thank you, Jun!", "ko": "고마워요, 준!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "전치사(앞에 붙는 말)는 명사 앞에 붙어 어디, 언제, 어떻게를 알려 준다. at은 점, on은 면, in은 상자로 고른다.",
+    "rows": [
+      { "en": "*at* the door / *at* 7 o'clock", "ko": "문 앞에 / 7시에", "note": "전치사 at: 한 점 (지점, 시각)" },
+      { "en": "*on* the desk / *on* Monday", "ko": "책상 위에 / 월요일에", "note": "전치사 on: 닿아 있는 면 (요일, 날짜)" },
+      { "en": "*in* the box / *in* May / *in* 2026 / *in* the morning", "ko": "상자 안에 / 5월에 / 2026년에 / 아침에", "note": "전치사 in: 상자 안 (달, 해, 긴 덩어리)" },
+      { "en": "I go *to* the office. / I am *from* Korea.", "ko": "나는 사무실로 간다. / 나는 한국에서 왔다.", "note": "전치사 to: ~로, from: ~에서부터" },
+      { "en": "I work *with* Mike. / This is *for* you.", "ko": "나는 마이크와 함께 일한다. / 이것은 당신을 위한 것이다.", "note": "전치사 with: ~와 함께, for: ~를 위해" },
+      { "en": "I go *by* taxi. / It is *about* the trip.", "ko": "나는 택시로 간다. / 그것은 출장에 대한 것이다.", "note": "전치사 by: ~을 타고, ~로, about: ~에 대해" },
+      { "en": "I work *in* Seoul *on* Monday.", "ko": "나는 월요일에 서울에서 일한다.", "note": "전치사 덩어리는 문장 뒤쪽에, 어디 다음에 언제" }
+    ],
+    "tips": [
+      "한국어 '~에'는 영어에서 at, on, in 셋으로 갈립니다. 점인지, 면인지, 상자인지 크기로 고르세요.",
+      "전치사 뒤에 대명사가 오면 목적어 자리 모양을 씁니다. with me, for him, to us.",
+      "home 앞에는 to를 붙이지 않습니다. I go to the office. / I go home."
+    ]
+  },
+  "quiz": [
+    { "q": "'회의는 3시에 있다'를 바르게 쓴 것은?", "o": ["The meeting is in 3 o'clock.", "The meeting is on 3 o'clock.", "The meeting is at 3 o'clock."], "a": 2, "why": "시각은 콕 찍은 한 점이므로 at을 씁니다." },
+    { "q": "'나는 월요일에 일한다'를 바르게 쓴 것은?", "o": ["I work on Monday.", "I work at Monday.", "I on Monday work."], "a": 0, "why": "요일은 면이므로 on을 쓰고, 전치사 덩어리는 문장 뒤쪽에 붙입니다." },
+    { "q": "'나는 버스로 사무실에 간다'를 바르게 쓴 것은?", "o": ["I go office bus.", "I go to the office by bus.", "I by bus go the office."], "a": 1, "why": "'~로' 가는 곳 앞에는 to, 타는 것 앞에는 by를 명사 앞에 붙입니다." }
+  ]
+}

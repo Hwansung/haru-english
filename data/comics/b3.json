@@ -1,0 +1,139 @@
+{
+  "id": "b3",
+  "track": "basic",
+  "unit": 3,
+  "title": "하나와 여럿, a와 the",
+  "sub": "a/an · the · -s · some",
+  "place": "서울 사무실과 식당",
+  "hook": "영어 명사는 맨몸으로 못 다닌다. 아무거나 하나면 a, 바로 그것이면 the.",
+  "panels": [
+    {
+      "art": "오전의 서울 사무실. 팀장 에마(40대 여성, 단발머리, 청록색 재킷)가 지갑을 들고 준의 책상 옆에 서서 식당 쪽을 손으로 가리킨다. 준은 서류를 급히 챙기며 올려다본다. 책상 위에 노란 자명종 시계가 놓여 있다.",
+      "ph": "office|emma|jun:front",
+      "cap": "점심시간 직전, 서울 사무실.",
+      "lines": [
+        { "who": "emma", "en": "Jun, let's have lunch together.", "ko": "준, 같이 점심 먹어요." }
+      ]
+    },
+    {
+      "art": "준이 미안한 얼굴로 서류 뭉치를 들어 보이고, 다른 손으로는 글씨 쓰는 시늉을 한다. 에마는 눈을 가늘게 뜨고 로봇처럼 팔을 꺾어 흉내 내며 웃음을 참는다.",
+      "ph": "office|jun:face-worried|emma",
+      "lines": [
+        { "who": "jun", "en": "Sorry. I have meeting. I need pen.", "ko": "죄송해요. 회의가 있어요. 펜이 필요해요… 라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "Meeting? Pen? You sound like a robot.", "ko": "회의? 펜? 로봇처럼 말하네요." }
+      ]
+    },
+    {
+      "art": "준이 당황해서 두 손으로 서류 더미가 높이 쌓인 모양을 그려 보인다. 에마는 고개를 갸웃하며 손을 귀에 가져다 댄다. 에마의 머리 위에 커다란 물음표가 떠 있다.",
+      "ph": "office|jun:face-puzzled|emma",
+      "lines": [
+        { "who": "jun", "en": "And I need many informations.", "ko": "그리고 정보가 많이 필요해요… 라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "Many… what?", "ko": "많은… 뭐요?" }
+      ]
+    },
+    {
+      "art": "책상 위 노란 자명종 시계가 팔다리를 펴고 로봇 틱으로 변신해 폴짝 뛰어오른다. 틱은 두 팔을 허리에 얹고 억울하다는 표정을 짓는다. 준은 놀라 의자째 뒤로 밀려난다.",
+      "ph": "office|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "tick", "ko": "로봇인 나도 그렇게는 안 말해! 명사를 맨몸으로 내보냈잖아." },
+        { "who": "jun", "ko": "맨몸? 그럼 뭘 입혀야 하는데?" }
+      ]
+    },
+    {
+      "art": "상상 속의 어두컴컴한 명사 창고. 높은 선반마다 상자가 가득하다. 창고 문 앞에 펜 모양 인형이 맨몸으로 떨고 서 있고, 문지기 차림의 틱이 손전등을 들고 한 손으로 막아선다. 문 옆에 작은 모자와 긴 꼬리 장식이 걸려 있다.",
+      "ph": "idea|tick:stand|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "여기는 명사 창고야. meeting, pen처럼 하나, 둘 셀 수 있는 명사는 혼자 못 나가." },
+        { "who": "tick", "ko": "앞에 a나 the를 붙이거나, 여럿이면 뒤에 s를 붙여야 해." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "누가"], ["have", "한다"], ["a meeting", "a + 명사"]], "ko": "나는 회의가 있다" }
+    },
+    {
+      "art": "명사 창고 안. 똑같이 생긴 펜이 가득 든 커다란 상자에 틱이 눈을 감은 채 손을 넣어 아무 펜이나 하나 꺼내 든다. 준은 옆에서 상자 안을 들여다본다. 어떤 펜이 뽑혀도 상관없다는 듯 틱이 어깨를 으쓱한다.",
+      "ph": "idea|tick:face-wink|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "a는 상자에서 아무거나 하나 꺼내는 거야. 어느 것이든 괜찮을 때, 처음 말할 때 써." },
+        { "who": "tick", "ko": "소리가 '아, 에, 이, 오, 우'로 시작하면 an이야. an email, an hour처럼." },
+        { "who": "jun", "ko": "hour는 h로 시작하는데? 아, 글자가 아니라 소리가 '아'로 시작하는구나." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "누가"], ["need", "한다"], ["a pen", "아무 펜 하나"]], "ko": "나는 펜이 (하나) 필요하다" }
+    },
+    {
+      "art": "어두운 명사 창고. 틱이 손전등을 켜서 선반 위의 수많은 펜 가운데 파란 펜 하나만 동그란 빛으로 딱 비춘다. 준과 틱이 함께 그 펜을 바라보고, 준이 손가락으로 그 펜을 가리킨다. 나머지 펜들은 어둠 속에 묻혀 있다.",
+      "ph": "idea|tick:point-r|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "the는 손전등이야. 너도 나도 아는 바로 그것을 딱 비추는 거지." },
+        { "who": "jun", "ko": "아까 말한 그 펜, 지금 눈앞에 보이는 그 펜이면 the구나." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "누가"], ["need", "한다"], ["the pen", "바로 그 펜"]], "ko": "나는 (바로) 그 펜이 필요하다" }
+    },
+    {
+      "art": "명사 창고의 밝은 통로. 펜 인형 여러 개가 줄지어 서 있고 맨 뒤 인형에 긴 꼬리 장식이 달려 있다. 그 옆에는 상자 여러 개가 쌓여 있고, 조금 떨어진 곳에는 어른 남자, 어른 여자, 아이들 인형이 옷을 갈아입은 듯 전혀 다른 모습으로 모여 있다.",
+      "ph": "idea|tick:point-l|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "여럿이면 뒤에 s를 붙여. meetings, pens. box처럼 s, x, sh, ch로 끝나면 es야. boxes." },
+        { "who": "tick", "ko": "모양이 아예 바뀌는 것도 있어. people, children, men, women." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "누가"], ["have", "한다"], ["two", "몇 개"], ["meetings", "명사 + s"]], "ko": "나는 회의가 두 개 있다" }
+    },
+    {
+      "art": "명사 창고의 구석. 커다란 수조에 물이 출렁이고, 그 옆 통에는 커피가 가득하다. 틱이 물을 손으로 집으려 하지만 손가락 사이로 흘러내린다. 틱은 다른 손에 든 컵으로 물을 떠서 준에게 내민다.",
+      "ph": "idea|tick:face-think|jun:face-think",
+      "cap": "하나, 둘 셀 수 없는 것도 있다.",
+      "lines": [
+        { "who": "tick", "ko": "water, coffee, information, advice, money는 셀 수 없는 명사야. a도 s도 안 붙여." },
+        { "who": "tick", "ko": "양을 말할 땐 some이나 a cup of를 써. some water, a cup of coffee처럼." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "누가"], ["need", "한다"], ["some", "조금"], ["information", "셀 수 없는 명사"]], "ko": "나는 정보가 좀 필요하다" }
+    },
+    {
+      "art": "다시 사무실. 준이 서류를 가슴에 안고 또박또박 말한다. 에마가 웃으며 책상 위 연필꽂이에서 파란 펜 하나를 집어 준에게 건넨다. 준의 어깨 위에 작은 틱이 손전등을 들고 앉아 그 펜을 비춘다.",
+      "ph": "office|jun:face-proud|emma|tick:face-smile",
+      "cap": "명사에 옷을 입혀서.",
+      "lines": [
+        { "who": "jun", "en": "Sorry. I have *a meeting*. I need *a pen*.", "ko": "죄송해요. 회의가 있어요. 펜이 하나 필요해요.", "fix": true },
+        { "who": "emma", "en": "Here. Take *the* blue pen.", "ko": "여기요. 이 파란 펜 가져가요." }
+      ]
+    },
+    {
+      "art": "준이 받은 파란 펜을 들고 한 가지를 더 부탁하고, 에마는 노트북 화면을 준 쪽으로 돌려 편지 봉투 아이콘을 손가락으로 가리킨다. 틱은 책상 위에서 엄지를 든다.",
+      "ph": "office|jun:front|emma|tick:face-happy",
+      "lines": [
+        { "who": "jun", "en": "I need *some information* about *the meeting*.", "ko": "그 회의에 대한 정보가 좀 필요해요.", "fix": true },
+        { "who": "emma", "en": "Sure. I have *an email* for you.", "ko": "그럼요. 준에게 줄 이메일이 하나 있어요." }
+      ]
+    },
+    {
+      "art": "회의가 끝난 뒤의 아늑한 식당. 준과 에마가 마주 앉아 있고, 앞치마를 두른 직원이 주문을 받는다. 준이 손가락으로 컵 모양을 만들어 보이며 자신 있게 주문한다. 준의 가방에서 틱이 고개를 내밀고 윙크한다.",
+      "ph": "restaurant|staff|jun:face-happy|tick:face-wink",
+      "cap": "다음 장: 같은 이름을 되풀이하지 않는 법.",
+      "lines": [
+        { "who": "staff", "en": "Anything to drink?", "ko": "마실 것은요?" },
+        { "who": "jun", "en": "*A cup of* coffee and *some water*, please.", "ko": "커피 한 잔이랑 물 좀 주세요.", "fix": true },
+        { "who": "tick", "ko": "하나면 a, 바로 그것이면 the, 여럿이면 s. 셀 수 없으면 some!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "셀 수 있는 명사는 혼자 쓰지 않는다. 아무거나 하나면 a/an, 서로 아는 바로 그것이면 the, 여럿이면 뒤에 s를 붙인다.",
+    "rows": [
+      { "en": "I have *a* meeting.", "ko": "나는 회의가 있다.", "note": "셀 수 있는 명사 하나: a + 명사 (아무거나 하나, 처음 말하는 것)" },
+      { "en": "*an* email, *an* hour", "ko": "이메일 하나, 한 시간", "note": "모음 소리 앞에서는 an (hour는 h 소리가 안 난다)" },
+      { "en": "I need *the* pen.", "ko": "나는 그 펜이 필요하다.", "note": "the: 너도 나도 아는 바로 그것" },
+      { "en": "two meeting*s*, three box*es*", "ko": "회의 두 개, 상자 세 개", "note": "여럿(복수): 명사 + s, 또는 es" },
+      { "en": "*people*, *children*, *men*, *women*", "ko": "사람들, 아이들, 남자들, 여자들", "note": "모양이 바뀌는 복수 (person, child, man, woman)" },
+      { "en": "I need *some* information.", "ko": "나는 정보가 좀 필요하다.", "note": "셀 수 없는 명사: a와 s를 붙이지 않는다" },
+      { "en": "*a cup of* coffee, *a glass of* water", "ko": "커피 한 잔, 물 한 잔", "note": "셀 수 없는 명사는 그릇으로 센다" }
+    ],
+    "tips": [
+      "명사를 말하기 전에 '셀 수 있나?'를 먼저 생각하세요. 셀 수 있는데 하나라면 a나 the가 꼭 필요합니다.",
+      "처음 꺼낼 때는 a, 그다음부터는 the입니다. I have a meeting. The meeting is long.",
+      "information, advice, money, water는 한국어로는 셀 수 있을 것 같아도 영어에서는 a와 s를 붙이지 않습니다."
+    ]
+  },
+  "quiz": [
+    { "q": "'나는 회의가 있다'를 바르게 쓴 것은?", "o": ["I have meeting.", "I have a meeting.", "I have an meeting."], "a": 1, "why": "meeting은 셀 수 있는 명사라서 혼자 못 쓰고, 자음 소리로 시작하므로 a를 붙입니다." },
+    { "q": "\"I need ___ hour.\"의 빈칸에 알맞은 것은?", "o": ["an", "a", "many"], "a": 0, "why": "hour는 h 소리가 나지 않고 모음 소리로 시작하므로 an을 씁니다." },
+    { "q": "'나는 정보가 좀 필요하다'를 바르게 쓴 것은?", "o": ["I need an information.", "I need some informations.", "I need some information."], "a": 2, "why": "information은 셀 수 없는 명사라서 a(an)도 s도 붙이지 않고 some을 씁니다." }
+  ]
+}

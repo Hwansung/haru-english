@@ -1,0 +1,141 @@
+{
+  "id": "b6",
+  "track": "basic",
+  "unit": 6,
+  "title": "궁금한 것을 묻는 말",
+  "sub": "What · Who · Where · When · Why · How",
+  "place": "회사 앞 식당, 점심시간",
+  "hook": "'You live where?'는 왜 어색할까? 궁금한 조각을 낚아 문장 맨 앞으로 끌어오면 질문이 된다.",
+  "panels": [
+    {
+      "art": "점심시간의 아담한 한식당. 준이 창가 식탁에 먼저 앉아 물잔을 만지작거리고 있고, 팀장 에마(40대 여성, 단발머리, 청록색 재킷)가 숨을 몰아쉬며 급히 문을 열고 들어온다. 준의 가방 옆에 노란 자명종 시계가 달려 있다.",
+      "ph": "restaurant|emma|jun:front",
+      "cap": "점심시간, 회사 앞 식당.",
+      "lines": [
+        { "who": "emma", "en": "Sorry, Jun! Let's practice English at lunch.", "ko": "미안해요, 준! 점심 먹으면서 영어 연습해요." },
+        { "who": "jun", "ko": "(좋아, 왜 늦으셨는지부터 영어로 물어보자.)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 자신 있게 손을 들고 묻는다. 준의 머리 위 생각 구름에는 물음표 아이콘이 문장 조각들 한가운데에 끼어 있다. 맞은편에 앉은 에마는 눈을 깜빡이며 고개를 갸웃한다.",
+      "ph": "restaurant|jun:face-basic|emma",
+      "cap": "한국어 순서 그대로 말이 나온다.",
+      "lines": [
+        { "who": "jun", "en": "Why you are late?", "ko": "왜 늦으셨어요? …라고 물은 건데.", "bad": true },
+        { "who": "emma", "en": "Hmm? Is that a question?", "ko": "음? 지금 물어본 거예요?" }
+      ]
+    },
+    {
+      "art": "준이 차림표를 펼쳐 에마 쪽으로 불쑥 내밀며 연달아 묻는다. 이마에 땀방울이 맺혀 있다. 에마는 몸을 살짝 뒤로 빼며 놀란 표정을 짓고, 주문을 받으러 온 직원도 수첩을 든 채 얼어붙어 있다.",
+      "ph": "restaurant|jun:face-worried|emma|staff",
+      "lines": [
+        { "who": "jun", "en": "What you want?", "ko": "뭐 드실래요? …라고 한 건데.", "bad": true },
+        { "who": "jun", "en": "You live where?", "ko": "어디 사세요? …라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "Wow, are you angry?", "ko": "와, 화났어요?" }
+      ]
+    },
+    {
+      "art": "준의 가방에 달려 있던 노란 자명종 시계가 팔다리를 펴고 로봇 틱으로 변해 식탁 위 수저통 옆으로 폴짝 뛰어오른다. 준은 차림표로 입을 가리고 틱 쪽으로 몸을 숙인다. 에마는 물을 마시며 기다린다.",
+      "ph": "restaurant|tick:jump|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "잠깐! 궁금한 조각이 한국어 자리에 그대로 있어. 영어는 그 조각이 문장 맨 앞으로 와야 해." },
+        { "who": "jun", "ko": "맨 앞으로? 그걸 어떻게 끌어와?" }
+      ]
+    },
+    {
+      "art": "상상 속 잔잔한 연못 낚시터. 물 위에 네모난 문장 조각 부표들이 한 줄로 떠 있고, 줄 맨 끝 조각만 물음표 무늬가 있는 반짝이는 물고기다. 밀짚모자를 쓴 틱이 낚싯대로 그 물고기를 낚아 줄 맨 앞으로 휙 끌어온다. 점선 화살표가 물고기가 날아가는 길을 보여 준다.",
+      "ph": "idea|tick:point-l|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "모르는 조각은 물음표 물고기로 바꿔. 이게 의문사(묻는 말)야. 어디가 궁금하면 where지." },
+        { "who": "tick", "ko": "그 물고기를 낚아서 문장 맨 앞으로 끌어오는 거야." }
+      ],
+      "after": { "type": "formula", "slots": [["Where", "의문사 (어디)"], ["do", "도우미"], ["you", "주어"], ["live?", "동사"]], "ko": "어디 사세요?" }
+    },
+    {
+      "art": "연못 위에 문장 조각 부표 줄이 두 개 나란히 떠 있다. 두 줄 모두 맨 앞에 물음표 물고기가 올라앉아 있고, 그 뒤의 조각들은 얌전히 순서대로 줄지어 있다. 틱이 낚싯대 끝으로 물고기 뒤의 조각들을 차례로 짚고, 준은 손가락으로 따라 센다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "의문사 뒤는 이미 배운 질문 순서 그대로야. Are you late? 앞에 Why만 얹으면 돼." },
+        { "who": "jun", "ko": "아, Why you are가 아니라 Why are you구나. 뒤는 질문 모양 그대로!" }
+      ],
+      "after": { "type": "formula", "slots": [["Why", "의문사 (왜)"], ["are", "="], ["you", "주어"], ["late?", "보어"]], "ko": "왜 늦었어요?" }
+    },
+    {
+      "art": "틱이 낚시 바구니를 활짝 열어 보인다. 바구니 안에는 물고기 여섯 마리가 들어 있고, 몸에 각각 상자, 사람, 지도 핀, 숫자 없는 달력, 말풍선 속 물음표, 스패너 아이콘이 그려져 있다. 스패너 물고기 옆에는 동전, 구슬 여러 개, 긴 자를 문 새끼 물고기 세 마리가 따라다닌다.",
+      "ph": "idea|tick:wave|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "의문사는 여섯 마리야. what 무엇, who 누구, where 어디, when 언제, why 왜, how 어떻게." },
+        { "who": "tick", "ko": "how는 짝꿍도 있어. how much 얼마, how many 몇 개, how long 얼마나 오래." }
+      ],
+      "after": { "type": "formula", "slots": [["How much", "의문사 (얼마)"], ["is", "="], ["this?", "주어"]], "ko": "이거 얼마예요?" }
+    },
+    {
+      "art": "연못 위 문장 조각 부표 줄. 이번에는 사람 아이콘이 그려진 물음표 물고기가 처음부터 줄 맨 앞자리에 떠 있다. 틱은 낚싯대를 어깨에 걸친 채 할 일이 없다는 듯 누워 쉬고, 초록색 도우미 로봇도 연못가 의자에 앉아 손을 흔든다.",
+      "ph": "idea|tick:face-wink|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "'누가'를 모르면 주어 자리가 물고기야. 이미 맨 앞이라 낚을 것도, 도우미도 필요 없어." },
+        { "who": "tick", "ko": "who 뒤에 바로 동사를 써. 동사에는 he, she처럼 s를 붙여." }
+      ],
+      "after": { "type": "formula", "slots": [["Who", "의문사 = 주어"], ["works", "동사"], ["here?", "어디서"]], "ko": "누가 여기서 일해요?" }
+    },
+    {
+      "art": "다시 식당. 준이 숨을 고르고 허공에서 낚싯대를 당기는 시늉을 한 뒤 에마를 바라보며 또박또박 묻는다. 틱은 수저통 뒤에 숨어 작은 낚싯대를 들고 응원한다. 에마의 표정이 환하게 풀린다.",
+      "ph": "restaurant|jun:face-think|emma|tick:stand",
+      "cap": "의문사를 맨 앞으로, 뒤는 질문 순서 그대로.",
+      "lines": [
+        { "who": "jun", "en": "*Why are* you late?", "ko": "왜 늦으셨어요?", "fix": true },
+        { "who": "emma", "en": "A long meeting. Sorry!", "ko": "회의가 길었어요. 미안해요!" }
+      ]
+    },
+    {
+      "art": "준이 한결 편안한 얼굴로 몸을 앞으로 기울여 묻고, 에마는 창밖 강 쪽을 손으로 가리키며 대답한다. 창밖 멀리 강과 다리가 보인다. 틱이 수저통 위에서 엄지를 든다.",
+      "ph": "restaurant|jun:front|emma|tick:face-smile",
+      "lines": [
+        { "who": "jun", "en": "*Where do* you live?", "ko": "어디 사세요?", "fix": true },
+        { "who": "emma", "en": "In Mapo. Near the river.", "ko": "마포에요. 강 근처요." },
+        { "who": "tick", "ko": "봐, 대답은 물은 것부터 짧게 해. where로 물으면 장소부터!" }
+      ]
+    },
+    {
+      "art": "준이 이번에는 차림표를 공손하게 두 손으로 건네며 묻는다. 에마는 차림표 속 비빔밥 그림을 손가락으로 짚고, 직원은 안도한 얼굴로 수첩에 주문을 적는다.",
+      "ph": "restaurant|jun:wave|emma|staff",
+      "lines": [
+        { "who": "jun", "en": "*What do* you want?", "ko": "뭐 드실래요?", "fix": true },
+        { "who": "emma", "en": "Bibimbap, please. *How much is* it?", "ko": "비빔밥이요. 얼마예요?" },
+        { "who": "staff", "en": "Nine thousand won.", "ko": "구천 원입니다." }
+      ]
+    },
+    {
+      "art": "식사를 마친 식탁. 에마가 장난스러운 웃음을 지으며 계산서를 식탁 한가운데에 내려놓고, 준은 자신만만하게 에마를 손으로 가리킨다. 틱은 준의 어깨 위에서 낚싯대를 흔들며 깔깔 웃는다.",
+      "ph": "restaurant|emma|jun:face-proud|tick:spin",
+      "cap": "다음 장: 짧은 문장 두 개를 하나로 잇는 법.",
+      "lines": [
+        { "who": "emma", "en": "Last question. *Who pays* today?", "ko": "마지막 질문이에요. 오늘은 누가 내죠?" },
+        { "who": "jun", "en": "You! You are my boss.", "ko": "팀장님이요! 제 상사시잖아요." },
+        { "who": "tick", "ko": "의문사는 맨 앞, 뒤는 질문 순서 그대로. 대답도 아주 짧고 정확했어!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "궁금한 조각을 의문사로 바꿔 문장 맨 앞에 두고, 그 뒤는 질문 순서(도우미 do/does 또는 am/is/are + 주어) 그대로 말한다.",
+    "rows": [
+      { "en": "*Where* do you work? — In Seoul.", "ko": "어디서 일하세요? — 서울에서요.", "note": "의문사 where(어디) + 도우미 do + 주어 + 동사" },
+      { "en": "*What* is this?", "ko": "이게 뭐예요?", "note": "의문사 what(무엇) + is + 주어" },
+      { "en": "*When* does the meeting start?", "ko": "회의는 언제 시작해요?", "note": "의문사 when(언제), 주어가 he/she/it이면 도우미 does" },
+      { "en": "*Why* are you late?", "ko": "왜 늦었어요?", "note": "의문사 why(왜) + are + 주어 + 보어" },
+      { "en": "*Who* works here?", "ko": "누가 여기서 일해요?", "note": "의문사 who(누구)가 주어이면 도우미 없이 바로 동사 + s" },
+      { "en": "*How* do you go to work? — By bus.", "ko": "회사에 어떻게 가요? — 버스로요.", "note": "의문사 how(어떻게), 대답은 물은 것부터 짧게" },
+      { "en": "*How much* is it? / *How many* people work here? / *How long* is the meeting?", "ko": "얼마예요? / 몇 명이 여기서 일해요? / 회의는 얼마나 길어요?", "note": "의문사 how의 짝꿍: 값, 개수, 길이를 묻는다" }
+    ],
+    "tips": [
+      "한국어 순서대로 You work where?라고 하지 않습니다. 의문사를 먼저 말하고, 이어서 이미 배운 질문(do you…? / are you…?)을 붙이세요.",
+      "의문사 뒤에 주어가 바로 오지 않습니다. Why you are…가 아니라 Why are you…입니다.",
+      "대답은 물은 것부터 짧게 하면 충분합니다. Where…? → In Seoul. / When…? → At nine."
+    ]
+  },
+  "quiz": [
+    { "q": "'어디서 일하세요?'를 바르게 쓴 것은?", "o": ["You work where?", "Where you work?", "Where do you work?"], "a": 2, "why": "의문사 where가 맨 앞에 오고, 그 뒤는 질문 순서 그대로 do you work가 이어집니다." },
+    { "q": "'이거 얼마예요?'를 바르게 쓴 것은?", "o": ["How much is this?", "How many is this?", "This is how much?"], "a": 0, "why": "값을 물을 때는 how much를 맨 앞에 두고, 그 뒤에 is this를 질문 순서로 씁니다." },
+    { "q": "'누가 여기 사나요?'를 바르게 쓴 것은?", "o": ["Who do lives here?", "Who lives here?", "Who live here?"], "a": 1, "why": "who가 주어이면 도우미 없이 바로 동사를 쓰고, 동사에는 s를 붙입니다." }
+  ]
+}

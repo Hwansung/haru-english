@@ -1,0 +1,135 @@
+{
+  "id": "b4",
+  "track": "basic",
+  "unit": 4,
+  "title": "대신하는 말",
+  "sub": "I · me · my · mine",
+  "place": "서울 사무실, 출장 준비 중",
+  "hook": "I, me, my는 다 '나'인데 왜 모양이 다를까? 자리에 따라 옷을 갈아입기 때문이다.",
+  "panels": [
+    {
+      "art": "오후의 서울 사무실. 팀장 에마(40대 여성, 단발머리, 청록색 재킷)가 태블릿을 들고 준의 책상 옆에 서서 화면 속 두 사람의 얼굴 사진을 보여 준다. 사진 속에는 뉴욕 매니저 세라(금발 여성)와 동료 마이크(곱슬머리 남성)가 웃고 있다. 준은 의자에 앉아 사진을 들여다본다. 책상 위에 노란 자명종 시계가 놓여 있다.",
+      "ph": "office|emma|jun:front",
+      "cap": "출장 준비. 뉴욕 사람들 얼굴부터 익힌다.",
+      "lines": [
+        { "who": "emma", "en": "Jun, this is Sarah, and this is Mike.", "ko": "준, 이 사람이 세라고, 이 사람이 마이크예요." }
+      ]
+    },
+    {
+      "art": "준이 사진 속 두 사람을 번갈아 가리키며 자신 있게 말한다. 에마는 눈썹을 찌푸리고 고개를 갸웃한다. 에마의 머리 위에 커다란 물음표가 떠 있다.",
+      "ph": "office|jun:face-happy|emma",
+      "lines": [
+        { "who": "jun", "en": "Me like she. I call he every week.", "ko": "저는 그녀가 좋아요. 그에게 매주 전화해요… 라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "Sorry?", "ko": "네?" }
+      ]
+    },
+    {
+      "art": "에마가 바닥에 놓인 갈색 서류 가방을 가리키며 묻는다. 준이 그 가방을 번쩍 들어 가슴에 안고 대답한다. 에마는 웃음을 참느라 입을 손으로 가린다.",
+      "ph": "office|emma|jun:face-basic",
+      "lines": [
+        { "who": "emma", "en": "Whose bag is this?", "ko": "이거 누구 가방이에요?" },
+        { "who": "jun", "en": "This is me bag.", "ko": "이건 제 가방이에요… 라고 한 건데.", "bad": true },
+        { "who": "emma", "en": "Me bag?", "ko": "'나 가방'이요?" }
+      ]
+    },
+    {
+      "art": "책상 위 노란 자명종 시계가 팔다리를 펴고 로봇 틱으로 변해 준의 가방 위로 폴짝 뛰어오른다. 준은 가방을 안은 채 깜짝 놀라 눈이 동그래진다. 주변에 반짝이는 효과.",
+      "ph": "office|tick:jump|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "잠깐! 누구를 말하는지는 다 맞았어. 자리에 맞는 옷을 안 입었을 뿐이야." },
+        { "who": "jun", "ko": "옷? 낱말이 옷을 입어?" }
+      ]
+    },
+    {
+      "art": "상상 속 작은 극장. 붉은 막이 열린 무대 위에 동그란 조명 자리가 왼쪽과 오른쪽에 하나씩 있다. 왼쪽 조명에는 파란 망토를 입은 여자 배우 인형이, 오른쪽 조명에는 초록 조끼를 입은 남자 배우 인형이 서 있다. 틱이 연출가 모자를 쓰고 무대 아래에서 지휘봉을 든다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "이름을 자꾸 되풀이하지 않게 대신 쓰는 말이 있어. 그게 대명사(대신하는 말)야." },
+        { "who": "tick", "ko": "대명사는 배우야. 무대 어느 자리에 서느냐에 따라 옷을 갈아입거든." }
+      ],
+      "after": { "type": "formula", "slots": [["She", "주어 자리 옷"], ["likes", "동사"], ["me", "목적어 자리 옷"]], "ko": "그녀는 나를 좋아한다" }
+    },
+    {
+      "art": "같은 무대. 두 배우 인형이 자리를 맞바꾸며 무대 뒤 옷걸이에서 옷을 갈아입는다. 왼쪽 자리로 온 배우는 파란 망토를, 오른쪽 자리로 간 배우는 초록 조끼를 걸친다. 두 자리 사이에는 톱니바퀴가 돌고 있다. 틱이 왼쪽과 오른쪽을 번갈아 가리킨다.",
+      "ph": "idea|tick:point-l|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "동사 앞 주어(누가) 자리에선 I, he, she, we, they. 동사 뒤 목적어(누구를) 자리에선 me, him, her, us, them." },
+        { "who": "jun", "ko": "그럼 you랑 it은?" },
+        { "who": "tick", "ko": "그 둘은 두 자리 옷이 똑같아. 편하지?" }
+      ],
+      "after": { "type": "formula", "slots": [["I", "주어 자리"], ["call", "동사"], ["him", "목적어 자리"]], "ko": "나는 그에게 전화한다" }
+    },
+    {
+      "art": "무대 한쪽에 갈색 가방 소품이 놓여 있고, 노란 목도리를 두른 배우 인형이 그 가방 바로 앞에 딱 붙어 서서 가방 손잡이를 꼭 잡고 있다. 배우와 가방 사이에 끈이 이어져 있다. 틱이 그 끈을 가리킨다.",
+      "ph": "idea|tick:stand|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "'누구의'를 말할 땐 명사 바로 앞 자리야. my, your, his, her, its, our, their." },
+        { "who": "tick", "ko": "이 옷을 입으면 뒤에 꼭 명사가 따라와. 그래서 me bag이 아니라 my bag이야." }
+      ],
+      "after": { "type": "formula", "slots": [["This", "이것"], ["is", "="], ["my", "누구의"], ["bag", "명사"]], "ko": "이것은 내 가방이다" }
+    },
+    {
+      "art": "무대 위 틱이 한 손으로는 바로 옆에 놓인 가방을 짚고, 다른 손으로는 무대 저 멀리 놓인 가방을 가리킨다. 가까운 가방에는 짧은 화살표, 먼 가방에는 긴 점선 화살표가 그려져 있다. 멀리 있는 가방은 배우 인형이 통째로 품에 안고 있다.",
+      "ph": "idea|tick:point-r|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "가까운 건 this, 먼 건 that. 여러 개면 these, those야." },
+        { "who": "tick", "ko": "명사까지 한꺼번에 품으면 '누구의 것'이 돼. mine, yours, his, hers, ours, theirs." }
+      ],
+      "after": { "type": "formula", "slots": [["That", "저것 (먼 것)"], ["is", "="], ["mine", "내 것"]], "ko": "저것은 내 것이다" }
+    },
+    {
+      "art": "다시 사무실. 준이 태블릿 속 세라의 사진을 가리키며 또박또박 말한다. 준의 어깨 위에 작은 틱이 앉아 지휘봉을 흔든다. 에마가 환하게 웃으며 고개를 끄덕인다.",
+      "ph": "office|jun:face-think|emma|tick:stand",
+      "cap": "자리를 먼저 보고, 옷을 고른다.",
+      "lines": [
+        { "who": "jun", "en": "*I* like *her*.", "ko": "저는 그녀가 좋아요.", "fix": true },
+        { "who": "emma", "en": "Good! *We* all like *her*.", "ko": "좋아요! 우리 모두 그녀를 좋아해요." }
+      ]
+    },
+    {
+      "art": "준이 이번에는 사진 속 마이크를 가리키고, 다른 손으로 전화기 든 시늉을 한다. 에마가 엄지를 들어 보인다. 준의 표정에 자신감이 붙었다.",
+      "ph": "office|jun:wave|emma",
+      "lines": [
+        { "who": "jun", "en": "*I* call *him* every week.", "ko": "저는 그에게 매주 전화해요.", "fix": true },
+        { "who": "emma", "en": "Great. *He* helps *us* a lot.", "ko": "잘됐네요. 그는 우리를 많이 도와줘요." }
+      ]
+    },
+    {
+      "art": "준이 자기 갈색 가방을 한 손에 들고, 다른 손으로 저쪽 의자 위에 놓인 검은 가방을 가리킨다. 에마는 손을 내저으며 웃고, 멀리 서 있는 남자 직원을 가리킨다. 남자 직원이 놀라서 자기 가방 쪽으로 손을 뻗는다.",
+      "ph": "office|jun:face-proud|emma|staff",
+      "lines": [
+        { "who": "jun", "en": "*This* is *my* bag. *That* is *yours*.", "ko": "이건 제 가방이에요. 저건 팀장님 거예요.", "fix": true },
+        { "who": "emma", "en": "No, *that* is *his*!", "ko": "아니에요, 저건 저 사람 거예요!" }
+      ]
+    },
+    {
+      "art": "퇴근 무렵의 사무실. 준이 가방을 어깨에 메고 틱과 주먹을 맞댄다. 틱은 연출가 모자를 쓴 채 한쪽 눈을 찡긋한다. 창밖으로 노을이 지고 멀리 버스와 택시가 지나간다.",
+      "ph": "office|tick:face-wink|jun:face-happy",
+      "cap": "다음 장: '어디서, 언제'는 어떻게 붙일까?",
+      "lines": [
+        { "who": "tick", "ko": "주어 자리, 목적어 자리, 명사 앞 자리. 자리를 보면 옷이 정해져." }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "대명사(대신하는 말)는 문장 속 자리에 따라 모양이 바뀐다. 주어 자리는 I, 목적어 자리는 me, 명사 앞에서는 my, 혼자 '내 것'은 mine.",
+    "rows": [
+      { "en": "*I* like coffee. / *She* likes coffee.", "ko": "나는 커피를 좋아한다. / 그녀는 커피를 좋아한다.", "note": "주어 자리 대명사: I, you, he, she, it, we, they" },
+      { "en": "Emma helps *me*. / I call *him*.", "ko": "에마는 나를 돕는다. / 나는 그에게 전화한다.", "note": "목적어 자리 대명사: me, you, him, her, it, us, them" },
+      { "en": "This is *my* bag.", "ko": "이것은 내 가방이다.", "note": "소유(누구의) + 명사: my, your, his, her, its, our, their" },
+      { "en": "That bag is *mine*.", "ko": "저 가방은 내 것이다.", "note": "소유대명사(누구의 것): mine, yours, his, hers, ours, theirs" },
+      { "en": "*This* is my desk. *That* is his desk.", "ko": "이것은 내 책상이다. 저것은 그의 책상이다.", "note": "지시대명사: 가까운 것 this, 먼 것 that" },
+      { "en": "*These* are my pens. *Those* are yours.", "ko": "이것들은 내 펜이다. 저것들은 네 것이다.", "note": "여러 개일 때: 가까우면 these, 멀면 those" }
+    ],
+    "tips": [
+      "동사 앞이면 I, he, she, we, they. 동사 뒤면 me, him, her, us, them. 먼저 자리를 보세요.",
+      "its는 '그것의'(소유), it's는 it is를 줄인 말입니다. The dog likes its bed. / It's cold.",
+      "my 뒤에는 꼭 명사가 오고(my bag), mine 뒤에는 아무것도 오지 않습니다(It is mine)."
+    ]
+  },
+  "quiz": [
+    { "q": "'나는 그를 안다'를 바르게 쓴 것은?", "o": ["I know he.", "I know him.", "Me know him."], "a": 1, "why": "주어 자리에는 I, 동사 뒤 목적어 자리에는 him을 씁니다." },
+    { "q": "'이것은 내 가방이다'를 바르게 쓴 것은?", "o": ["This is me bag.", "This is mine bag.", "This is my bag."], "a": 2, "why": "명사 bag 앞에서 '누구의'를 말할 때는 my를 씁니다. mine은 뒤에 명사가 오지 않습니다." },
+    { "q": "'그녀는 우리를 돕는다'를 바르게 쓴 것은?", "o": ["She helps us.", "Her helps we.", "She helps our."], "a": 0, "why": "주어 자리에는 She, 목적어 자리에는 us가 옵니다." }
+  ]
+}
