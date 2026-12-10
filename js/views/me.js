@@ -1,5 +1,6 @@
 // 기록: 출석과 단어 통계, 진단 결과, 설정, 주간 기록 내보내기, 백업과 복원
-import { html, render, on, toast, copyText, downloadText, dayKey } from '../util.js';
+import { html, render, on, toast, copyText, downloadText, dayKey, addDays, diffDays } from '../util.js';
+import { thisWeekQuiz } from './quiz.js';
 import { state, save, settings, exportAll, importAll, flush } from '../store.js';
 import { content } from '../content.js';
 import { stats, attendance } from '../logic.js';
@@ -8,7 +9,33 @@ import { weekRow } from './home.js';
 import { resultCard } from './diag.js';
 import { nav } from '../nav.js';
 
+// 값이 여러 번 쌓인 것을 막대로 나란히 보여 준다. rows: [{ label, value, text }]
+function bars(title, rows, max, unit = '') {
+  if (!rows.length) return '';
+  const top = Math.max(max || 0, ...rows.map((r) => r.value), 1);
+  const first = rows[0].value;
+  const last = rows[rows.length - 1].value;
+  const diff = Math.round((last - first) * 10) / 10;
+  return html`
+    <div class="grow">
+      <p class="grow__title">${title}${rows.length > 1 ? html` <small class="${diff > 0 ? 'is-up' : ''}">${diff > 0 ? '+' : ''}${diff}${unit}</small>` : ''}</p>
+      <div class="grow__bars">
+        ${rows.slice(-8).map((r) => html`
+          <div class="grow__col">
+            <span class="grow__val">${r.text ?? r.value}</span>
+            <span class="grow__bar"><i style="height:${Math.max(4, (r.value / top) * 100)}%"></i></span>
+            <span class="grow__lab">${r.label}</span>
+          </div>`)}
+      </div>
+    </div>`;
+}
+const md = (key) => `${Number(key.slice(5, 7))}/${Number(key.slice(8, 10))}`;
+
 export function meView(root) {
+  const dl = state.diag;
+  const wq = thisWeekQuiz();
+  const nextDiag = dl.length ? addDays(dl[dl.length - 1].date, 28) : '';
+  const untilDiag = nextDiag ? diffDays(dayKey(), nextDiag) : 0;
   const st = stats();
   const att = attendance();
   const s = settings();
@@ -43,6 +70,25 @@ export function meView(root) {
         </section>
 
         <section class="card">
+          <div class="card__top">
+            <h2>주간 퀴즈</h2>
+            ${wq ? html`<p class="count"><b>${wq.score}</b> / ${wq.total}</p>` : ''}
+          </div>
+          ${state.quiz.length ? bars('주마다 맞힌 문제 수', state.quiz.map((q) => ({ label: md(q.week), value: q.score })), 20, '문제') : html`<p class="note">아직 푼 퀴즈가 없습니다. 주말에 한 번, 스무 문제로 한 주를 점검합니다.</p>`}
+          <a class="btn ${wq ? 'btn--ghost' : ''}" href="#/quiz">${wq ? '이번 주 퀴즈 다시 풀기' : '이번 주 퀴즈 풀기'}</a>
+        </section>
+
+        ${dl.length ? html`
+        <section class="card">
+          <h2>성장 그래프</h2>
+          ${dl.length < 2 ? html`<p class="note">진단을 두 번 이상 하면 변화가 보입니다. 다음 진단은 ${untilDiag > 0 ? `${untilDiag}일 뒤(${md(nextDiag)})를 권합니다` : '지금 해도 좋습니다'}.</p>` : html`<p class="fine">진단할 때마다 한 칸씩 쌓입니다. ${untilDiag > 0 ? `다음 진단은 ${untilDiag}일 뒤를 권합니다.` : '다시 진단할 때가 됐습니다.'}</p>`}
+          ${bars('아는 단어 추정', dl.map((d) => ({ label: md(d.date), value: d.vocab?.est || 0, text: (d.vocab?.est || 0).toLocaleString() })), dl[0].vocab?.of, '개')}
+          ${bars('문법 고르기', dl.map((d) => ({ label: md(d.date), value: d.grammar?.score || 0 })), dl[0].grammar?.total, '문제')}
+          ${bars('받아쓰기 일치', dl.map((d) => ({ label: md(d.date), value: d.dict?.avg || 0, text: `${d.dict?.avg || 0}%` })), 100, '%')}
+          ${bars('대답 길이(평균 단어 수)', dl.map((d) => ({ label: md(d.date), value: d.speak?.avgWords || 0 })), 12, '단어')}
+        </section>` : ''}
+
+        <section class="card">
           <h2>진단</h2>
           ${diag ? html`
             <p class="fine">${diag.date}에 잰 결과${state.diag.length > 1 ? ` · 지금까지 ${state.diag.length}번` : ''}</p>
@@ -64,7 +110,7 @@ export function meView(root) {
 
         <section class="card">
           <h2>주간 기록 보내기</h2>
-          <p>최근 2주의 출석, 틀린 단어, 따라 말하기, 말하기 대답을 묶습니다. 복사해서 Claude 대화창에 붙여 넣으면 틀린 패턴을 분석해 다음 주 자료에 반영합니다.</p>
+          <p>최근 2주의 출석, 틀린 단어, 따라 말하기, 말하기 대답, 주간 퀴즈, 듣기 메모를 묶습니다. 복사해서 Claude 대화창에 붙여 넣으면 틀린 패턴을 분석해 다음 주 자료에 반영합니다.</p>
           <div class="row">
             <button class="btn" data-act="copy-weekly">주간 기록 복사</button>
             <button class="btn btn--ghost" data-act="save-weekly">파일로 저장</button>

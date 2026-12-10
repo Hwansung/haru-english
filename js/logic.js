@@ -292,7 +292,7 @@ export function buildQuiz(id, forceType) {
 // ---- 출석 ----
 export function attended(key) {
   const d = state.days[key];
-  return !!(d && d.p && (d.p.s || d.p.w || d.p.g));
+  return !!(d && d.p && (d.p.s || d.p.w || d.p.g || d.p.q));
 }
 
 export function markPiece(piece) {

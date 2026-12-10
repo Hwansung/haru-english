@@ -1,7 +1,7 @@
 // 오프라인 동작을 위한 서비스 워커.
 // 앱 파일과 학습 자료: 인터넷이 되면 새 것을 받고, 안 되면 저장해 둔 것을 쓴다.
 // 음성 파일: 한 번 받은 것은 저장해 두고 그대로 쓴다.
-const APP = 'haru-app-v3';
+const APP = 'haru-app-v4';
 const AUDIO = 'haru-audio-v1';
 
 const SHELL = [
@@ -30,8 +30,12 @@ const SHELL = [
   'js/views/me.js',
   'js/views/grammar.js',
   'js/views/speak.js',
+  'js/views/quiz.js',
+  'js/views/listen.js',
   'data/index.json',
   'data/diagnostic.json',
+  'data/diagnostic-b.json',
+  'data/listen.json',
 ];
 
 self.addEventListener('install', (event) => {

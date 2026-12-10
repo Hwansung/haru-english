@@ -70,6 +70,9 @@ export function weeklyReport(days = 14) {
     sentenceProgress: `${state.sent.done.length}/${content.sentences.length}`,
     speak,
     grammar: { done: Object.keys(state.gram.done), quiz: state.gram.quiz, speak: state.gram.speak },
+    quiz: state.quiz.filter((q) => q.at >= fromTs).map((q) => ({ week: q.week, score: q.score, total: q.total, parts: q.parts, wrong: q.wrong })),
+    listen: Object.entries(state.listen.rec).filter(([, r]) => (r.at || 0) >= fromTs).map(([id, r]) => ({ id, title: r.title, steps: r.p.filter(Boolean).length, notes: r.notes })),
     diag,
+    diagHistory: state.diag.map((d) => ({ date: d.date, form: d.form, vocab: d.vocab?.est, grammar: d.grammar?.score, dict: d.dict?.avg, speak: d.speak?.avgWords })),
   };
 }

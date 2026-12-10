@@ -3,6 +3,8 @@ import { html, render, on, dayKey, prettyDate } from '../util.js';
 import { state, save, settings } from '../store.js';
 import { stats, attendance, sentenceStatus, grammarStatus, dayRec } from '../logic.js';
 import { char } from '../tick.js';
+import { thisWeekQuiz } from './quiz.js';
+import { diffDays, dayKey as today_ } from '../util.js';
 import { nav } from '../nav.js';
 
 const DOW = ['월', '화', '수', '목', '금', '토', '일'];
@@ -33,6 +35,11 @@ export function homeView(root) {
   const ss = sentenceStatus();
   const today = dayRec(key);
   const s = settings();
+  const wq = thisWeekQuiz();
+  const weekend = [0, 6].includes(new Date(Date.now() - 4 * 3600e3).getDay());
+  const lastDiag = state.diag[state.diag.length - 1];
+  const sinceDiag = lastDiag ? diffDays(lastDiag.date, today_()) : 0;
+  const rediag = sinceDiag >= 28 && !state.meta.diagDraft ? sinceDiag : 0;
   const gs = grammarStatus();
   const pieces = ['s', 'w', 'g'].filter((k) => today.p[k]).length;
   const needDiag = !state.diag.length && !state.meta.diagSkipped;
@@ -169,6 +176,19 @@ export function homeView(root) {
               <button class="btn btn--ghost" data-act="skip-diag">나중에</button>
             </div>
           </section>` : ''}
+
+        ${rediag ? html`
+          <section class="card card--note">
+            <h2>다시 진단할 때가 됐어요</h2>
+            <p>지난 진단에서 ${rediag}일이 지났습니다. 다른 문제로 다시 재서 얼마나 늘었는지 그래프로 확인하세요.</p>
+            <a class="btn" href="#/diag">다시 진단하기</a>
+          </section>` : ''}
+
+        <section class="card ${weekend && !wq ? 'card--note' : ''}">
+          <h2>더 해 보기</h2>
+          <a class="morerow" href="#/quiz"><b>주간 퀴즈</b><span>${wq ? `이번 주 ${wq.score} / ${wq.total} · 다시 풀기` : weekend ? '이번 주 배운 것 스무 문제 · 약 8분' : '주말에 한 번, 스무 문제'}</span></a>
+          <a class="morerow" href="#/listen"><b>유튜브 듣기</b><span>원어민의 실제 말소리에 귀 맞추기</span></a>
+        </section>
 
         <section class="card">
           <div class="card__top">

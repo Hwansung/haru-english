@@ -9,6 +9,8 @@ export const content = {
   sentences: [],
   sentById: new Map(),
   diag: null,
+  diagForms: {},
+  listen: null,
   comics: [],
   comicById: new Map(),
   speakById: new Map(),
@@ -44,7 +46,17 @@ export async function loadContent() {
   content.sentences = sents.flat();
   content.sentById = new Map(content.sentences.map((s) => [s.id, s]));
 
-  content.diag = await getJSON('data/diagnostic.json').catch(() => null);
+  // 진단 문제지 두 벌(A, B)을 번갈아 쓴다
+  const [fa, fb, listen] = await Promise.all([
+    getJSON('data/diagnostic.json').catch(() => null),
+    getJSON('data/diagnostic-b.json').catch(() => null),
+    getJSON('data/listen.json').catch(() => null),
+  ]);
+  content.diag = fa;
+  content.diagForms = {};
+  if (fa) content.diagForms[fa.form || 'A'] = fa;
+  if (fb) content.diagForms[fb.form || 'B'] = fb;
+  content.listen = listen;
 
   const comics = await Promise.all(
     (idx.comics || []).map((m) => getJSON(`data/comics/${m.id}.json`).then((c) => ({ ...c, artSet: new Set(m.art || []), hasAudio: !!m.audio })).catch(() => null)),

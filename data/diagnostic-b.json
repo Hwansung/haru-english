@@ -1,0 +1,42 @@
+{
+  "form": "B",
+  "units": {
+    "1": "문장 뼈대",
+    "2": "질문과 부정 만들기",
+    "3": "끝난 일",
+    "4": "늘 하는 일과 지금 하는 중",
+    "5": "앞으로 할 일",
+    "6": "이어진 일과 끝난 일",
+    "7": "공손한 부탁과 제안"
+  },
+  "grammar": [
+    { "id": "g16", "unit": 1, "ko": "저는 매일 아침 커피를 마셔요.", "q": "", "o": ["I drink coffee every morning.", "I coffee drink every morning.", "Drink I coffee every morning.", "I every morning coffee drink."] },
+    { "id": "g17", "unit": 1, "ko": "그들은 지금 공항에 있어요.", "q": "", "o": ["They are at the airport now.", "They at the airport now.", "They do at the airport now.", "They are be at the airport now."] },
+    { "id": "g18", "unit": 2, "ko": "영수증 필요하세요?", "q": "___ you need a receipt?", "o": ["Do", "Are", "Is", "Does"] },
+    { "id": "g19", "unit": 2, "ko": "그는 고기를 먹지 않아요.", "q": "He ___ eat meat.", "o": ["doesn't", "don't", "isn't", "not"] },
+    { "id": "g20", "unit": 2, "ko": "그녀는 오늘 바쁜가요?", "q": "___ she busy today?", "o": ["Is", "Does", "Do", "Are"] },
+    { "id": "g21", "unit": 3, "ko": "지난주에 새 노트북을 샀어요.", "q": "I ___ a new laptop last week.", "o": ["bought", "buy", "have bought", "am buying"] },
+    { "id": "g22", "unit": 3, "ko": "어젯밤에 잘 잤어요?", "q": "___ you sleep well last night?", "o": ["Did", "Do", "Were", "Have"] },
+    { "id": "g23", "unit": 4, "ko": "잠깐만요. 지금 이메일을 쓰는 중이에요.", "q": "Hold on. I ___ an email right now.", "o": ["am writing", "write", "wrote", "have written"] },
+    { "id": "g24", "unit": 4, "ko": "그 답 알아요. 쉬워요.", "q": "I ___ the answer. It's easy.", "o": ["know", "am knowing", "knowing", "am know"] },
+    { "id": "g25", "unit": 5, "ko": "(가방이 무거워 보인다) 제가 도와드릴게요.", "q": "That bag looks heavy. — Here, I ___ help you.", "o": ["will", "am going", "going to", "am"] },
+    { "id": "g26", "unit": 5, "ko": "다음 주에 이사할 거예요. 짐도 벌써 다 쌌어요.", "q": "We ___ move next week. We already packed everything.", "o": ["are going to", "will to", "going", "are go to"] },
+    { "id": "g27", "unit": 6, "ko": "지난 3월부터 서울에 살고 있어요.", "q": "I ___ in Seoul since last March.", "o": ["have lived", "lived", "live", "am live"] },
+    { "id": "g28", "unit": 6, "ko": "지난주 월요일에 그 이메일을 보냈어요.", "q": "I ___ the email last Monday.", "o": ["sent", "have sent", "send", "have send"] },
+    { "id": "g29", "unit": 7, "ko": "창문 좀 열어 주시겠어요?", "q": "___ you open the window, please?", "o": ["Could", "Do", "Are", "Did"] },
+    { "id": "g30", "unit": 7, "ko": "물 한 잔 주세요.", "q": "I ___ a glass of water, please.", "o": ["would like", "like would", "am like", "want like"] }
+  ],
+  "dict": [
+    { "id": "d6", "en": "I'll send you the file in an hour.", "ko": "한 시간 뒤에 파일 보내 드릴게요.", "voice": "af_heart" },
+    { "id": "d7", "en": "What do you want to have for lunch today?", "ko": "오늘 점심으로 뭐 먹고 싶어요?", "voice": "am_puck" },
+    { "id": "d8", "en": "Did you hear back from them about it?", "ko": "그 건에 대해 그쪽에서 답장 받았어요?", "voice": "am_michael" },
+    { "id": "d9", "en": "They've already moved the meeting to Friday.", "ko": "그들은 회의를 이미 금요일로 옮겼어요.", "voice": "af_bella" },
+    { "id": "d10", "en": "You could've asked me for help.", "ko": "저한테 도와 달라고 할 수도 있었잖아요.", "voice": "am_fenrir" }
+  ],
+  "speak": [
+    { "id": "p5", "en": "What do you usually do after work?", "ko": "퇴근 후에 보통 무엇을 하나요?", "tense": "늘 하는 일", "voice": "am_michael" },
+    { "id": "p6", "en": "What did you do yesterday evening?", "ko": "어제 저녁에 무엇을 했나요?", "tense": "끝난 일", "voice": "af_heart" },
+    { "id": "p7", "en": "What are you going to eat for dinner tonight?", "ko": "오늘 저녁에 무엇을 먹을 건가요?", "tense": "앞으로 할 일", "voice": "am_puck" },
+    { "id": "p8", "en": "How long have you studied English?", "ko": "영어를 얼마나 오래 공부했나요?", "tense": "이어진 일", "voice": "af_bella" }
+  ]
+}

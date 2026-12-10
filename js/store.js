@@ -2,7 +2,7 @@
 
 const DB_NAME = 'haru-english';
 const STORE = 'kv';
-const KEYS = ['meta', 'cards', 'log', 'days', 'sent', 'diag', 'speak', 'gram'];
+const KEYS = ['meta', 'cards', 'log', 'days', 'sent', 'diag', 'speak', 'gram', 'quiz', 'listen'];
 
 const defaults = () => ({
   meta: {
@@ -18,7 +18,10 @@ const defaults = () => ({
   sent: { done: [], att: {} },
   diag: [],
   speak: [],
-  gram: { done: {}, quiz: {}, speak: {} },   // 문법 만화: 읽은 장과 확인 문제 점수
+  gram: { done: {}, quiz: {}, speak: {} },
+  quiz: [],    // 주간 퀴즈 결과 (주에 하나)
+  listen: { mine: [], rec: {} },   // 유튜브 듣기: 내가 추가한 영상, 영상별 단계와 메모
+   // 문법 만화: 읽은 장과 확인 문제 점수
 });
 
 export const state = defaults();
@@ -75,6 +78,9 @@ function mergeDefaults(loaded) {
   if (!base.gram.done) base.gram.done = {};
   if (!base.gram.quiz) base.gram.quiz = {};
   if (!base.gram.speak) base.gram.speak = {};
+  if (!Array.isArray(base.quiz)) base.quiz = [];
+  if (!Array.isArray(base.listen.mine)) base.listen.mine = [];
+  if (!base.listen.rec) base.listen.rec = {};
   return base;
 }
 

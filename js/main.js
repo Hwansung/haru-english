@@ -10,6 +10,8 @@ import { diagView, diagResultView } from './views/diag.js';
 import { meView } from './views/me.js';
 import { grammarView, grammarRead, grammarSum } from './views/grammar.js';
 import { speakView } from './views/speak.js';
+import { quizView } from './views/quiz.js';
+import { listenView, listenPlay } from './views/listen.js';
 
 const view = document.getElementById('view');
 const tabs = document.getElementById('tabs');
@@ -44,6 +46,9 @@ function match(path) {
   if (a === 'grammar') return { tab: 'grammar', draw: (el) => grammarView(el) };
   if (a === 'diag' && b === 'result') return { tab: 'me', run: true, draw: (el) => diagResultView(el) };
   if (a === 'diag') return { tab: 'me', run: true, draw: (el) => diagView(el) };
+  if (a === 'quiz') return { tab: 'me', run: true, draw: (el) => quizView(el) };
+  if (a === 'listen' && b === 'play') return { tab: 'sentence', run: true, draw: (el) => listenPlay(el, c) };
+  if (a === 'listen') return { tab: 'sentence', draw: (el) => listenView(el) };
   if (a === 'me') return { tab: 'me', draw: (el) => meView(el) };
   return null;
 }

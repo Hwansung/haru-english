@@ -18,7 +18,10 @@ function bands() {
 }
 
 export function diagView(root) {
-  const D = content.diag;
+  // 이어서 하는 중이면 그 문제지를, 아니면 지난번과 다른 문제지를 쓴다
+  const last = state.diag[state.diag.length - 1];
+  const formKey = state.meta.diagDraft?.form || (last && last.form === 'A' && content.diagForms.B ? 'B' : 'A');
+  const D = content.diagForms[formKey] || content.diag;
   if (!D) {
     render(root, html`<section class="panel"><p class="note">진단 자료를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 열어 주세요.</p><a class="btn" href="#/">홈으로</a></section>`);
     return undefined;
@@ -52,7 +55,7 @@ export function diagView(root) {
     render(root, html`
       <section class="panel">
         <div class="duo">${char('jun-face-think', 84)}${char('tick-point-l', 84)}</div>
-        <p class="eyebrow">시작 진단</p>
+        <p class="eyebrow">${state.diag.length ? `${state.diag.length + 1}번째 진단 · 지난번과 다른 문제` : '시작 진단'}</p>
         <h1 class="panel__title">${doneParts ? '이어서 진단하기' : '지금 실력을 재 봅니다'}</h1>
         <p class="panel__sub">점수를 매기려는 시험이 아닙니다. 어디서 출발할지 정하고, 4주 뒤에 얼마나 늘었는지 비교하기 위한 기록입니다. 모르는 문제는 찍지 말고 '모르겠어요'를 누르세요.</p>
         <ol class="partlist">
@@ -275,6 +278,7 @@ export function diagView(root) {
 
 export function resultCard(r, D) {
   if (!r) return '';
+  D = content.diagForms?.[r.form] || D;
   const units = D?.units || {};
   const byId = new Map((D?.grammar || []).map((g) => [g.id, g]));
   const weak = [...new Set((r.grammar?.wrong || []).map((id) => byId.get(id)?.unit).filter(Boolean))]

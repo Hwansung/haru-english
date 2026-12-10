@@ -33,6 +33,8 @@ export function sentenceView(root) {
       <p>준의 뉴욕 출장 이야기를 하루 한 문장씩 따라갑니다. 글자 없이 먼저 듣고, 받아쓰고, 소리 내어 따라 말합니다.</p>
     </header>
 
+    <a class="linkcard" href="#/listen"><b>유튜브 듣기</b><span>원어민의 실제 말소리를 세 번에 나눠 듣는 연습</span></a>
+
     <div class="cols">
       <section class="card">
         <h2>오늘의 문장</h2>
