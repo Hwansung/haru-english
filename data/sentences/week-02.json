@@ -1,0 +1,72 @@
+[
+  {
+    "id": "s008", "ep": 8, "title": "드디어 만나네요",
+    "scene": "출장 전 화상 통화. 뉴욕 사무소의 마이크가 화면에 나타난다.",
+    "speaker": "마이크 (뉴욕 동료)", "voice": "am_michael",
+    "en": "Hey Jun, [it's] nice [to] finally meet you.",
+    "ko": "준, 드디어 만나게 돼서 반가워요.",
+    "sound": [{ "t": "nice to", "n": "to는 '투'가 아니라 약하게 '터'로 말해요. '나이스터'처럼 붙어서 들려요." }],
+    "words": [{ "w": "finally", "ko": "드디어" }, { "w": "nice to meet you", "ko": "만나서 반가워요" }],
+    "reply": { "en": "Nice to meet you too, Mike.", "ko": "저도 반가워요, 마이크." }
+  },
+  {
+    "id": "s009", "ep": 9, "title": "거기서 얼마나 일했어요?",
+    "scene": "마이크가 준에 대해 묻는다.",
+    "speaker": "마이크 (뉴욕 동료)", "voice": "am_michael",
+    "en": "How long [have] you [worked] there?",
+    "ko": "거기서 일한 지 얼마나 됐어요?",
+    "sound": [{ "t": "have you", "n": "have가 약해져서 '허뷰'나 '어뷰'처럼 들려요. 이 have가 들리면 지금까지 이어진 일을 묻는 거예요." }],
+    "words": [{ "w": "How long", "ko": "얼마나 오래" }],
+    "reply": { "en": "I've worked here for five years.", "ko": "여기서 5년 동안 일했어요." }
+  },
+  {
+    "id": "s010", "ep": 10, "title": "요즘 무슨 일 해요?",
+    "scene": "마이크가 준의 요즘 업무를 궁금해한다.",
+    "speaker": "마이크 (뉴욕 동료)", "voice": "am_michael",
+    "en": "What [are] you working [on] these days?",
+    "ko": "요즘 무슨 일을 하고 있어요?",
+    "sound": [{ "t": "What are you", "n": "'와러유'처럼 붙어서 들려요. are가 거의 사라지지만, 뒤에 working이 오면 지금 하는 중인 일을 묻는 거예요." }],
+    "words": [{ "w": "work on ~", "ko": "~을 작업하다" }, { "w": "these days", "ko": "요즘" }],
+    "reply": { "en": "I'm working on a new project.", "ko": "새 프로젝트를 하고 있어요." }
+  },
+  {
+    "id": "s011", "ep": 11, "title": "직접 만나길 기대해요",
+    "scene": "뉴욕 사무소의 매니저 사라가 통화에 들어온다.",
+    "speaker": "사라 (뉴욕 매니저)", "voice": "af_bella",
+    "en": "[We're] looking forward [to] seeing you in person.",
+    "ko": "직접 만나기를 기대하고 있어요.",
+    "sound": [{ "t": "We're", "n": "we are를 줄여서 '위어'처럼 한 덩어리로 말해요. were(과거)와 헷갈리기 쉬운데, 뒤에 looking이 오면 We're예요." }],
+    "words": [{ "w": "look forward to ~ing", "ko": "~하기를 기대하다" }, { "w": "in person", "ko": "직접 만나서" }],
+    "reply": { "en": "Me too. See you soon.", "ko": "저도요. 곧 만나요." }
+  },
+  {
+    "id": "s012", "ep": 12, "title": "비행기 예약했어요?",
+    "scene": "통화가 끝나갈 무렵 마이크가 묻는다.",
+    "speaker": "마이크 (뉴욕 동료)", "voice": "am_michael",
+    "en": "[Did] you book [your] flight yet?",
+    "ko": "비행기는 벌써 예약했어요?",
+    "sound": [{ "t": "Did you", "n": "'디쥬'처럼 붙어서 들려요. Do you('드유')와 비슷하지만, '쥬' 소리가 나면 끝난 일을 묻는 Did you예요." }],
+    "words": [{ "w": "book", "ko": "예약하다" }, { "w": "flight", "ko": "항공편" }, { "w": "yet", "ko": "벌써, 아직" }],
+    "reply": { "en": "Not yet. I'll book it tomorrow.", "ko": "아직요. 내일 예약할게요." }
+  },
+  {
+    "id": "s013", "ep": 13, "title": "어제는 예약, 오늘은 짐 싸기",
+    "scene": "다음 날 저녁, 틱이 준의 하루를 정리해 준다.",
+    "speaker": "틱 (조수)", "voice": "am_puck",
+    "en": "Yesterday you [booked] the flight. Today [you're] packing.",
+    "ko": "어제는 비행기를 예약했어. 오늘은 짐을 싸고 있고.",
+    "sound": [{ "t": "booked", "n": "끝의 -ed가 '드'가 아니라 짧은 '트'예요. '북트'로 들리고, 뒤의 the와 붙으면 거의 안 들려요. 이 작은 소리가 끝난 일의 표시예요." }],
+    "words": [{ "w": "pack", "ko": "짐을 싸다" }],
+    "reply": { "en": "Right. I booked it last night.", "ko": "맞아. 어젯밤에 예약했어." }
+  },
+  {
+    "id": "s014", "ep": 14, "title": "필요한 게 있으면 말해요",
+    "scene": "출장 전날, 에마가 퇴근하며 말한다.",
+    "speaker": "에마 (팀장)", "voice": "af_heart",
+    "en": "[Let] me know [if] you need anything.",
+    "ko": "필요한 게 있으면 알려 줘요.",
+    "sound": [{ "t": "Let me", "n": "t가 사라져서 '렘미'처럼 들려요. '렘미 노우'는 통째로 익혀 두면 좋아요." }],
+    "words": [{ "w": "let me know", "ko": "나에게 알려 주다" }, { "w": "anything", "ko": "무엇이든" }],
+    "reply": { "en": "Thanks. I will.", "ko": "고마워요. 그럴게요." }
+  }
+]

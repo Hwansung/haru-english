@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "t101",
+  "w": "boarding pass",
+  "pos": "n",
+  "ko": "탑승권",
+  "ex": "Here is my {boarding pass}.",
+  "exko": "제 탑승권이에요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t102",
+  "w": "check in",
+  "pos": "phr",
+  "ko": "탑승 수속하다",
+  "ex": "Where can I {check in}?",
+  "exko": "어디서 탑승 수속을 하나요?",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t103",
+  "w": "passport",
+  "pos": "n",
+  "ko": "여권",
+  "ex": "May I see your {passport}?",
+  "exko": "여권을 보여 주시겠어요?",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t104",
+  "w": "customs",
+  "pos": "n",
+  "ko": "세관",
+  "ex": "I am going through {customs}.",
+  "exko": "세관을 통과하는 중이에요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t105",
+  "w": "immigration officer",
+  "pos": "n",
+  "ko": "입국 심사관",
+  "ex": "The {immigration officer} was friendly.",
+  "exko": "입국 심사관이 친절했어요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t106",
+  "w": "visa",
+  "pos": "n",
+  "ko": "비자",
+  "ex": "I do not need a {visa}.",
+  "exko": "저는 비자가 필요 없어요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t107",
+  "w": "customs form",
+  "pos": "n",
+  "ko": "세관 신고서",
+  "ex": "Please sign the {customs form}.",
+  "exko": "세관 신고서에 서명해 주세요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t108",
+  "w": "carry-on",
+  "pos": "n",
+  "ko": "기내 반입 가방",
+  "ex": "This is my {carry-on}.",
+  "exko": "이게 제 기내 반입 가방이에요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t109",
+  "w": "checked bag",
+  "pos": "n",
+  "ko": "위탁 수하물",
+  "ex": "I have one {checked bag}.",
+  "exko": "부칠 가방이 하나 있어요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t110",
+  "w": "baggage claim",
+  "pos": "n",
+  "ko": "수하물 찾는 곳",
+  "ex": "Where is the {baggage claim}?",
+  "exko": "수하물 찾는 곳이 어디예요?",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t111",
+  "w": "security check",
+  "pos": "n",
+  "ko": "보안 검색",
+  "ex": "The {security check} was quick.",
+  "exko": "보안 검색이 빨랐어요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t112",
+  "w": "boarding gate",
+  "pos": "n",
+  "ko": "탑승구",
+  "ex": "Where is the {boarding gate}?",
+  "exko": "탑승구가 어디예요?",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t113",
+  "w": "terminal",
+  "pos": "n",
+  "ko": "터미널",
+  "ex": "Which {terminal} is this?",
+  "exko": "여기는 몇 번 터미널이에요?",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t114",
+  "w": "departure",
+  "pos": "n",
+  "ko": "출발",
+  "ex": "The {departure} time is nine.",
+  "exko": "출발 시간은 아홉 시예요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t115",
+  "w": "layover",
+  "pos": "n",
+  "ko": "경유 대기",
+  "ex": "I have a short {layover}.",
+  "exko": "경유 대기 시간이 짧아요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t116",
+  "w": "connecting flight",
+  "pos": "n",
+  "ko": "환승편",
+  "ex": "I missed my {connecting flight}.",
+  "exko": "환승편을 놓쳤어요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t117",
+  "w": "delayed",
+  "pos": "adj",
+  "ko": "지연된",
+  "ex": "My flight is {delayed}.",
+  "exko": "제 비행기가 지연됐어요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t118",
+  "w": "purpose of visit",
+  "pos": "n",
+  "ko": "방문 목적",
+  "ex": "What is the {purpose of your visit}?",
+  "exko": "방문 목적이 무엇인가요?",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t119",
+  "w": "business trip",
+  "pos": "n",
+  "ko": "출장",
+  "ex": "I am here on a {business trip}.",
+  "exko": "출장으로 왔어요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t120",
+  "w": "return ticket",
+  "pos": "n",
+  "ko": "왕복 항공권",
+  "ex": "I have a {return ticket}.",
+  "exko": "귀국 항공권이 있어요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t121",
+  "w": "lost and found",
+  "pos": "n",
+  "ko": "분실물 센터",
+  "ex": "Please go to {lost and found}.",
+  "exko": "분실물 센터로 가 보세요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t122",
+  "w": "duty-free",
+  "pos": "adj",
+  "ko": "면세의",
+  "ex": "Is there a {duty-free} shop?",
+  "exko": "면세점이 있나요?",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t123",
+  "w": "overweight",
+  "pos": "adj",
+  "ko": "중량 초과인",
+  "ex": "Your bag is {overweight}.",
+  "exko": "가방이 무게 초과예요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t124",
+  "w": "fill out",
+  "pos": "phr",
+  "ko": "작성하다",
+  "ex": "Please {fill out} this form.",
+  "exko": "이 양식을 작성해 주세요.",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t125",
+  "w": "currency exchange",
+  "pos": "n",
+  "ko": "환전소",
+  "ex": "Where is the {currency exchange}?",
+  "exko": "환전소가 어디예요?",
+  "scene": "공항",
+  "tier": "use"
+ },
+ {
+  "id": "t126",
+  "w": "aisle seat",
+  "pos": "n",
+  "ko": "통로 좌석",
+  "ex": "I would like an {aisle seat}.",
+  "exko": "통로 좌석으로 주세요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t127",
+  "w": "window seat",
+  "pos": "n",
+  "ko": "창가 좌석",
+  "ex": "Can I have a {window seat}?",
+  "exko": "창가 좌석 가능할까요?",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t128",
+  "w": "overhead bin",
+  "pos": "n",
+  "ko": "머리 위 짐칸",
+  "ex": "Put it in the {overhead bin}.",
+  "exko": "머리 위 짐칸에 넣으세요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t129",
+  "w": "seat belt",
+  "pos": "n",
+  "ko": "안전벨트",
+  "ex": "Please keep your {seat belt} on.",
+  "exko": "안전벨트를 계속 매 주세요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t130",
+  "w": "flight attendant",
+  "pos": "n",
+  "ko": "승무원",
+  "ex": "Please ask the {flight attendant}.",
+  "exko": "승무원에게 물어보세요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t131",
+  "w": "turbulence",
+  "pos": "n",
+  "ko": "난기류",
+  "ex": "We are expecting some {turbulence}.",
+  "exko": "난기류가 예상돼요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t132",
+  "w": "cabin crew",
+  "pos": "n",
+  "ko": "객실 승무원",
+  "ex": "The {cabin crew} is very helpful.",
+  "exko": "객실 승무원이 아주 친절해요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t133",
+  "w": "tray table",
+  "pos": "n",
+  "ko": "접이식 테이블",
+  "ex": "Please put up your {tray table}.",
+  "exko": "접이식 테이블을 올려 주세요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t134",
+  "w": "blanket",
+  "pos": "n",
+  "ko": "담요",
+  "ex": "Could I have a {blanket}?",
+  "exko": "담요 하나 받을 수 있을까요?",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t135",
+  "w": "beverage",
+  "pos": "n",
+  "ko": "음료",
+  "ex": "Would you like a {beverage}?",
+  "exko": "음료 드릴까요?",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t136",
+  "w": "special meal",
+  "pos": "n",
+  "ko": "특별 기내식",
+  "ex": "I ordered a {special meal}.",
+  "exko": "특별 기내식을 주문했어요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t137",
+  "w": "landing",
+  "pos": "n",
+  "ko": "착륙",
+  "ex": "We are preparing for {landing}.",
+  "exko": "착륙을 준비하고 있어요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t138",
+  "w": "take off",
+  "pos": "phr",
+  "ko": "이륙하다",
+  "ex": "The plane will {take off} soon.",
+  "exko": "비행기가 곧 이륙해요.",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t139",
+  "w": "restroom",
+  "pos": "n",
+  "ko": "화장실",
+  "ex": "Where is the {restroom}?",
+  "exko": "화장실이 어디예요?",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t140",
+  "w": "recline",
+  "pos": "v",
+  "ko": "좌석을 젖히다",
+  "ex": "May I {recline} my seat?",
+  "exko": "좌석을 뒤로 젖혀도 될까요?",
+  "scene": "기내",
+  "tier": "use"
+ },
+ {
+  "id": "t141",
+  "w": "reservation",
+  "pos": "n",
+  "ko": "예약",
+  "ex": "I have a {reservation} for tonight.",
+  "exko": "오늘 밤 예약이 있어요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t142",
+  "w": "check out",
+  "pos": "phr",
+  "ko": "퇴실하다",
+  "ex": "I would like to {check out}.",
+  "exko": "퇴실하고 싶어요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t143",
+  "w": "front desk",
+  "pos": "n",
+  "ko": "프런트",
+  "ex": "Please call the {front desk}.",
+  "exko": "프런트에 전화해 주세요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t144",
+  "w": "key card",
+  "pos": "n",
+  "ko": "카드 키",
+  "ex": "My {key card} does not work.",
+  "exko": "카드 키가 작동하지 않아요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t145",
+  "w": "room service",
+  "pos": "n",
+  "ko": "룸서비스",
+  "ex": "I would like {room service}, please.",
+  "exko": "룸서비스를 부탁해요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t146",
+  "w": "king bed",
+  "pos": "n",
+  "ko": "킹사이즈 침대",
+  "ex": "I booked a room with a {king bed}.",
+  "exko": "킹사이즈 침대 방을 예약했어요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t147",
+  "w": "late checkout",
+  "pos": "n",
+  "ko": "늦은 퇴실",
+  "ex": "Is {late checkout} possible?",
+  "exko": "늦은 퇴실이 가능한가요?",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t148",
+  "w": "wake-up call",
+  "pos": "n",
+  "ko": "모닝콜",
+  "ex": "I need a {wake-up call} at six.",
+  "exko": "여섯 시에 모닝콜이 필요해요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t149",
+  "w": "Wi-Fi password",
+  "pos": "n",
+  "ko": "와이파이 비밀번호",
+  "ex": "What is the {Wi-Fi password}?",
+  "exko": "와이파이 비밀번호가 뭐예요?",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t150",
+  "w": "elevator",
+  "pos": "n",
+  "ko": "엘리베이터",
+  "ex": "The {elevator} is on the left.",
+  "exko": "엘리베이터는 왼쪽에 있어요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t151",
+  "w": "lobby",
+  "pos": "n",
+  "ko": "로비",
+  "ex": "Let's meet in the {lobby}.",
+  "exko": "로비에서 만나요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t152",
+  "w": "towel",
+  "pos": "n",
+  "ko": "수건",
+  "ex": "I need an extra {towel}.",
+  "exko": "수건이 하나 더 필요해요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t153",
+  "w": "hair dryer",
+  "pos": "n",
+  "ko": "헤어드라이어",
+  "ex": "Is there a {hair dryer} here?",
+  "exko": "여기 헤어드라이어 있나요?",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t154",
+  "w": "complimentary",
+  "pos": "adj",
+  "ko": "무료의",
+  "ex": "The breakfast here is {complimentary}.",
+  "exko": "여기 아침 식사는 무료예요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t155",
+  "w": "luggage storage",
+  "pos": "n",
+  "ko": "짐 보관",
+  "ex": "Do you offer {luggage storage}?",
+  "exko": "짐 보관 서비스가 있나요?",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t156",
+  "w": "nonsmoking",
+  "pos": "adj",
+  "ko": "금연의",
+  "ex": "I need a {nonsmoking} room.",
+  "exko": "금연 객실이 필요해요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t157",
+  "w": "pillow",
+  "pos": "n",
+  "ko": "베개",
+  "ex": "Could I get another {pillow}?",
+  "exko": "베개를 하나 더 받을 수 있을까요?",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t158",
+  "w": "air conditioning",
+  "pos": "n",
+  "ko": "에어컨",
+  "ex": "The {air conditioning} is too cold.",
+  "exko": "에어컨이 너무 추워요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t159",
+  "w": "noisy",
+  "pos": "adj",
+  "ko": "시끄러운",
+  "ex": "My room is too {noisy}.",
+  "exko": "제 방이 너무 시끄러워요.",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t160",
+  "w": "laundry",
+  "pos": "n",
+  "ko": "세탁 서비스",
+  "ex": "Is there a {laundry} service?",
+  "exko": "세탁 서비스가 있나요?",
+  "scene": "호텔",
+  "tier": "use"
+ },
+ {
+  "id": "t161",
+  "w": "table for two",
+  "pos": "n",
+  "ko": "2인 테이블",
+  "ex": "A {table for two}, please.",
+  "exko": "두 명 자리 부탁해요.",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t162",
+  "w": "waiter",
+  "pos": "n",
+  "ko": "웨이터",
+  "ex": "Our {waiter} is very kind.",
+  "exko": "웨이터가 아주 친절해요.",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t163",
+  "w": "appetizer",
+  "pos": "n",
+  "ko": "전채 요리",
+  "ex": "We will start with an {appetizer}.",
+  "exko": "전채 요리로 시작할게요.",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t164",
+  "w": "entree",
+  "pos": "n",
+  "ko": "메인 요리",
+  "ex": "I will have the chicken {entree}.",
+  "exko": "메인 요리는 치킨으로 할게요.",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t165",
+  "w": "dessert",
+  "pos": "n",
+  "ko": "디저트",
+  "ex": "Do you want {dessert}?",
+  "exko": "디저트 드실래요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t166",
+  "w": "daily special",
+  "pos": "n",
+  "ko": "오늘의 특선",
+  "ex": "What is the {daily special}?",
+  "exko": "오늘의 특선은 뭐예요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t167",
+  "w": "allergy",
+  "pos": "n",
+  "ko": "알레르기",
+  "ex": "I have a peanut {allergy}.",
+  "exko": "저는 땅콩 알레르기가 있어요.",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t168",
+  "w": "vegetarian",
+  "pos": "adj",
+  "ko": "채식의",
+  "ex": "Do you have {vegetarian} dishes?",
+  "exko": "채식 메뉴가 있나요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t169",
+  "w": "medium rare",
+  "pos": "adj",
+  "ko": "약간 덜 익힌",
+  "ex": "I would like it {medium rare}.",
+  "exko": "미디엄 레어로 부탁해요.",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t170",
+  "w": "side dish",
+  "pos": "n",
+  "ko": "곁들임 요리",
+  "ex": "Can I get a {side dish}?",
+  "exko": "곁들임 요리를 시킬 수 있나요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t171",
+  "w": "tap water",
+  "pos": "n",
+  "ko": "수돗물",
+  "ex": "Just {tap water}, please.",
+  "exko": "그냥 수돗물로 주세요.",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t172",
+  "w": "refill",
+  "pos": "n",
+  "ko": "리필",
+  "ex": "Can I get a {refill}?",
+  "exko": "리필해 주실 수 있나요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t173",
+  "w": "split the bill",
+  "pos": "phr",
+  "ko": "나눠서 계산하다",
+  "ex": "Can we {split the bill}?",
+  "exko": "나눠서 계산할 수 있나요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t174",
+  "w": "leave a tip",
+  "pos": "phr",
+  "ko": "팁을 남기다",
+  "ex": "Should I {leave a tip}?",
+  "exko": "팁을 남겨야 하나요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t175",
+  "w": "receipt",
+  "pos": "n",
+  "ko": "영수증",
+  "ex": "Could I have a {receipt}?",
+  "exko": "영수증 받을 수 있을까요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t176",
+  "w": "to go",
+  "pos": "phr",
+  "ko": "포장해 가는",
+  "ex": "Can I get this {to go}?",
+  "exko": "이거 포장해 갈 수 있나요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t177",
+  "w": "leftovers",
+  "pos": "n",
+  "ko": "남은 음식",
+  "ex": "Could I get a box for my {leftovers}?",
+  "exko": "남은 음식 담을 상자를 주시겠어요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t178",
+  "w": "spicy",
+  "pos": "adj",
+  "ko": "매운",
+  "ex": "Is this dish {spicy}?",
+  "exko": "이 요리는 매워요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t179",
+  "w": "credit card",
+  "pos": "n",
+  "ko": "신용카드",
+  "ex": "Can I pay by {credit card}?",
+  "exko": "신용카드로 계산할 수 있나요?",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t180",
+  "w": "ready to order",
+  "pos": "phr",
+  "ko": "주문할 준비가 된",
+  "ex": "We are {ready to order}.",
+  "exko": "주문할 준비 됐어요.",
+  "scene": "식당",
+  "tier": "use"
+ },
+ {
+  "id": "t181",
+  "w": "subway",
+  "pos": "n",
+  "ko": "지하철",
+  "ex": "I took the {subway} here.",
+  "exko": "여기까지 지하철로 왔어요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t182",
+  "w": "cab",
+  "pos": "n",
+  "ko": "택시",
+  "ex": "Can you call a {cab}?",
+  "exko": "택시를 불러 주시겠어요?",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t183",
+  "w": "rideshare",
+  "pos": "n",
+  "ko": "승차 공유",
+  "ex": "Let's use a {rideshare}.",
+  "exko": "승차 공유 앱을 써요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t184",
+  "w": "shuttle",
+  "pos": "n",
+  "ko": "셔틀버스",
+  "ex": "Where is the {shuttle} stop?",
+  "exko": "셔틀버스 정류장이 어디예요?",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t185",
+  "w": "fare",
+  "pos": "n",
+  "ko": "요금",
+  "ex": "How much is the {fare}?",
+  "exko": "요금이 얼마예요?",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t186",
+  "w": "turnstile",
+  "pos": "n",
+  "ko": "개찰구",
+  "ex": "Swipe your card at the {turnstile}.",
+  "exko": "개찰구에서 카드를 찍으세요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t187",
+  "w": "subway line",
+  "pos": "n",
+  "ko": "지하철 노선",
+  "ex": "Which {subway line} goes there?",
+  "exko": "그곳은 어느 노선으로 가요?",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t188",
+  "w": "express train",
+  "pos": "n",
+  "ko": "급행열차",
+  "ex": "Take the {express train}.",
+  "exko": "급행열차를 타세요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t189",
+  "w": "uptown",
+  "pos": "adv",
+  "ko": "북쪽 방면으로",
+  "ex": "Take the train {uptown}.",
+  "exko": "북쪽 방면 열차를 타세요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t190",
+  "w": "downtown",
+  "pos": "adv",
+  "ko": "남쪽 시내 방면으로",
+  "ex": "We are heading {downtown}.",
+  "exko": "저희는 시내 쪽으로 가는 중이에요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t191",
+  "w": "intersection",
+  "pos": "n",
+  "ko": "교차로",
+  "ex": "Turn left at the {intersection}.",
+  "exko": "교차로에서 좌회전하세요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t192",
+  "w": "street corner",
+  "pos": "n",
+  "ko": "길모퉁이",
+  "ex": "Meet me at the {street corner}.",
+  "exko": "길모퉁이에서 만나요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t193",
+  "w": "crosswalk",
+  "pos": "n",
+  "ko": "횡단보도",
+  "ex": "Please use the {crosswalk}.",
+  "exko": "횡단보도를 이용하세요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t194",
+  "w": "directions",
+  "pos": "n",
+  "ko": "길 안내",
+  "ex": "Can you give me {directions}?",
+  "exko": "길을 알려 주시겠어요?",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t195",
+  "w": "turn left",
+  "pos": "phr",
+  "ko": "좌회전하다",
+  "ex": "{Turn left} at the light.",
+  "exko": "신호등에서 좌회전하세요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t196",
+  "w": "go straight",
+  "pos": "phr",
+  "ko": "직진하다",
+  "ex": "{Go straight} for two blocks.",
+  "exko": "두 블록 직진하세요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t197",
+  "w": "across from",
+  "pos": "phr",
+  "ko": "~의 맞은편에",
+  "ex": "It is {across from} the bank.",
+  "exko": "은행 맞은편이에요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t198",
+  "w": "walking distance",
+  "pos": "n",
+  "ko": "걸어갈 거리",
+  "ex": "It is within {walking distance}.",
+  "exko": "걸어갈 수 있는 거리예요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t199",
+  "w": "traffic jam",
+  "pos": "n",
+  "ko": "교통 체증",
+  "ex": "We are stuck in a {traffic jam}.",
+  "exko": "교통 체증에 걸렸어요.",
+  "scene": "이동",
+  "tier": "use"
+ },
+ {
+  "id": "t200",
+  "w": "keep the change",
+  "pos": "phr",
+  "ko": "잔돈은 가지세요",
+  "ex": "Please {keep the change}.",
+  "exko": "잔돈은 가지세요.",
+  "scene": "이동",
+  "tier": "use"
+ }
+]

@@ -1,0 +1,42 @@
+{
+  "form": "A",
+  "units": {
+    "1": "문장 뼈대",
+    "2": "질문과 부정 만들기",
+    "3": "끝난 일",
+    "4": "늘 하는 일과 지금 하는 중",
+    "5": "앞으로 할 일",
+    "6": "이어진 일과 끝난 일",
+    "7": "공손한 부탁과 제안"
+  },
+  "grammar": [
+    { "id": "g01", "unit": 1, "ko": "어제 친구를 만났어요.", "q": "", "o": ["I met my friend yesterday.", "I my friend met yesterday.", "Met I my friend yesterday.", "I yesterday my friend met."] },
+    { "id": "g02", "unit": 1, "ko": "그녀는 회의실에 있어요.", "q": "", "o": ["She is in the meeting room.", "She in the meeting room.", "She does in the meeting room.", "She is be in the meeting room."] },
+    { "id": "g03", "unit": 2, "ko": "매운 음식 좋아하세요?", "q": "___ you like spicy food?", "o": ["Do", "Are", "Is", "Does"] },
+    { "id": "g04", "unit": 2, "ko": "그녀는 금요일에는 일하지 않아요.", "q": "She ___ work on Fridays.", "o": ["doesn't", "don't", "isn't", "not"] },
+    { "id": "g05", "unit": 2, "ko": "그는 지금 사무실에 있나요?", "q": "___ he at the office now?", "o": ["Is", "Does", "Do", "Are"] },
+    { "id": "g06", "unit": 3, "ko": "지난 주말에 부산에 갔어요.", "q": "I ___ to Busan last weekend.", "o": ["went", "go", "have gone", "am going"] },
+    { "id": "g07", "unit": 3, "ko": "어제 그에게 전화했어요?", "q": "___ you call him yesterday?", "o": ["Did", "Do", "Were", "Have"] },
+    { "id": "g08", "unit": 4, "ko": "조용히 해 주세요. 지금 통화 중이에요.", "q": "Quiet, please. I ___ on the phone.", "o": ["am talking", "talk", "talked", "have talked"] },
+    { "id": "g09", "unit": 4, "ko": "이 계획 마음에 들어요. 훌륭해요.", "q": "I ___ this plan. It's great.", "o": ["like", "am liking", "liking", "am like"] },
+    { "id": "g10", "unit": 5, "ko": "(전화가 울린다) 제가 받을게요.", "q": "The phone is ringing. — OK, I ___ get it.", "o": ["will", "am going", "going to", "am"] },
+    { "id": "g11", "unit": 5, "ko": "다음 달에 뉴욕에 갈 거예요. 표도 이미 샀어요.", "q": "We ___ visit New York next month. We already bought tickets.", "o": ["are going to", "will to", "going", "are go to"] },
+    { "id": "g12", "unit": 6, "ko": "2020년부터 여기서 일하고 있어요.", "q": "I ___ here since 2020.", "o": ["have worked", "worked", "work", "am work"] },
+    { "id": "g13", "unit": 6, "ko": "어제 보고서를 끝냈어요.", "q": "I ___ the report yesterday.", "o": ["finished", "have finished", "finish", "have finish"] },
+    { "id": "g14", "unit": 7, "ko": "다시 한번 말씀해 주시겠어요?", "q": "___ you say that again, please?", "o": ["Could", "Do", "Are", "Did"] },
+    { "id": "g15", "unit": 7, "ko": "커피 한 잔 주세요.", "q": "I ___ a coffee, please.", "o": ["would like", "like would", "am like", "want like"] }
+  ],
+  "dict": [
+    { "id": "d1", "en": "I'll call you back in ten minutes.", "ko": "10분 뒤에 다시 전화할게요.", "voice": "am_michael" },
+    { "id": "d2", "en": "What are you going to do this weekend?", "ko": "이번 주말에 뭐 할 거예요?", "voice": "af_bella" },
+    { "id": "d3", "en": "Did you get a chance to look at it?", "ko": "그거 살펴볼 시간이 있었어요?", "voice": "af_heart" },
+    { "id": "d4", "en": "We've already finished the first part.", "ko": "우리는 첫 부분을 이미 끝냈어요.", "voice": "am_puck" },
+    { "id": "d5", "en": "I should've told you earlier.", "ko": "더 일찍 말했어야 했는데.", "voice": "am_fenrir" }
+  ],
+  "speak": [
+    { "id": "p1", "en": "What do you usually do in the morning?", "ko": "아침에 보통 무엇을 하나요?", "tense": "늘 하는 일", "voice": "af_bella" },
+    { "id": "p2", "en": "What did you do last weekend?", "ko": "지난 주말에 무엇을 했나요?", "tense": "끝난 일", "voice": "am_michael" },
+    { "id": "p3", "en": "What are you going to do tomorrow?", "ko": "내일 무엇을 할 건가요?", "tense": "앞으로 할 일", "voice": "af_heart" },
+    { "id": "p4", "en": "How long have you lived in your city?", "ko": "지금 사는 도시에 얼마나 살았나요?", "tense": "이어진 일", "voice": "am_puck" }
+  ]
+}

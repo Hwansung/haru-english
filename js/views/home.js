@@ -1,0 +1,167 @@
+// 홈: 오늘의 표(조각 세 개), 이번 주 출석 도장, 단어 진행
+import { html, render, on, dayKey, prettyDate } from '../util.js';
+import { state, save, settings } from '../store.js';
+import { stats, attendance, sentenceStatus, dayRec } from '../logic.js';
+import { tickSVG } from '../tick.js';
+import { nav } from '../nav.js';
+
+const DOW = ['월', '화', '수', '목', '금', '토', '일'];
+
+export function weekRow(att) {
+  return html`
+    <ol class="week" aria-label="이번 주 출석">
+      ${att.week.map((d, i) => html`
+        <li class="day day--${d.mark} ${d.today ? 'is-today' : ''}">
+          <span class="day__dow">${DOW[i]}</span>
+          <span class="day__mark" aria-label="${d.mark === 'on' ? '출석' : d.mark === 'rest' ? '쉬는 날' : '빈 날'}">${d.mark === 'on' ? '출석' : d.mark === 'rest' ? '쉼' : ''}</span>
+        </li>`)}
+    </ol>`;
+}
+
+function tickLine(att, today) {
+  if (!att.total) return '안녕하세요, 틱이에요. 아래 표에서 하나만 골라 시작해 봐요.';
+  if (today.p.s && today.p.w) return '오늘 조각을 둘이나 끝냈어요. 내일 또 만나요.';
+  if (today.p.s || today.p.w) return '오늘 출석 도장을 찍었어요. 시간이 남으면 하나 더 해도 좋아요.';
+  return '조각 하나만 해도 오늘 출석이에요.';
+}
+
+export function homeView(root) {
+  const key = dayKey();
+  const att = attendance();
+  const st = stats();
+  const ss = sentenceStatus();
+  const today = dayRec(key);
+  const s = settings();
+  const needDiag = !state.diag.length && !state.meta.diagSkipped;
+  const draft = state.meta.diagDraft;
+
+  const sentStub = (() => {
+    if (today.p.s) {
+      return html`
+        <li class="stub is-done">
+          <div class="stub__body">
+            <p class="stub__code">문장 · 오늘 완료</p>
+            <h3 class="stub__title">오늘의 문장</h3>
+            <a class="stub__link" href="#/sentence">지난 편 다시 듣기</a>
+          </div>
+          <span class="stamp" aria-hidden="true">완료</span>
+        </li>`;
+    }
+    if (!ss.next) {
+      return html`
+        <li class="stub">
+          <div class="stub__body">
+            <p class="stub__code">문장</p>
+            <h3 class="stub__title">새 편을 준비하고 있어요</h3>
+            <a class="stub__link" href="#/sentence">지난 편 다시 듣기</a>
+          </div>
+        </li>`;
+    }
+    return html`
+      <li class="stub">
+        <div class="stub__body">
+          <p class="stub__code">문장 · 제${ss.next.ep}편 · 3~5분</p>
+          <h3 class="stub__title">${ss.next.title}</h3>
+          <p class="stub__meta">듣기, 빈칸 받아쓰기, 따라 말하기</p>
+        </div>
+        <a class="btn" href="#/sentence/run/${ss.next.id}">시작</a>
+      </li>`;
+  })();
+
+  const wordMeta = st.backlog
+    ? `복습 ${st.reviewLeft}개 · 복습이 밀려 새 단어는 쉬어 가요`
+    : `복습 ${st.reviewLeft}개 · 새 단어 ${st.newToday}/${s.newPerDay}`;
+  const wordsLeft = st.reviewLeft + st.dueStep + st.fresh + st.newLeft > 0;
+  const wordStub = today.p.w
+    ? html`
+      <li class="stub is-done">
+        <div class="stub__body">
+          <p class="stub__code">단어 · 오늘 완료</p>
+          <h3 class="stub__title">단어 퀴즈</h3>
+          ${wordsLeft
+            ? html`<a class="stub__link" href="#/words/run/all">${wordMeta} · 더 하기</a>`
+            : html`<a class="stub__link" href="#/words">오늘 만난 단어 보기</a>`}
+        </div>
+        <span class="stamp" aria-hidden="true">완료</span>
+      </li>`
+    : html`
+      <li class="stub">
+        <div class="stub__body">
+          <p class="stub__code">단어 · 약 12분</p>
+          <h3 class="stub__title">단어 퀴즈</h3>
+          <p class="stub__meta">${wordMeta}</p>
+        </div>
+        ${wordsLeft
+          ? html`<a class="btn" href="#/words/run/all">시작</a>`
+          : html`<a class="btn btn--ghost" href="#/words">보기</a>`}
+      </li>`;
+
+  render(root, html`
+    <header class="hello">
+      ${tickSVG(76)}
+      <div class="hello__text">
+        <p class="hello__date">${prettyDate(key)}</p>
+        <p class="bubble">${tickLine(att, today)}</p>
+      </div>
+    </header>
+
+    <div class="cols">
+      <section class="ticket" aria-labelledby="ticket-title">
+        <div class="ticket__head">
+          <h2 id="ticket-title">오늘의 표</h2>
+          <p class="ticket__route" aria-hidden="true"><span>SEOUL</span><i></i><span>NEW YORK</span></p>
+        </div>
+        <ul class="stubs">
+          ${sentStub}
+          ${wordStub}
+          <li class="stub is-locked">
+            <div class="stub__body">
+              <p class="stub__code">문법·말하기 · 약 10분</p>
+              <h3 class="stub__title">만화와 시간선, 문장으로 대답하기</h3>
+              <p class="stub__meta">다음 업데이트에서 열립니다.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <div class="side">
+        ${needDiag ? html`
+          <section class="card card--note">
+            <h2>${draft ? '시작 진단 이어서 하기' : '시작 진단'}</h2>
+            <p>지금 실력을 재서 출발점을 정합니다. 약 20분이고, 중간에 멈춰도 이어서 할 수 있어요.</p>
+            <div class="row">
+              <a class="btn" href="#/diag">${draft ? '이어서 하기' : '진단 시작'}</a>
+              <button class="btn btn--ghost" data-act="skip-diag">나중에</button>
+            </div>
+          </section>` : ''}
+
+        <section class="card">
+          <div class="card__top">
+            <h2>이번 주</h2>
+            <p class="count"><b>${att.weekCount}</b> / 5일</p>
+          </div>
+          ${weekRow(att)}
+          <p class="fine">누적 출석 ${att.total}일${att.streak > 1 ? ` · ${att.streak}일째 이어 가는 중` : ''}</p>
+        </section>
+
+        <section class="card">
+          <div class="card__top">
+            <h2>아는 단어</h2>
+            <p class="count"><b>${st.have.toLocaleString()}</b> / ${st.total.toLocaleString()}</p>
+          </div>
+          <div class="bar" role="img" aria-label="아는 단어 ${st.have}개, 익히는 중 ${st.learning}개, 전체 ${st.total}개">
+            <span class="bar__have" style="width:${st.total ? (st.have / st.total) * 100 : 0}%"></span>
+            <span class="bar__learn" style="width:${st.total ? (st.learning / st.total) * 100 : 0}%"></span>
+          </div>
+          <p class="fine">익히는 중 ${st.learning}개 · 아직 안 본 단어 ${st.unseen.toLocaleString()}개</p>
+        </section>
+      </div>
+    </div>
+  `);
+
+  on(root, 'click', '[data-act="skip-diag"]', () => {
+    state.meta.diagSkipped = true;
+    save('meta');
+    nav.refresh();
+  });
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "s022", "ep": 22, "title": "방문 목적이 무엇입니까?",
+    "scene": "뉴욕 공항, 입국 심사대.",
+    "speaker": "입국 심사관", "voice": "am_onyx",
+    "en": "[What's] the purpose [of] your visit?",
+    "ko": "방문 목적이 무엇입니까?",
+    "sound": [{ "t": "purpose of your", "n": "of가 약해져서 '퍼퍼서뷰어'처럼 이어져요. purpose와 visit만 알아들어도 무엇을 묻는지 알 수 있어요." }],
+    "words": [{ "w": "purpose", "ko": "목적" }, { "w": "visit", "ko": "방문" }],
+    "reply": { "en": "I'm here on business.", "ko": "출장으로 왔어요." }
+  },
+  {
+    "id": "s023", "ep": 23, "title": "얼마나 머무르십니까?",
+    "scene": "심사관이 여권을 넘기며 다시 묻는다.",
+    "speaker": "입국 심사관", "voice": "am_onyx",
+    "en": "How long [are] you [staying]?",
+    "ko": "얼마나 머무르십니까?",
+    "sound": [{ "t": "How long are you", "n": "are가 거의 사라져서 '하울롱 어유'처럼 들려요. staying의 -ing는 이미 정해진 가까운 계획을 뜻해요." }],
+    "words": [{ "w": "stay", "ko": "머무르다" }],
+    "reply": { "en": "For five days.", "ko": "5일 동안이요." }
+  },
+  {
+    "id": "s024", "ep": 24, "title": "어디로 가세요?",
+    "scene": "공항 앞, 노란 택시에 오른다.",
+    "speaker": "택시 기사", "voice": "am_adam",
+    "en": "Where [are] you [headed]?",
+    "ko": "어디로 가세요?",
+    "sound": [{ "t": "Where are you", "n": "'웨어러유'처럼 한 덩어리로 들려요. headed는 going과 같은 뜻으로 택시에서 자주 들어요." }],
+    "words": [{ "w": "be headed", "ko": "~로 향하다" }],
+    "reply": { "en": "To this hotel, please.", "ko": "이 호텔로 가 주세요." }
+  },
+  {
+    "id": "s025", "ep": 25, "title": "예약하셨나요?",
+    "scene": "호텔 프런트.",
+    "speaker": "호텔 직원", "voice": "af_sarah",
+    "en": "[Do] you have a reservation [with] us?",
+    "ko": "저희 호텔에 예약하셨나요?",
+    "sound": [{ "t": "have a", "n": "v가 뒤로 넘어가서 '해버'처럼 들려요. reservation은 '레저베이션'으로, '베이'를 가장 세게 말해요." }],
+    "words": [{ "w": "reservation", "ko": "예약" }],
+    "reply": { "en": "Yes, it's under Jun.", "ko": "네, 준이라는 이름으로 했어요." }
+  },
+  {
+    "id": "s026", "ep": 26, "title": "신분증과 카드가 필요해요",
+    "scene": "직원이 예약을 확인하고 말한다.",
+    "speaker": "호텔 직원", "voice": "af_sarah",
+    "en": "I just [need] to see your ID and [a] credit card.",
+    "ko": "신분증과 신용카드만 보여 주시면 됩니다.",
+    "sound": [{ "t": "need to", "n": "'니러'처럼 들려요. 미국식에서는 d와 t가 만나면 부드러운 'ㄹ' 소리가 돼요." }],
+    "words": [{ "w": "ID", "ko": "신분증" }, { "w": "credit card", "ko": "신용카드" }],
+    "reply": { "en": "Here you are.", "ko": "여기 있어요." }
+  },
+  {
+    "id": "s027", "ep": 27, "title": "준이시군요",
+    "scene": "다음 날 아침, 뉴욕 사무소 로비. 사라가 손을 내민다.",
+    "speaker": "사라 (뉴욕 매니저)", "voice": "af_bella",
+    "en": "You [must] be Jun. How [was] your flight?",
+    "ko": "준이시군요. 비행은 어땠어요?",
+    "sound": [{ "t": "must be", "n": "t가 빠져서 '머스비'처럼 들려요. How was your도 '하워쥬어'로 이어지는데, was가 들리면 끝난 일을 묻는 거예요." }],
+    "words": [{ "w": "You must be ~", "ko": "~이시군요" }],
+    "reply": { "en": "It was long, but good.", "ko": "길었지만 괜찮았어요." }
+  },
+  {
+    "id": "s028", "ep": 28, "title": "회의 전에 커피 한잔",
+    "scene": "마이크가 반갑게 다가와 말한다.",
+    "speaker": "마이크 (뉴욕 동료)", "voice": "am_michael",
+    "en": "[Let's] grab some coffee [before] the meeting.",
+    "ko": "회의 전에 커피 한잔해요.",
+    "sound": [{ "t": "grab some", "n": "b가 거의 안 터져서 '그랩썸'처럼 들려요. grab은 '잡다'지만 여기서는 '가볍게 마시다, 먹다'예요." }],
+    "words": [{ "w": "grab a coffee", "ko": "커피를 한잔하다" }, { "w": "before", "ko": "~ 전에" }],
+    "reply": { "en": "Sounds good.", "ko": "좋아요." }
+  }
+]

@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "t001",
+  "w": "business card",
+  "pos": "n",
+  "ko": "명함",
+  "ex": "Here is my {business card}.",
+  "exko": "제 명함이에요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t002",
+  "w": "nice to meet you",
+  "pos": "phr",
+  "ko": "만나서 반갑습니다",
+  "ex": "It is {nice to meet you} in person.",
+  "exko": "직접 만나 뵙게 되어 반가워요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t003",
+  "w": "likewise",
+  "pos": "adv",
+  "ko": "저도 그래요",
+  "ex": "Thanks, {likewise}. Great to see you.",
+  "exko": "고마워요, 저도요. 만나서 반가워요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t004",
+  "w": "introduce myself",
+  "pos": "phr",
+  "ko": "자기소개하다",
+  "ex": "Let me {introduce myself}.",
+  "exko": "제 소개를 할게요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t005",
+  "w": "handshake",
+  "pos": "n",
+  "ko": "악수",
+  "ex": "He has a firm {handshake}.",
+  "exko": "그분은 악수가 힘이 있어요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t006",
+  "w": "coworker",
+  "pos": "n",
+  "ko": "직장 동료",
+  "ex": "This is my {coworker} from Seoul.",
+  "exko": "이분은 서울에서 온 제 직장 동료예요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t007",
+  "w": "counterpart",
+  "pos": "n",
+  "ko": "상대편 담당자",
+  "ex": "I met my {counterpart} yesterday.",
+  "exko": "어제 상대편 담당자를 만났어요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t008",
+  "w": "headquarters",
+  "pos": "n",
+  "ko": "본사",
+  "ex": "Our {headquarters} is in Seoul.",
+  "exko": "저희 본사는 서울에 있어요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t009",
+  "w": "good to see you",
+  "pos": "phr",
+  "ko": "반가워요",
+  "ex": "It is {good to see you} again.",
+  "exko": "다시 뵙게 되어 반가워요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t010",
+  "w": "how are you doing",
+  "pos": "phr",
+  "ko": "어떻게 지내세요",
+  "ex": "{How are you doing} today?",
+  "exko": "오늘 어떻게 지내세요?",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t011",
+  "w": "call me",
+  "pos": "phr",
+  "ko": "저를 ~라고 부르세요",
+  "ex": "Just {call me} by my nickname.",
+  "exko": "그냥 제 별명으로 불러 주세요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t012",
+  "w": "job title",
+  "pos": "n",
+  "ko": "직함",
+  "ex": "What is your {job title}?",
+  "exko": "직함이 어떻게 되세요?",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t013",
+  "w": "in charge of",
+  "pos": "phr",
+  "ko": "~을 맡은",
+  "ex": "I am {in charge of} sales.",
+  "exko": "저는 영업을 맡고 있어요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t014",
+  "w": "work for",
+  "pos": "phr",
+  "ko": "~에서 일하다",
+  "ex": "I {work for} a small company.",
+  "exko": "저는 작은 회사에서 일해요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t015",
+  "w": "visiting from",
+  "pos": "phr",
+  "ko": "~에서 방문 중인",
+  "ex": "I am {visiting from} Korea.",
+  "exko": "저는 한국에서 왔어요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t016",
+  "w": "first visit",
+  "pos": "n",
+  "ko": "첫 방문",
+  "ex": "This is my {first visit} here.",
+  "exko": "여기는 처음 와 봐요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t017",
+  "w": "have a seat",
+  "pos": "phr",
+  "ko": "앉으세요",
+  "ex": "Please {have a seat}.",
+  "exko": "앉으세요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t018",
+  "w": "thanks for having me",
+  "pos": "phr",
+  "ko": "초대해 주셔서 감사해요",
+  "ex": "{Thanks for having me} today.",
+  "exko": "오늘 불러 주셔서 감사해요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t019",
+  "w": "pronounce",
+  "pos": "v",
+  "ko": "발음하다",
+  "ex": "How do you {pronounce} your name?",
+  "exko": "성함을 어떻게 발음하세요?",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t020",
+  "w": "name tag",
+  "pos": "n",
+  "ko": "명찰",
+  "ex": "Please wear your {name tag}.",
+  "exko": "명찰을 달아 주세요.",
+  "scene": "첫인사",
+  "tier": "use"
+ },
+ {
+  "id": "t021",
+  "w": "small talk",
+  "pos": "n",
+  "ko": "가벼운 잡담",
+  "ex": "We made some {small talk} first.",
+  "exko": "먼저 가벼운 잡담을 나눴어요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t022",
+  "w": "jet lag",
+  "pos": "n",
+  "ko": "시차 피로",
+  "ex": "I still have {jet lag}.",
+  "exko": "아직 시차 때문에 피곤해요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t023",
+  "w": "humid",
+  "pos": "adj",
+  "ko": "습한",
+  "ex": "It is really {humid} today.",
+  "exko": "오늘은 정말 습해요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t024",
+  "w": "chilly",
+  "pos": "adj",
+  "ko": "쌀쌀한",
+  "ex": "It is a bit {chilly} outside.",
+  "exko": "밖은 좀 쌀쌀해요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t025",
+  "w": "breezy",
+  "pos": "adj",
+  "ko": "바람이 부는",
+  "ex": "It is a little {breezy} today.",
+  "exko": "오늘은 바람이 좀 불어요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t026",
+  "w": "how was your flight",
+  "pos": "phr",
+  "ko": "비행은 어땠어요",
+  "ex": "{How was your flight}?",
+  "exko": "비행은 어땠어요?",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t027",
+  "w": "settle in",
+  "pos": "phr",
+  "ko": "적응하다",
+  "ex": "Did you {settle in} okay?",
+  "exko": "잘 자리 잡으셨어요?",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t028",
+  "w": "sightseeing",
+  "pos": "n",
+  "ko": "관광",
+  "ex": "Do you have time for {sightseeing}?",
+  "exko": "관광할 시간이 있으세요?",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t029",
+  "w": "tourist attraction",
+  "pos": "n",
+  "ko": "관광 명소",
+  "ex": "Which {tourist attraction} do you like?",
+  "exko": "어떤 관광 명소를 좋아하세요?",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t030",
+  "w": "skyline",
+  "pos": "n",
+  "ko": "도시 전경",
+  "ex": "The {skyline} is amazing.",
+  "exko": "도시 전경이 정말 멋져요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t031",
+  "w": "hobby",
+  "pos": "n",
+  "ko": "취미",
+  "ex": "What is your {hobby}?",
+  "exko": "취미가 뭐예요?",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t032",
+  "w": "hometown",
+  "pos": "n",
+  "ko": "고향",
+  "ex": "I am from a small {hometown}.",
+  "exko": "저는 작은 고향 마을 출신이에요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t033",
+  "w": "how long are you staying",
+  "pos": "phr",
+  "ko": "얼마나 머무세요",
+  "ex": "{How long are you staying}?",
+  "exko": "얼마나 머무세요?",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t034",
+  "w": "ever been to",
+  "pos": "phr",
+  "ko": "가 본 적 있는",
+  "ex": "Have you {ever been to} Seoul?",
+  "exko": "서울에 가 본 적 있으세요?",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t035",
+  "w": "must-see",
+  "pos": "n",
+  "ko": "꼭 봐야 할 곳",
+  "ex": "The museum is a {must-see}.",
+  "exko": "그 박물관은 꼭 봐야 할 곳이에요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t036",
+  "w": "catch up",
+  "pos": "phr",
+  "ko": "근황을 나누다",
+  "ex": "Let's {catch up} later.",
+  "exko": "나중에 근황 이야기해요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t037",
+  "w": "busy week",
+  "pos": "phr",
+  "ko": "바쁜 한 주",
+  "ex": "It has been a {busy week}.",
+  "exko": "바쁜 한 주였어요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t038",
+  "w": "long time no see",
+  "pos": "phr",
+  "ko": "오랜만이에요",
+  "ex": "{Long time no see}!",
+  "exko": "오랜만이에요!",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t039",
+  "w": "by the way",
+  "pos": "phr",
+  "ko": "그런데",
+  "ex": "{By the way}, how is your family?",
+  "exko": "그런데 가족은 잘 지내세요?",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t040",
+  "w": "sounds great",
+  "pos": "phr",
+  "ko": "좋아요",
+  "ex": "That {sounds great} to me.",
+  "exko": "저는 좋아요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t041",
+  "w": "no worries",
+  "pos": "phr",
+  "ko": "괜찮아요",
+  "ex": "{No worries}, take your time.",
+  "exko": "괜찮아요, 천천히 하세요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t042",
+  "w": "my pleasure",
+  "pos": "phr",
+  "ko": "천만에요",
+  "ex": "It was {my pleasure}.",
+  "exko": "제가 즐거웠어요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t043",
+  "w": "cheers",
+  "pos": "int",
+  "ko": "건배, 고마워요",
+  "ex": "{Cheers}, see you tomorrow!",
+  "exko": "건배, 내일 봐요!",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t044",
+  "w": "coffee break",
+  "pos": "n",
+  "ko": "커피 휴식",
+  "ex": "Let's take a {coffee break}.",
+  "exko": "잠깐 커피 마시며 쉬어요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t045",
+  "w": "landmark",
+  "pos": "n",
+  "ko": "명소, 랜드마크",
+  "ex": "That building is a famous {landmark}.",
+  "exko": "저 건물은 유명한 랜드마크예요.",
+  "scene": "가벼운 대화",
+  "tier": "use"
+ },
+ {
+  "id": "t046",
+  "w": "talking points",
+  "pos": "n",
+  "ko": "논점, 할 말",
+  "ex": "Let me share my {talking points}.",
+  "exko": "제 논점을 공유할게요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t047",
+  "w": "minutes",
+  "pos": "n",
+  "ko": "회의록",
+  "ex": "Who will take the {minutes}?",
+  "exko": "누가 회의록을 쓸 건가요?",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t048",
+  "w": "conference room",
+  "pos": "n",
+  "ko": "회의실",
+  "ex": "The {conference room} is upstairs.",
+  "exko": "회의실은 위층에 있어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t049",
+  "w": "handout",
+  "pos": "n",
+  "ko": "배부 자료",
+  "ex": "Please take a {handout}.",
+  "exko": "배부 자료를 가져가세요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t050",
+  "w": "slide deck",
+  "pos": "n",
+  "ko": "발표 자료",
+  "ex": "I will send the {slide deck}.",
+  "exko": "발표 자료를 보내 드릴게요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t051",
+  "w": "demo",
+  "pos": "n",
+  "ko": "시연",
+  "ex": "I will give a quick {demo}.",
+  "exko": "간단히 시연해 드릴게요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t052",
+  "w": "counteroffer",
+  "pos": "n",
+  "ko": "역제안",
+  "ex": "We made a {counteroffer}.",
+  "exko": "저희가 역제안을 했어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t053",
+  "w": "deadline",
+  "pos": "n",
+  "ko": "마감일",
+  "ex": "The {deadline} is next Friday.",
+  "exko": "마감일은 다음 주 금요일이에요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t054",
+  "w": "follow up",
+  "pos": "phr",
+  "ko": "후속 조치하다",
+  "ex": "I will {follow up} next week.",
+  "exko": "다음 주에 후속 연락드릴게요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t055",
+  "w": "action item",
+  "pos": "n",
+  "ko": "실행 과제",
+  "ex": "Here are the {action items}.",
+  "exko": "실행 과제는 이렇습니다.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t056",
+  "w": "cost estimate",
+  "pos": "n",
+  "ko": "예상 비용",
+  "ex": "Here is the {cost estimate}.",
+  "exko": "예상 비용은 이렇습니다.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t057",
+  "w": "timeline",
+  "pos": "n",
+  "ko": "일정, 기간",
+  "ex": "What is the {timeline}?",
+  "exko": "일정이 어떻게 되나요?",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t058",
+  "w": "milestone",
+  "pos": "n",
+  "ko": "중간 목표",
+  "ex": "We reached our first {milestone}.",
+  "exko": "첫 중간 목표에 도달했어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t059",
+  "w": "on track",
+  "pos": "phr",
+  "ko": "순조로운",
+  "ex": "We are {on track}.",
+  "exko": "우리는 순조롭게 가고 있어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t060",
+  "w": "behind schedule",
+  "pos": "phr",
+  "ko": "일정이 늦은",
+  "ex": "We are {behind schedule}.",
+  "exko": "우리는 일정이 늦어졌어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t061",
+  "w": "wrap up",
+  "pos": "phr",
+  "ko": "마무리하다",
+  "ex": "Let's {wrap up} the meeting.",
+  "exko": "회의를 마무리해요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t062",
+  "w": "sum up",
+  "pos": "phr",
+  "ko": "요약하다",
+  "ex": "Let me {sum up} the main points.",
+  "exko": "주요 내용을 요약할게요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t063",
+  "w": "on the same page",
+  "pos": "phr",
+  "ko": "같은 생각인",
+  "ex": "I think we are {on the same page}.",
+  "exko": "우리 생각이 같은 것 같아요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t064",
+  "w": "good point",
+  "pos": "phr",
+  "ko": "좋은 지적",
+  "ex": "That is a {good point}.",
+  "exko": "좋은 지적이에요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t065",
+  "w": "make sense",
+  "pos": "phr",
+  "ko": "말이 되다",
+  "ex": "That {makes sense} to me.",
+  "exko": "저는 이해가 돼요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t066",
+  "w": "chime in",
+  "pos": "phr",
+  "ko": "말을 보태다",
+  "ex": "Can I {chime in}?",
+  "exko": "제가 한마디 해도 될까요?",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t067",
+  "w": "bring up",
+  "pos": "phr",
+  "ko": "꺼내다",
+  "ex": "I want to {bring up} one issue.",
+  "exko": "한 가지 문제를 꺼내고 싶어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t068",
+  "w": "pros and cons",
+  "pos": "phr",
+  "ko": "장단점",
+  "ex": "Let's discuss the {pros and cons}.",
+  "exko": "장단점을 이야기해 봐요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t069",
+  "w": "green light",
+  "pos": "n",
+  "ko": "승인, 허가",
+  "ex": "We got the {green light}.",
+  "exko": "승인이 떨어졌어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t070",
+  "w": "sign off",
+  "pos": "phr",
+  "ko": "최종 승인하다",
+  "ex": "Can you {sign off} on this?",
+  "exko": "이거 최종 승인해 주실 수 있나요?",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t071",
+  "w": "meet halfway",
+  "pos": "phr",
+  "ko": "서로 양보하다",
+  "ex": "Let us {meet halfway} on price.",
+  "exko": "가격은 서로 양보해요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t072",
+  "w": "price list",
+  "pos": "n",
+  "ko": "가격표",
+  "ex": "Do you have a {price list}?",
+  "exko": "가격표가 있나요?",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t073",
+  "w": "bulk order",
+  "pos": "n",
+  "ko": "대량 주문",
+  "ex": "We placed a {bulk order}.",
+  "exko": "저희가 대량 주문을 했어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t074",
+  "w": "vendor",
+  "pos": "n",
+  "ko": "납품업체",
+  "ex": "The {vendor} called this morning.",
+  "exko": "납품업체가 오늘 아침 전화했어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t075",
+  "w": "stakeholder",
+  "pos": "n",
+  "ko": "이해관계자",
+  "ex": "Every {stakeholder} must agree.",
+  "exko": "모든 이해관계자가 동의해야 해요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t076",
+  "w": "next steps",
+  "pos": "phr",
+  "ko": "다음 단계",
+  "ex": "What are the {next steps}?",
+  "exko": "다음 단계는 뭔가요?",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t077",
+  "w": "reschedule",
+  "pos": "v",
+  "ko": "일정을 다시 잡다",
+  "ex": "Can we {reschedule} for Monday?",
+  "exko": "월요일로 일정을 다시 잡을 수 있나요?",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t078",
+  "w": "take notes",
+  "pos": "phr",
+  "ko": "메모하다",
+  "ex": "I will {take notes}.",
+  "exko": "제가 메모할게요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t079",
+  "w": "to be honest",
+  "pos": "phr",
+  "ko": "솔직히",
+  "ex": "{To be honest}, I am not sure.",
+  "exko": "솔직히 잘 모르겠어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t080",
+  "w": "in my opinion",
+  "pos": "phr",
+  "ko": "제 생각에는",
+  "ex": "{In my opinion}, it is too expensive.",
+  "exko": "제 생각에는 너무 비싸요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t081",
+  "w": "as soon as possible",
+  "pos": "phr",
+  "ko": "가능한 한 빨리",
+  "ex": "Please reply {as soon as possible}.",
+  "exko": "가능한 한 빨리 답해 주세요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t082",
+  "w": "profit margin",
+  "pos": "n",
+  "ko": "이익률",
+  "ex": "The {profit margin} is low.",
+  "exko": "이익률이 낮아요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t083",
+  "w": "feedback",
+  "pos": "n",
+  "ko": "의견, 피드백",
+  "ex": "I would love your {feedback}.",
+  "exko": "의견을 듣고 싶어요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t084",
+  "w": "top priority",
+  "pos": "n",
+  "ko": "최우선 과제",
+  "ex": "Safety is our {top priority}.",
+  "exko": "안전이 최우선 과제예요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t085",
+  "w": "on hold",
+  "pos": "phr",
+  "ko": "보류 중인",
+  "ex": "The project is {on hold}.",
+  "exko": "그 프로젝트는 보류 중이에요.",
+  "scene": "회의",
+  "tier": "use"
+ },
+ {
+  "id": "t086",
+  "w": "pardon",
+  "pos": "int",
+  "ko": "뭐라고요?",
+  "ex": "{Pardon}? I did not catch that.",
+  "exko": "네? 못 알아들었어요.",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t087",
+  "w": "say that again",
+  "pos": "phr",
+  "ko": "다시 말하다",
+  "ex": "Could you {say that again}?",
+  "exko": "다시 말씀해 주시겠어요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t088",
+  "w": "slow down",
+  "pos": "phr",
+  "ko": "천천히 말하다",
+  "ex": "Could you {slow down} a little?",
+  "exko": "조금만 천천히 말해 주시겠어요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t089",
+  "w": "speak up",
+  "pos": "phr",
+  "ko": "더 크게 말하다",
+  "ex": "Could you {speak up}, please?",
+  "exko": "조금만 크게 말해 주세요.",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t090",
+  "w": "what do you mean",
+  "pos": "phr",
+  "ko": "무슨 뜻이에요",
+  "ex": "{What do you mean} by that?",
+  "exko": "그게 무슨 뜻이에요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t091",
+  "w": "spell that",
+  "pos": "phr",
+  "ko": "철자를 말하다",
+  "ex": "How do you {spell that}?",
+  "exko": "그거 철자가 어떻게 돼요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t092",
+  "w": "rephrase",
+  "pos": "v",
+  "ko": "다르게 말하다",
+  "ex": "Could you {rephrase} that?",
+  "exko": "다르게 말씀해 주시겠어요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t093",
+  "w": "clarify",
+  "pos": "v",
+  "ko": "명확히 하다",
+  "ex": "Can you {clarify} that point?",
+  "exko": "그 부분을 분명히 해 주실래요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t094",
+  "w": "give an example",
+  "pos": "phr",
+  "ko": "예를 들다",
+  "ex": "Could you {give an example}?",
+  "exko": "예를 들어 주시겠어요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t095",
+  "w": "didn't catch that",
+  "pos": "phr",
+  "ko": "못 알아들었다",
+  "ex": "Sorry, I {didn't catch that}.",
+  "exko": "죄송해요, 못 알아들었어요.",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t096",
+  "w": "write it down",
+  "pos": "phr",
+  "ko": "적어 주세요",
+  "ex": "Could you {write it down}?",
+  "exko": "적어 주시겠어요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t097",
+  "w": "in other words",
+  "pos": "phr",
+  "ko": "다시 말해서",
+  "ex": "{In other words}, we need more time?",
+  "exko": "다시 말해 시간이 더 필요하다는 거죠?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t098",
+  "w": "in simple terms",
+  "pos": "phr",
+  "ko": "쉽게 말해서",
+  "ex": "Could you explain {in simple terms}?",
+  "exko": "쉽게 설명해 주시겠어요?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t099",
+  "w": "just to confirm",
+  "pos": "phr",
+  "ko": "확인차 말하면",
+  "ex": "{Just to confirm}, it starts at nine?",
+  "exko": "확인차 묻는데, 아홉 시 시작이죠?",
+  "scene": "되묻기",
+  "tier": "use"
+ },
+ {
+  "id": "t100",
+  "w": "accent",
+  "pos": "n",
+  "ko": "억양, 말투",
+  "ex": "I am not used to your {accent}.",
+  "exko": "그쪽 억양이 아직 낯설어요.",
+  "scene": "되묻기",
+  "tier": "use"
+ }
+]
