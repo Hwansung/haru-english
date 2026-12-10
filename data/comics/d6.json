@@ -1,0 +1,141 @@
+{
+  "id": "d6",
+  "track": "expand",
+  "unit": 6,
+  "title": "당하는 쪽이 주인공",
+  "sub": "be + 세 번째 모양 (수동태)",
+  "place": "뉴욕 사무소",
+  "hook": "\"My bag stole!\"이라고 했더니 가방이 도둑이 됐다? 당한 쪽에 조명을 비추자.",
+  "panels": [
+    {
+      "art": "아침의 뉴욕 사무소. 준이 가방 없이 빈손으로 헐레벌떡 뛰어 들어온다. 머리는 헝클어지고 이마에 땀이 맺혀 있다. 책상에 앉아 있던 동료 마이크(30대 남성, 짧은 수염, 체크 셔츠)가 놀라서 자리에서 일어난다.",
+      "ph": "office|mike|jun:face-worried",
+      "cap": "주말이 지난 화요일 아침, 뉴욕 사무소.",
+      "lines": [
+        { "who": "mike", "en": "Jun, you look upset. What happened?", "ko": "준, 안색이 안 좋아요. 무슨 일 있었어요?" },
+        { "who": "jun", "ko": "(카페에서 가방이 없어졌어. 도둑맞았다고 말해야 해!)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 빈 어깨를 두 손으로 가리키며 다급하게 외친다. 마이크는 눈이 휘둥그레진다. 마이크의 머리 위 생각 구름 속에서는 검은 복면을 쓴 서류 가방이 작은 다리로 살금살금 달아나며 지갑을 끌어안고 있다.",
+      "ph": "office|jun:face-worried|mike",
+      "lines": [
+        { "who": "jun", "en": "My bag stole!", "ko": "가방을 도둑맞았어요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Your bag stole something? What did it steal?", "ko": "가방이 뭘 훔쳤다고요? 뭘 훔쳤는데요?" }
+      ]
+    },
+    {
+      "art": "준이 두 손을 마구 내저으며 창밖 길 건너 카페 쪽을 가리킨다. 마이크는 팔짱을 끼고 고개를 한쪽으로 기울이며, 머리 위에 물음표 세 개가 떠 있다. 준의 얼굴에서 식은땀이 흐른다.",
+      "ph": "office|jun:wave|mike",
+      "lines": [
+        { "who": "jun", "en": "No, no! It was happen at the cafe!", "ko": "아니, 아니요! 카페에서 일어난 일이에요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Hmm… sorry, I'm lost.", "ko": "음… 미안해요, 무슨 말인지 모르겠어요." }
+      ]
+    },
+    {
+      "art": "준의 재킷 가슴 주머니에서 노란 시계 모양 로봇 틱이 고개를 쏙 내밀더니 폴짝 뛰어나온다. 준은 깜짝 놀라 주머니를 내려다보고, 마이크는 뒤에서 여전히 고개를 갸웃한다.",
+      "ph": "office|tick:jump|jun:face-puzzled",
+      "cap": "다행히 틱은 주머니 속에 있었다.",
+      "lines": [
+        { "who": "tick", "ko": "잠깐! My bag stole은 '내 가방이 훔쳤다'는 말이야. 주어 자리에 앉으면 '한 쪽'이 되잖아." },
+        { "who": "jun", "ko": "가방은 훔친 쪽이 아니라 당한 쪽인데!" }
+      ]
+    },
+    {
+      "art": "상상 속의 어두운 연극 무대. 붉은 막이 양옆으로 열려 있다. 무대 왼쪽에서 검은 복면을 쓴 사람이 서류 가방을 집어 들고 있고, 천장의 둥근 조명 하나가 복면 쓴 사람만 환하게 비춘다. 가방은 어둑한 곳에 있다. 틱이 객석 앞에서 조명 손잡이를 잡고 있다.",
+      "ph": "idea|tick:point-l|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "같은 사건을 무대에 올려 볼게. 조명이 '한 쪽'을 비추면 늘 쓰던 문장이야. 이걸 능동태라고 해." }
+      ],
+      "after": { "type": "formula", "slots": [["Someone", "주어 (한 쪽)"], ["stole", "동사"], ["my bag", "목적어 (당한 쪽)"]], "ko": "누군가 내 가방을 훔쳤다" }
+    },
+    {
+      "art": "같은 연극 무대. 틱이 조명 손잡이를 돌려 둥근 조명이 이제 무대 가운데의 서류 가방만 환하게 비춘다. 복면 쓴 사람은 어둠 속에 검은 그림자로만 보인다. 조명 속 가방 위에 작은 왕관이 얹혀 있고, 준이 객석에서 입을 벌리고 바라본다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "누가 했는지 모르거나 안 중요하면 조명을 당한 쪽으로 옮겨. 목적어가 주어 자리로 올라오는 거야." },
+        { "who": "tick", "ko": "이때 동사는 'be + 세 번째 모양'으로 바꿔. 이걸 수동태라고 해. '~되다, ~당하다'라는 뜻이야." }
+      ],
+      "after": { "type": "formula", "slots": [["My bag", "주어 (당한 쪽)"], ["was", "be동사"], ["stolen", "세 번째 모양"]], "ko": "내 가방이 도둑맞았다" }
+    },
+    {
+      "art": "무대 위에 조명을 받는 깨끗한 호텔 방 세트가 있다. 침대와 창문이 반짝반짝 빛나고 빗자루와 걸레가 혼자 움직이듯 놓여 있다. 틱이 무대 앞에서 조명 손잡이 옆에 달린 세 칸짜리 스위치를 가리킨다. 스위치 위에는 뒤로 가는 화살표, 동그란 점, 앞으로 가는 화살표가 그려져 있다.",
+      "ph": "idea|tick:stand|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "때는 be가 알려 줘. 늘 있는 일은 is/are, 끝난 일은 was/were, 앞으로 할 일은 will be야." },
+        { "who": "tick", "ko": "be를 빼먹으면 안 돼. The meeting canceled는 회의가 뭔가를 취소했다는 말이 되거든." }
+      ],
+      "after": { "type": "formula", "slots": [["This room", "주어 (당한 쪽)"], ["is", "be동사"], ["cleaned", "세 번째 모양"], ["every day", "언제"]], "ko": "이 방은 매일 청소된다" }
+    },
+    {
+      "art": "무대 가운데에서 서류 한 묶음이 큰 조명을 환하게 받고 있다. 무대 오른쪽 끝에는 매니저 사라(40대 여성, 곱슬머리, 남색 정장)가 펜을 들고 서 있고, 작고 은은한 조명 하나가 사라를 따로 비춘다. 틱이 작은 손전등을 들어 사라 쪽을 비추고 있다.",
+      "ph": "idea|tick:face-smile|sarah|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "한 사람도 말하고 싶으면 끝에 by를 붙여서 작은 조명을 하나 더 켜 줘." },
+        { "who": "tick", "ko": "참, happen(일어나다)은 당하는 일이 아니라서 수동태로 안 써. It happened가 맞아." }
+      ],
+      "after": { "type": "formula", "slots": [["It", "주어 (당한 쪽)"], ["was written", "be + 세 번째 모양"], ["by Sarah", "한 사람"]], "ko": "그것은 사라가 썼다 (사라에 의해 쓰였다)" }
+    },
+    {
+      "art": "다시 뉴욕 사무소. 준이 숨을 고르고 빈 어깨를 가리키며 차분하게 말한다. 마이크는 깜짝 놀라 두 손으로 머리를 감싼다. 준의 어깨 위에 작은 틱이 앉아 있고, 준의 머리 위에는 둥근 조명을 받는 가방 그림이 작게 떠 있다.",
+      "ph": "office|jun:front|mike|tick:stand",
+      "cap": "조명을 가방에 비추고, 다시.",
+      "lines": [
+        { "who": "jun", "en": "Sorry, Mike. My bag *was stolen* at the cafe.", "ko": "미안해요, 마이크. 카페에서 가방을 도둑맞았어요.", "fix": true },
+        { "who": "mike", "en": "Oh no! *Was* your laptop *taken*, too?", "ko": "저런! 노트북도 가져갔어요?" },
+        { "who": "jun", "en": "No, it *wasn't taken*. It was in my room.", "ko": "아니요, 그건 안 가져갔어요. 제 방에 있었거든요.", "fix": true }
+      ]
+    },
+    {
+      "art": "매니저 사라가 서류철을 들고 다가와 준의 어깨를 다독인다. 준은 고마운 얼굴로 고개를 숙인다. 뒤쪽 유리벽 너머로 불이 꺼진 빈 회의실이 보이고, 회의실 문에는 가위표 팻말이 걸려 있다. 틱이 준의 어깨에서 회의실 쪽을 가리킨다.",
+      "ph": "office|sarah|jun:listen|tick:point-r",
+      "lines": [
+        { "who": "sarah", "en": "Take your time, Jun. The morning meeting *was canceled*.", "ko": "천천히 해요, 준. 오전 회의는 취소됐어요." },
+        { "who": "jun", "en": "Thank you. The report *will be sent* this afternoon.", "ko": "감사합니다. 보고서는 오늘 오후에 보내질 거예요.", "fix": true },
+        { "who": "tick", "ko": "be만 바꾸면 때가 바뀌어. was canceled는 끝난 일, will be sent는 앞으로 할 일이야." }
+      ]
+    },
+    {
+      "art": "화면이 둘로 나뉜다. 왼쪽에는 앞치마를 두른 카페 직원이 전화기를 귀에 대고 다른 손으로 준의 서류 가방을 번쩍 들어 보인다. 직원 뒤로 카페 탁자가 보인다. 오른쪽에는 사무소에서 전화를 받는 준이 눈을 크게 뜨고 활짝 웃고, 옆에서 마이크가 웃음을 터뜨린다.",
+      "ph": "office|staff|jun:face-happy|mike",
+      "cap": "그때 카페에서 전화가 왔다.",
+      "lines": [
+        { "who": "staff", "en": "Hello, sir. Your bag *was found* under a table.", "ko": "안녕하세요, 손님. 손님 가방이 탁자 밑에서 발견됐어요." },
+        { "who": "jun", "en": "Really? So it *wasn't stolen*! Thank you so much!", "ko": "정말요? 그럼 도둑맞은 게 아니었네요! 정말 감사합니다!", "fix": true },
+        { "who": "tick", "ko": "누가 찾았는지는 안 중요하니까 was found라고 한 거야. 조명은 가방에만!" }
+      ]
+    },
+    {
+      "art": "점심 무렵의 사무소. 준이 되찾은 서류 가방을 품에 꼭 끌어안고 의자에 앉아 있고, 마이크가 준의 등을 두드리며 웃는다. 가방 위에 둥근 조명이 내려앉은 듯 햇빛이 비치고, 틱이 가방 위에 올라서서 엄지를 든다.",
+      "ph": "office|mike|jun:face-proud|tick:face-happy",
+      "cap": "다음 장: 어느 쪽이 더 쌀까? 견주어 말하기.",
+      "lines": [
+        { "who": "mike", "en": "You *were born* lucky, Jun!", "ko": "준은 운을 타고났네요!" },
+        { "who": "jun", "en": "Maybe! I *was born* in Seoul, a very safe city.", "ko": "그런가 봐요! 저는 서울에서 태어났거든요, 아주 안전한 도시요.", "fix": true },
+        { "who": "tick", "ko": "I was born도 수동태야. 태어나는 건 내가 한 일이 아니라 누가 낳아 준 일이니까." }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "누가 했는지보다 무슨 일이 일어났는지가 중요하면, 당한 쪽을 주어로 올리고 동사를 'be + 세 번째 모양'으로 쓴다. 이것이 수동태다.",
+    "rows": [
+      { "en": "Someone *stole* my bag. → My bag *was stolen*.", "ko": "누군가 내 가방을 훔쳤다. → 내 가방이 도둑맞았다.", "note": "능동태(한 쪽이 주어) → 수동태(당한 쪽이 주어 + be + 세 번째 모양)" },
+      { "en": "This room *is cleaned* every day.", "ko": "이 방은 매일 청소된다.", "note": "늘 있는 일: am/is/are + 세 번째 모양" },
+      { "en": "The meeting *was canceled*.", "ko": "회의가 취소되었다.", "note": "끝난 일: was/were + 세 번째 모양 (be를 빼면 안 된다)" },
+      { "en": "The report *will be sent* tomorrow.", "ko": "보고서는 내일 보내질 것이다.", "note": "앞으로 할 일: will be + 세 번째 모양" },
+      { "en": "It *was written by* Sarah.", "ko": "그것은 사라가 썼다.", "note": "한 사람을 말할 때는 끝에 by + 사람" },
+      { "en": "*Was* it *sent*? / It *wasn't finished*.", "ko": "그것은 보내졌나요? / 그것은 끝나지 않았다.", "note": "수동태 질문은 be를 주어 앞으로, 부정은 be 뒤에 not" },
+      { "en": "I *was born* in Seoul.", "ko": "나는 서울에서 태어났다.", "note": "'태어나다'는 늘 수동태 was/were born으로 쓴다" }
+    ],
+    "tips": [
+      "be를 빠뜨리지 마세요. The meeting canceled (X) → The meeting was canceled.",
+      "세 번째 모양은 대개 -ed(canceled, cleaned)이고, stolen, written, sent, taken, found처럼 다른 것은 따로 외웁니다.",
+      "happen(일어나다)은 당하는 일이 아니라서 수동태로 쓰지 않습니다. It was happen (X) → It happened."
+    ]
+  },
+  "quiz": [
+    { "q": "'회의가 취소되었다'를 바르게 쓴 것은?", "o": ["The meeting canceled.", "The meeting was canceled.", "The meeting was cancel."], "a": 1, "why": "회의는 취소를 당한 쪽이므로 be(was) + 세 번째 모양(canceled)으로 씁니다." },
+    { "q": "빈칸에 알맞은 것은? The accident ___ last night. (사고가 일어났다)", "o": ["happened", "was happened", "was happen"], "a": 0, "why": "happen은 당하는 일이 아니라서 수동태로 쓰지 않고 과거 모양 happened만 씁니다." },
+    { "q": "빈칸에 알맞은 것은? This report was written ___ Sarah.", "o": ["from", "to", "by"], "a": 2, "why": "수동태에서 그 일을 한 사람은 by 뒤에 씁니다." }
+  ]
+}

@@ -1,6 +1,7 @@
 [
   {
-    "id": "s001", "ep": 1, "title": "잠깐 시간 돼요?",
+    "id": "s001",
+    "bg": "office", "ep": 1, "title": "잠깐 시간 돼요?",
     "scene": "월요일 아침, 사무실. 팀장 에마가 준의 자리로 다가온다.",
     "speaker": "에마 (팀장)", "voice": "af_heart",
     "en": "Jun, [do] you have [a] minute?",
@@ -10,7 +11,8 @@
     "reply": { "en": "Sure. What's up?", "ko": "네. 무슨 일이에요?" }
   },
   {
-    "id": "s002", "ep": 2, "title": "뉴욕에 가라고요?",
+    "id": "s002",
+    "bg": "office", "ep": 2, "title": "뉴욕에 가라고요?",
     "scene": "에마가 뜻밖의 말을 꺼낸다.",
     "speaker": "에마 (팀장)", "voice": "af_heart",
     "en": "[I'd] like you [to] go to New York next month.",
@@ -20,7 +22,8 @@
     "reply": { "en": "Really? For how long?", "ko": "정말요? 얼마 동안이요?" }
   },
   {
-    "id": "s003", "ep": 3, "title": "거기서 누굴 만나죠?",
+    "id": "s003",
+    "bg": "office", "ep": 3, "title": "거기서 누굴 만나죠?",
     "scene": "에마가 출장 계획을 설명한다.",
     "speaker": "에마 (팀장)", "voice": "af_heart",
     "en": "[You're] going [to] meet our team there.",
@@ -30,7 +33,8 @@
     "reply": { "en": "Okay. Who will I meet?", "ko": "알겠어요. 누구를 만나게 되나요?" }
   },
   {
-    "id": "s004", "ep": 4, "title": "틱이 나타났다",
+    "id": "s004",
+    "bg": "office", "ep": 4, "title": "틱이 나타났다",
     "scene": "자리로 돌아온 준의 책상 위에서 시계 모양 로봇이 말을 건다.",
     "speaker": "틱 (조수)", "voice": "am_puck",
     "en": "Hi, [I'm] Tick. [I'll] help you with your English.",
@@ -40,7 +44,8 @@
     "reply": { "en": "Nice to meet you, Tick.", "ko": "만나서 반가워, 틱." }
   },
   {
-    "id": "s005", "ep": 5, "title": "매일 무슨 일을 해?",
+    "id": "s005",
+    "bg": "office", "ep": 5, "title": "매일 무슨 일을 해?",
     "scene": "틱이 준에 대해 알고 싶어 한다.",
     "speaker": "틱 (조수)", "voice": "am_puck",
     "en": "What [do] you do [at] work every day?",
@@ -50,7 +55,8 @@
     "reply": { "en": "I write reports and join meetings.", "ko": "보고서를 쓰고 회의에 들어가." }
   },
   {
-    "id": "s006", "ep": 6, "title": "여권 번호를 보내 주세요",
+    "id": "s006",
+    "bg": "office", "ep": 6, "title": "여권 번호를 보내 주세요",
     "scene": "에마가 출장 준비를 서두른다.",
     "speaker": "에마 (팀장)", "voice": "af_heart",
     "en": "[Can] you send [me] your passport number?",
@@ -60,7 +66,8 @@
     "reply": { "en": "Sure, I'll send it today.", "ko": "네, 오늘 보낼게요." }
   },
   {
-    "id": "s007", "ep": 7, "title": "걱정 마, 4주 있어",
+    "id": "s007",
+    "bg": "street", "ep": 7, "title": "걱정 마, 4주 있어",
     "scene": "퇴근길, 준이 한숨을 쉬자 틱이 말한다.",
     "speaker": "틱 (조수)", "voice": "am_puck",
     "en": "[Don't] worry. We [have] four weeks.",

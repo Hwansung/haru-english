@@ -1,0 +1,140 @@
+{
+  "id": "d5",
+  "track": "expand",
+  "unit": 5,
+  "title": "동사를 명사처럼 쓰기",
+  "sub": "to + 동사 · 동사-ing",
+  "place": "뉴욕 사무소와 센트럴 파크",
+  "hook": "\"I want go.\"라고 했더니 바둑판이 나왔다? 동사는 포장해야 명사 자리에 앉는다.",
+  "panels": [
+    {
+      "art": "금요일 오후의 뉴욕 사무소 휴게실. 창밖으로 빌딩 숲이 보인다. 동료 마이크(30대 남성, 짧은 수염, 체크 셔츠)가 커피잔을 들고 들뜬 얼굴로 준에게 묻는다. 준은 소파에 앉아 있고, 옆에 놓인 준의 가방에는 노란 시계 장식이 달려 있다.",
+      "ph": "office|mike|jun:front",
+      "cap": "출장 둘째 주 금요일, 뉴욕 사무소 휴게실.",
+      "lines": [
+        { "who": "mike", "en": "Jun, it's Friday! What do you *want to do* this weekend?", "ko": "준, 금요일이에요! 이번 주말에 뭐 하고 싶어요?" }
+      ]
+    },
+    {
+      "art": "준의 얼굴 클로즈업. 눈동자가 위로 향하고 입가에 미소가 번진다. 머리 위 생각 구름 속에 나무가 우거진 넓은 공원과 그 사이 산책길을 걷는 준 자신의 모습이 떠 있다.",
+      "ph": "idea|jun:face-think",
+      "lines": [
+        { "who": "jun", "ko": "(센트럴 파크에 가고 싶어. want 뒤에 go를 바로 붙이면 되겠지!)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 자신 있게 한 손을 들고 말한다. 마이크는 눈을 반짝이며 휴게실 선반에서 바둑판과 검은 돌, 흰 돌이 든 통 두 개를 신나게 꺼내 든다. 준은 웃는 얼굴 그대로 굳고 머리 위에 물음표가 뜬다.",
+      "ph": "office|jun:face-proud|mike",
+      "lines": [
+        { "who": "jun", "en": "I want go.", "ko": "가고 싶어요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "You want Go? The board game? I have one!", "ko": "바둑을 원해요? 그 보드게임요? 저 하나 있어요!" }
+      ]
+    },
+    {
+      "art": "준이 두 손을 내저으며 다급하게 말하고, 마이크는 바둑판을 든 채 고개를 갸웃한다. 준의 가방에 달린 노란 시계 장식이 덜컹거리더니 팔다리가 튀어나오며 로봇 틱으로 변신해 뛰어오른다.",
+      "ph": "office|jun:face-worried|mike|tick:jump",
+      "lines": [
+        { "who": "jun", "en": "No, no! I enjoy to walk in the park.", "ko": "아니, 아니요! 공원에서 걷는 걸 즐겨요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Enjoy… to walk? Sorry?", "ko": "즐긴다… 걸으러? 네?" },
+        { "who": "tick", "ko": "잠깐! 동사 뒤에 동사를 맨몸으로 붙일 수는 없어. 그래서 go가 바둑(Go)이라는 물건 이름으로 들린 거야." }
+      ]
+    },
+    {
+      "art": "상상 속의 환한 선물 포장 가게. 긴 포장대 위에 빈 선물 상자가 놓여 있고, 그 옆에 포장되지 않은 톱니바퀴 하나가 맨몸으로 덜덜 떨며 서 있다. 상자 입구에는 가위표 팻말이 걸려 있다. 틱이 앞치마를 두르고 포장지 두 롤을 양손에 들고 있다.",
+      "ph": "idea|tick:stand|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "want 뒤는 목적어(무엇을) 자리야. 명사가 앉는 자리라서 동사는 맨몸으로 못 들어가." },
+        { "who": "tick", "ko": "그런데 동사를 포장하면 명사처럼 쓸 수 있어. 포장지는 딱 두 종류야." }
+      ]
+    },
+    {
+      "art": "포장대 위에서 틱이 톱니바퀴를 앞쪽을 가리키는 화살표 무늬가 가득한 파란 포장지로 싸고 있다. 포장된 꾸러미에서 굵은 화살표 하나가 앞으로 길게 뻗어 나가 멀리 있는 공원 그림을 가리킨다. 준이 화살표가 가리키는 쪽을 바라본다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "첫째는 화살표 포장, 'to + 동사'야. 이걸 to부정사라고 해. 화살표는 앞으로 할 일을 가리켜." },
+        { "who": "tick", "ko": "그래서 want, plan, decide, hope, need처럼 앞일을 향하는 동사 뒤에 써." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "주어"], ["want", "동사"], ["to go", "목적어 (to부정사)"], ["to Central Park", "어디로"]], "ko": "나는 센트럴 파크에 가고 싶다" }
+    },
+    {
+      "art": "포장대 위에서 틱이 다른 톱니바퀴를 즉석 사진처럼 흰 테두리가 있는 노란 포장지로 싸고 있다. 포장지 겉면에는 준이 공원 산책길을 걷는 장면이 사진처럼 생생하게 찍혀 있다. 준이 그 사진을 들여다보며 고개를 끄덕인다.",
+      "ph": "idea|tick:point-l|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "둘째는 사진 포장, '동사-ing'야. 이걸 동명사라고 해. 이미 하고 있거나 해 봐서 눈앞에 그려지는 일이지." },
+        { "who": "tick", "ko": "enjoy, finish, keep, mind 뒤에는 사진 포장만 써. 해 본 일이라야 즐기고, 하던 일이라야 끝내니까." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "주어"], ["enjoy", "동사"], ["walking", "목적어 (동명사)"], ["in the park", "어디서"]], "ko": "나는 공원에서 걷는 것을 즐긴다" }
+    },
+    {
+      "art": "포장대 왼쪽에는 하트 모양 상자 앞에 화살표 포장 꾸러미와 사진 포장 꾸러미가 사이좋게 나란히 놓여 있다. 오른쪽에는 작은 징검다리 돌 위에 사진 포장 꾸러미 하나만 올라가 있다. 틱이 징검다리 돌을 가리키고 준이 두 쪽을 번갈아 본다.",
+      "ph": "idea|tick:face-smile|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "like, love, start 뒤에는 어느 포장이든 돼. I like to walk. / I like walking. 둘 다 맞아." },
+        { "who": "tick", "ko": "for, at, about 같은 전치사 뒤에는 늘 사진 포장이야. 전치사 뒤도 명사 자리거든." }
+      ],
+      "after": { "type": "formula", "slots": [["Thank you", "고마워요"], ["for", "전치사"], ["coming", "동명사 (-ing)"]], "ko": "와 줘서 고마워요" }
+    },
+    {
+      "art": "다시 사무소 휴게실. 준이 창밖 멀리 보이는 초록빛 공원을 손으로 가리키며 또박또박 말한다. 마이크는 그제야 알겠다는 듯 크게 웃으며 바둑판을 선반에 도로 올려놓는다. 준의 어깨 위에 작은 틱이 앉아 있다.",
+      "ph": "office|jun:wave|mike|tick:stand",
+      "cap": "포장지를 입혀서, 다시.",
+      "lines": [
+        { "who": "jun", "en": "Sorry, Mike! I *want to go* to Central Park.", "ko": "미안해요, 마이크! 센트럴 파크에 가고 싶어요.", "fix": true },
+        { "who": "jun", "en": "I *enjoy walking* in the park.", "ko": "저는 공원에서 걷는 걸 즐겨요.", "fix": true },
+        { "who": "mike", "en": "Oh, the park! Not the board game. Let's go tomorrow!", "ko": "아, 공원요! 보드게임이 아니었군요. 내일 같이 가요!" }
+      ]
+    },
+    {
+      "art": "마이크가 제자리에서 달리는 시늉을 하며 창밖의 떠오르는 해를 가리킨다. 준은 엄지를 들어 보이며 다른 손으로 숫자 없는 자명종 시계를 누르는 시늉을 한다. 틱은 준의 어깨에서 한쪽 눈을 찡긋한다.",
+      "ph": "office|mike|jun:face-happy|tick:face-wink",
+      "lines": [
+        { "who": "mike", "en": "I *love running* there. Do you *mind going* early?", "ko": "저는 거기서 달리는 걸 아주 좋아해요. 일찍 가도 괜찮아요?" },
+        { "who": "jun", "en": "Not at all. I *plan to get up* at six.", "ko": "그럼요, 괜찮아요. 여섯 시에 일어날 계획이에요.", "fix": true },
+        { "who": "tick", "ko": "mind(꺼리다) 뒤에는 사진 포장, plan(계획하다) 뒤에는 화살표 포장. 딱 맞게 골랐어!" }
+      ]
+    },
+    {
+      "art": "토요일 이른 아침의 센트럴 파크 산책길. 나무 사이로 햇살이 비친다. 운동복 차림의 준과 마이크가 나란히 걷다가, 맞은편에서 조깅하던 매니저 사라(40대 여성, 곱슬머리, 운동복)와 마주친다. 사라가 놀라며 손을 흔들고 준은 활짝 웃는다.",
+      "ph": "street|sarah|jun:face-happy|mike",
+      "cap": "토요일 아침, 센트럴 파크.",
+      "lines": [
+        { "who": "sarah", "en": "Jun! Why are you here so early?", "ko": "준! 이렇게 일찍 여기 웬일이에요?" },
+        { "who": "jun", "en": "I came here *to walk* with Mike. *Walking* here is fun!", "ko": "마이크와 걸으려고 왔어요. 여기서 걷는 건 즐거워요!", "fix": true },
+        { "who": "tick", "ko": "'~하려고'라는 목적도 화살표 포장으로 말해. 주어 자리에는 사진 포장이 앉고, 동사는 is를 써." }
+      ],
+      "after": { "type": "formula", "slots": [["Walking here", "주어 (동명사)"], ["is", "동사"], ["fun", "보어"]], "ko": "여기서 걷는 것은 즐겁다" }
+    },
+    {
+      "art": "공원 벤치에 준과 마이크가 마주 앉아 있다. 마이크가 배낭에서 바둑판과 돌 통을 꺼내 벤치 가운데에 펼치며 장난스럽게 웃는다. 준은 웃음을 터뜨리며 검은 돌 하나를 집어 든다. 틱은 바둑판 모서리에 올라서서 두 팔을 번쩍 든다.",
+      "ph": "street|mike|jun:face-proud|tick:wave",
+      "cap": "다음 장: 당하는 쪽이 주인공이 되는 문장, 수동태.",
+      "lines": [
+        { "who": "mike", "en": "Now, do you *want to play* Go?", "ko": "자, 이제 바둑 두고 싶어요?" },
+        { "who": "jun", "en": "Sure! Thank you *for inviting* me.", "ko": "좋아요! 불러 줘서 고마워요.", "fix": true },
+        { "who": "tick", "ko": "앞으로 할 일은 화살표 to, 눈앞에 그려지는 일은 사진 -ing. 포장만 하면 동사도 명사 자리에 앉아." }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "동사를 명사 자리에 쓰려면 포장한다. 앞으로 할 일은 to + 동사(to부정사), 이미 하고 있거나 해 본 일은 동사-ing(동명사)로 쓴다.",
+    "rows": [
+      { "en": "I *want to go* to Central Park.", "ko": "나는 센트럴 파크에 가고 싶다.", "note": "to부정사(to + 동사): want, plan, decide, hope, need 뒤" },
+      { "en": "I *enjoy walking* in the park.", "ko": "나는 공원에서 걷는 것을 즐긴다.", "note": "동명사(동사-ing): enjoy, finish, keep, mind 뒤" },
+      { "en": "I like *to walk*. / I like *walking*.", "ko": "나는 걷는 것을 좋아한다.", "note": "like, love, start 뒤에는 to부정사와 동명사 둘 다 된다" },
+      { "en": "*Working* here *is* fun.", "ko": "여기서 일하는 것은 재미있다.", "note": "주어 자리에는 동명사, 동사는 is" },
+      { "en": "I came here *to meet* the team.", "ko": "나는 팀을 만나러 여기 왔다.", "note": "목적(~하려고)을 말하는 to부정사" },
+      { "en": "Thank you *for coming*. / I'm good *at cooking*.", "ko": "와 줘서 고마워요. / 나는 요리를 잘한다.", "note": "전치사(for, at, about) 뒤에는 동명사" },
+      { "en": "I *don't want to go*. / Do you *mind waiting*?", "ko": "나는 가고 싶지 않다. / 기다려도 괜찮아요?", "note": "부정과 질문은 앞 동사만 바꾸고 to부정사·동명사는 그대로" }
+    ],
+    "tips": [
+      "동사 두 개를 그냥 이어 붙이지 마세요. I want go (X) → I want to go. / I enjoy walk (X) → I enjoy walking.",
+      "want to go to the park에서 앞의 to는 동사를 싸는 포장지이고, 뒤의 to는 '~로'라는 뜻의 전치사입니다.",
+      "Do you mind -ing?는 '~해도 괜찮아요?'라는 뜻입니다. 괜찮으면 Not at all.이라고 대답합니다."
+    ]
+  },
+  "quiz": [
+    { "q": "빈칸에 알맞은 것은? We decided ___ a taxi.", "o": ["take", "to take", "taking"], "a": 1, "why": "decide는 앞으로 할 일을 향하는 동사라서 뒤에 to부정사(to + 동사)가 옵니다." },
+    { "q": "'와 줘서 고마워요'를 바르게 쓴 것은?", "o": ["Thank you for coming.", "Thank you for come.", "Thank you for to come."], "a": 0, "why": "전치사 for 뒤에는 동명사(동사-ing)가 옵니다." },
+    { "q": "빈칸에 알맞은 것은? I enjoy ___ in the park.", "o": ["walk", "to walk", "walking"], "a": 2, "why": "enjoy 뒤에는 동명사(동사-ing)만 올 수 있습니다." }
+  ]
+}

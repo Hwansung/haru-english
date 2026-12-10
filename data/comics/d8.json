@@ -1,0 +1,139 @@
+{
+  "id": "d8",
+  "track": "expand",
+  "unit": 8,
+  "title": "명사 뒤에 붙이는 설명",
+  "sub": "who · that · which · 생략",
+  "place": "서울행 비행기",
+  "hook": "'어제 산 가방'을 한국어 순서로 말했더니 면세품 책자가 왔다. 영어는 설명을 명사 뒤에 단다.",
+  "panels": [
+    {
+      "art": "비행기 객실 통로. 승무원(30대 여성, 남색 유니폼, 목에 스카프)이 똑같이 생긴 검은 기내용 가방 두 개를 양손에 들고 묻는다. 한 가방 손잡이에는 글자 없는 노란 꼬리표가 달려 있다. 준은 통로 쪽 좌석에서 반쯤 일어나 두 가방을 번갈아 본다.",
+      "ph": "plane|staff|jun:front",
+      "cap": "출장 마지막 날, 서울로 가는 비행기.",
+      "lines": [
+        { "who": "staff", "en": "Excuse me, sir. Which bag is yours?", "ko": "실례합니다, 손님. 어느 가방이 손님 것인가요?" },
+        { "who": "jun", "ko": "(어제 산 가방인데. '어제 산 가방'… 순서대로 말하면 되겠지?)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 손가락으로 뒤쪽을 가리켜 '어제'를 나타내는 몸짓을 하며 또박또박 말한다. 준의 머리 위 생각 구름 속에 숫자 없는 달력 아이콘, 쇼핑 카트 아이콘, 가방 아이콘이 그 순서로 떠 있다. 승무원은 고개를 갸웃한다.",
+      "ph": "plane|jun:face-basic|staff",
+      "lines": [
+        { "who": "jun", "en": "I yesterday bought bag.", "ko": "어제 산 가방이요… 라고 한 건데.", "bad": true }
+      ]
+    },
+    {
+      "art": "승무원이 가방 두 개를 바닥에 내려놓고 환하게 웃으며 가방 사진이 가득한 면세품 책자를 펼쳐 준에게 내민다. 준은 두 손을 내저으며 당황한 얼굴로 다시 말한다. 뒷좌석 승객 몇 명이 고개를 내밀고 구경한다.",
+      "ph": "plane|staff|jun:face-worried",
+      "lines": [
+        { "who": "staff", "en": "You want to buy a bag? Here's our duty-free catalog.", "ko": "가방을 사고 싶으세요? 여기 면세품 책자입니다." },
+        { "who": "jun", "en": "No! The bag what I bought yesterday!", "ko": "아니요! 제가 어제 산 가방이요… 라고 한 건데.", "bad": true }
+      ]
+    },
+    {
+      "art": "준의 앞좌석 주머니에 꽂혀 있던 노란 여행용 자명종이 덜컹거리더니 팔다리가 튀어나오며 로봇 틱으로 변신해 접이식 탁자 위로 폴짝 뛰어오른다. 준은 면세품 책자를 든 채 울상으로 틱을 바라본다.",
+      "ph": "plane|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "jun", "ko": "사겠다는 게 아니라 내 가방을 찾는 건데!" },
+        { "who": "tick", "ko": "잠깐! 한국어는 '어제 산 가방'처럼 설명이 앞에 와. 영어는 명사를 먼저 말하고 설명을 뒤에 달아." }
+      ]
+    },
+    {
+      "art": "상상 속의 환한 공간. 가운데에 커다란 검은 가방이 놓여 있고, 손잡이에서 뻗은 긴 끈 끝에 큼직한 노란 꼬리표가 달려 가방 뒤쪽으로 펄럭인다. 꼬리표 안에는 쇼핑 카트 아이콘과 숫자 없는 달력 아이콘이 그려져 있다. 틱이 끈을 가리키고 준이 고개를 끄덕인다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "가방을 먼저 내놓고, 그 뒤에 설명을 적은 꼬리표를 다는 거야. 꼬리표를 묶는 끈이 that이야." },
+        { "who": "tick", "ko": "이 끈을 관계대명사(명사와 설명을 이어 주는 말)라고 해." }
+      ],
+      "after": { "type": "formula", "slots": [["the bag", "명사"], ["that", "관계대명사 (끈)"], ["I bought yesterday", "설명 (주어 + 동사)"]], "ko": "내가 어제 산 가방" }
+    },
+    {
+      "art": "틱이 색이 다른 끈 두 타래를 들고 있다. 왼쪽에는 정장 차림의 여자 인형이 서 있고 분홍 끈으로 꼬리표가 달려 있다. 오른쪽에는 서류 뭉치가 놓여 있고 파란 끈으로 꼬리표가 달려 있다. 준이 두 끈을 번갈아 만져 본다.",
+      "ph": "idea|tick:stand|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "사람 뒤에는 who 끈, 물건 뒤에는 that이나 which 끈을 써." },
+        { "who": "tick", "ko": "that은 사람에게도 쓸 수 있어. 헷갈리면 사람은 who, 물건은 that으로 기억해." }
+      ],
+      "after": { "type": "formula", "slots": [["the woman", "명사 (사람)"], ["who", "관계대명사"], ["works in sales", "설명 (동사 + 나머지)"]], "ko": "영업부에서 일하는 여자" }
+    },
+    {
+      "art": "남자 인형 뒤에 끈으로 꼬리표가 달려 있는데, 꼬리표 안에 똑같이 생긴 작은 남자 인형이 하나 더 끼어 있다. 틱이 커다란 집게로 그 작은 인형을 꼬리표에서 집어 낸다. 바닥의 쓰레기통에는 끊어진 물음표 모양 끈이 버려져 있다. 준이 머리를 긁적인다.",
+      "ph": "idea|tick:point-l|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "끈이 이미 그 사람을 대신하고 있어. 그래서 꼬리표 안에 he나 it을 또 쓰면 안 돼." },
+        { "who": "tick", "ko": "the man who he works here는 사람이 둘이 돼 버려. 그리고 what은 끈으로 못 써." },
+        { "who": "jun", "ko": "the bag what I bought도 그래서 틀렸구나." }
+      ],
+      "after": { "type": "formula", "slots": [["the man", "명사 (사람)"], ["who", "관계대명사 (he를 대신)"], ["works here", "설명 (동사 + 나머지)"]], "ko": "여기서 일하는 남자" }
+    },
+    {
+      "art": "틱이 가위로 가방과 꼬리표 사이의 끈을 싹둑 자른 뒤, 꼬리표를 가방에 자석처럼 딱 붙인다. 꼬리표 안 맨 앞에는 준의 얼굴 아이콘이 그려져 있다. 옆의 여자 인형 꼬리표는 끈이 그대로 달려 있고 그 끈 위에 자물쇠 아이콘이 걸려 있다. 준이 눈을 반짝인다.",
+      "ph": "idea|tick:face-wink|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "꼬리표가 I bought처럼 '누가 + 한다'로 시작하면 끈을 빼도 돼. the bag I bought." },
+        { "who": "tick", "ko": "끈 바로 뒤가 동사면 못 빼. the woman who works에서 who는 꼭 있어야 해." }
+      ],
+      "after": { "type": "formula", "slots": [["the bag", "명사"], ["I", "주어"], ["bought yesterday", "동사 + 때"]], "ko": "내가 어제 산 가방 (that 생략)" }
+    },
+    {
+      "art": "다시 비행기 통로. 준이 면세품 책자를 공손히 돌려주며 차분하게 말한다. 승무원은 아하 하는 표정으로 입을 벌리고 바닥에 내려놓았던 검은 가방 두 개를 다시 들어 올린다. 틱은 접이식 탁자 위에 서서 지켜본다.",
+      "ph": "plane|jun:face-happy|staff|tick:stand",
+      "cap": "명사 먼저, 꼬리표는 뒤에.",
+      "lines": [
+        { "who": "jun", "en": "Sorry. I'm looking for *the bag that I bought yesterday*.", "ko": "죄송해요. 제가 어제 산 가방을 찾고 있어요.", "fix": true },
+        { "who": "staff", "en": "Oh, your bag! Which one is it?", "ko": "아, 손님 가방이요! 어느 쪽인가요?" }
+      ],
+      "after": { "type": "formula", "slots": [["I'm looking for", "주어 + 동사"], ["the bag", "목적어"], ["that I bought yesterday", "목적어를 꾸미는 설명"]], "ko": "나는 내가 어제 산 가방을 찾고 있다" }
+    },
+    {
+      "art": "준이 노란 꼬리표가 달린 가방을 가리키고, 승무원이 그 가방을 준에게 건넨다. 승무원은 다른 손으로 남은 가방을 들어 준의 뒷좌석을 가리킨다. 뒷좌석에 앉은 안경 쓴 중년 남자가 머쓱하게 웃으며 손을 든다.",
+      "ph": "plane|jun:face-proud|staff|tick:face-smile",
+      "lines": [
+        { "who": "jun", "en": "It's *the bag that has* a yellow tag.", "ko": "노란 꼬리표가 달린 가방이에요.", "fix": true },
+        { "who": "staff", "en": "Here! The other bag belongs to *the man who is sitting* there.", "ko": "여기요! 다른 가방은 저기 앉아 계신 분 것이네요." }
+      ]
+    },
+    {
+      "art": "비행기가 구름 위를 난다. 준이 창가에 기대어 휴대전화 속 사진을 넘겨 본다. 화면에는 마이크, 사라와 어깨동무한 사진이 보인다. 승무원이 주스 잔을 건네며 다정하게 묻고, 틱은 준의 무릎 위 가방에 앉아 있다.",
+      "ph": "plane|staff|jun:face-happy|tick:face-happy",
+      "lines": [
+        { "who": "staff", "en": "Was it a good trip?", "ko": "좋은 여행이었나요?" },
+        { "who": "jun", "en": "Yes. *The people I met* in New York were very kind.", "ko": "네. 뉴욕에서 만난 사람들이 아주 친절했어요.", "fix": true },
+        { "who": "tick", "ko": "끈을 뺀 꼬리표네! 꼬리표가 끝난 뒤에 동사 were가 왔어. 완벽해." }
+      ]
+    },
+    {
+      "art": "창밖으로 노을에 물든 구름이 펼쳐진다. 준이 가방에서 큰 파란 머그컵을 꺼내 두 손으로 들고 흐뭇하게 바라본다. 틱이 준의 어깨 위에서 두 팔을 번쩍 들고, 틱의 등 뒤로 긴 끈에 달린 노란 꼬리표 여러 장이 깃발처럼 줄줄이 나부낀다.",
+      "ph": "plane|jun:face-proud|tick:wave",
+      "cap": "틀을 세우고, 동사를 돕고, 견주고, 꼬리표를 달았다. 이제 하고 싶은 말을 얼마든지 길게 이어 갈 수 있다.",
+      "lines": [
+        { "who": "jun", "en": "This is *the mug that I bought* for Emma.", "ko": "이건 에마에게 주려고 산 머그컵이야.", "fix": true },
+        { "who": "jun", "en": "And this is *the trip that changed* my English.", "ko": "그리고 이번이 내 영어를 바꾼 출장이야.", "fix": true },
+        { "who": "tick", "ko": "다섯 틀에서 꼬리표까지 왔어. 준, 정말 멀리 왔다. 집에 가자!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "영어는 명사를 먼저 말하고 설명을 뒤에 붙인다. 사람은 who, 물건은 that / which(관계대명사)로 잇고, 설명 안에 대명사를 다시 쓰지 않는다.",
+    "rows": [
+      { "en": "the woman *who* works in sales", "ko": "영업부에서 일하는 여자", "note": "사람 + who (that도 된다): 주격 관계대명사, 바로 뒤에 동사" },
+      { "en": "the bag *that* has a yellow tag", "ko": "노란 꼬리표가 달린 가방", "note": "물건 + that / which: 주격 관계대명사, 뺄 수 없다" },
+      { "en": "the report *that* Sarah wrote", "ko": "사라가 쓴 보고서", "note": "뒤에 주어 + 동사가 오면 목적격 관계대명사" },
+      { "en": "the restaurant *you recommended*", "ko": "당신이 추천한 식당", "note": "목적격 관계대명사는 생략할 수 있다" },
+      { "en": "I'm looking for the bag *that I bought yesterday*.", "ko": "나는 어제 산 가방을 찾고 있다.", "note": "목적어를 꾸밀 때: 명사 바로 뒤에 설명" },
+      { "en": "The people *I met* in New York were kind.", "ko": "뉴욕에서 만난 사람들은 친절했다.", "note": "주어를 꾸밀 때: 설명이 끝난 뒤에 문장의 동사" },
+      { "en": "Is this the bag *that you lost*?", "ko": "이것이 당신이 잃어버린 가방인가요?", "note": "질문에서도 명사 + 관계대명사 + 설명 순서는 같다" }
+    ],
+    "tips": [
+      "한국어 '어제 산 가방'의 순서를 뒤집으세요. 가방(the bag)을 먼저 말하고 설명(that I bought yesterday)을 뒤에 붙입니다.",
+      "설명 안에 he, it, them을 다시 쓰지 않습니다. the man who he works here (X) → the man who works here / the bag that I bought it (X) → the bag that I bought",
+      "what은 명사 뒤에 붙이는 끈으로 쓰지 못합니다. the report what I wrote (X) → the report that I wrote"
+    ]
+  },
+  "quiz": [
+    { "q": "빈칸에 알맞은 것은? She is the woman ___ works in sales.", "o": ["who", "which", "what"], "a": 0, "why": "사람(the woman)을 설명할 때는 who로 잇고, which는 물건에 쓰며 what은 이 자리에 쓰지 못합니다." },
+    { "q": "'내가 쓴 보고서'를 바르게 쓴 것은?", "o": ["the report what I wrote", "the report that I wrote", "the report that I wrote it"], "a": 1, "why": "물건은 that으로 잇고, that이 이미 보고서를 대신하므로 설명 안에 it을 다시 쓰지 않습니다." },
+    { "q": "that을 빼도 되는 것은?", "o": ["the man that works here", "the bag that has a tag", "the restaurant that you recommended"], "a": 2, "why": "that 뒤에 주어 you가 따로 있으면 뺄 수 있고, 바로 뒤에 동사가 오면 뺄 수 없습니다." }
+  ]
+}

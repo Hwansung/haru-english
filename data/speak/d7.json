@@ -1,0 +1,92 @@
+{
+  "id": "d7",
+  "items": [
+    {
+      "who": "staff",
+      "q": "Which mug is cheaper, the small one or the big one?",
+      "qko": "작은 것과 큰 것 중 어느 머그컵이 더 싼가요?",
+      "cue": "작은 것이 더 싸다고 대답하세요.",
+      "model": ["The small one is cheaper.", "The small one is cheaper than the big one.", "The small mug is cheaper."],
+      "need": [
+        { "re": "\\bsmall (one|mug) (is|was) cheaper\\b", "tip": "짧은 말은 뒤에 -er을 붙입니다: The small one is cheaper." }
+      ],
+      "avoid": [
+        { "re": "\\bmore cheap", "tip": "-er과 more는 하나만 씁니다. more 없이 cheaper라고 하세요." }
+      ],
+      "wrong": ["The small one is more cheaper.", "The small one is more cheap.", "The small one is cheap.", "Small."]
+    },
+    {
+      "who": "mike",
+      "q": "How about the big mug? Is it cheap, too?",
+      "qko": "큰 머그컵은 어때요? 그것도 싼가요?",
+      "cue": "아니라고 하고, 작은 것보다 더 비싸다고 대답하세요.",
+      "model": ["No, it's more expensive than the small one.", "No, it is more expensive than the small one.", "The big one is more expensive than the small mug."],
+      "need": [
+        { "re": "\\bmore expensive\\b", "tip": "긴 말은 앞에 more를 놓습니다: more expensive" },
+        { "re": "\\b(than|then) (the )?small\\b", "tip": "견주는 상대 앞에 than을 둡니다: than the small one" }
+      ],
+      "avoid": [
+        { "re": "\\bexpensiver\\b", "tip": "expensive는 긴 말이라 -er을 붙이지 않습니다: more expensive" }
+      ],
+      "wrong": ["No, it's expensiver than the small one.", "No, it's more expensive.", "It is expensive.", "No."]
+    },
+    {
+      "who": "sarah",
+      "q": "How was today's meeting? Was it better than yesterday's?",
+      "qko": "오늘 회의는 어땠어요? 어제 회의보다 나았나요?",
+      "cue": "어제보다 훨씬 좋았다고 대답하세요.",
+      "model": ["Yes, it was much better than yesterday's.", "It was much better than yesterday.", "Yes, it was much better.", "Today's meeting was a lot better."],
+      "need": [
+        { "re": "\\b(much|a lot|way|far) better\\b", "tip": "good의 비교급은 better이고, '훨씬'은 앞에 much를 붙입니다: much better" }
+      ],
+      "avoid": [
+        { "re": "\\bmore (good|better)\\b|\\bgooder\\b", "tip": "good은 모양이 통째로 바뀝니다. more 없이 better라고 하세요." }
+      ],
+      "wrong": ["It was more good.", "It was much more better than yesterday.", "It was gooder.", "It was better.", "Good."]
+    },
+    {
+      "who": "staff",
+      "q": "We have three rooms tonight. Which one would you like?",
+      "qko": "오늘 밤에는 방이 세 개 있습니다. 어느 방으로 하시겠어요?",
+      "cue": "가장 싼 방으로 하겠다고 대답하세요.",
+      "model": ["I'd like the cheapest room, please.", "I would like the cheapest one.", "The cheapest one, please.", "I want the cheapest room."],
+      "need": [
+        { "re": "\\bthe cheapest\\b", "tip": "셋 이상에서 으뜸은 the + -est입니다: the cheapest room" }
+      ],
+      "avoid": [
+        { "re": "\\bmost cheap", "tip": "cheap은 짧은 말이라 most를 쓰지 않습니다: the cheapest" }
+      ],
+      "wrong": ["I'd like the most cheap room.", "I'd like the most cheapest room.", "I'd like a cheaper room.", "Cheap room."]
+    },
+    {
+      "who": "mike",
+      "q": "What's the most important thing on a business trip?",
+      "qko": "출장에서 가장 중요한 게 뭐예요?",
+      "cue": "잠이 가장 중요한 것이라고 대답하세요. (잠: sleep)",
+      "model": ["Sleep is the most important thing.", "Sleep is the most important.", "The most important thing is sleep.", "I think sleep is the most important thing."],
+      "need": [
+        { "re": "\\bthe most important\\b", "tip": "긴 말의 최상급은 the most를 앞에 놓습니다: the most important" },
+        { "re": "\\bsleep(ing)?\\b", "tip": "무엇이 가장 중요한지 말하세요: Sleep is the most important thing." }
+      ],
+      "avoid": [
+        { "re": "\\bimportantest\\b", "tip": "important에는 -est를 붙이지 않습니다: the most important" }
+      ],
+      "wrong": ["Sleep is the importantest thing.", "Sleep is most importantest.", "Sleep is important.", "Sleep."]
+    },
+    {
+      "who": "mike",
+      "q": "My hotel room is huge. Is your room as big as mine?",
+      "qko": "제 호텔 방은 엄청 커요. 준의 방도 제 방만큼 큰가요?",
+      "cue": "아니라고 하고, 내 방은 당신 방만큼 크지 않다고 대답하세요.",
+      "model": ["No, my room is not as big as yours.", "No, my room isn't as big as yours.", "No, it's not as big as yours.", "It isn't as big as your room."],
+      "need": [
+        { "re": "\\b(not|isn'?t) as big as\\b", "tip": "'~만큼 크지 않다'는 not as big as입니다. as와 as 사이에는 원래 모양 big을 넣으세요." },
+        { "re": "\\bas (yours|your room)\\b", "tip": "둘째 as 뒤에 견주는 상대를 붙입니다: as yours" }
+      ],
+      "avoid": [
+        { "re": "\\bas bigger\\b|\\bbig (than|then)\\b", "tip": "as … as 사이에는 -er을 붙이지 않고 than도 쓰지 않습니다: not as big as yours" }
+      ],
+      "wrong": ["No, my room is not as bigger as yours.", "No, my room is not big than yours.", "My room is not big.", "No, small."]
+    }
+  ]
+}

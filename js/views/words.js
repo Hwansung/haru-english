@@ -37,6 +37,8 @@ export function wordsView(root) {
       <p>외우지 않아도 됩니다. 문제를 풀면 맞힌 단어는 멀어지고 틀린 단어는 곧 다시 나옵니다.</p>
     </header>
 
+    ${content.trip.length ? html`<a class="linkcard" href="#/scenes"><b>장면으로 보는 출장 단어</b><span>공항, 호텔, 회의, 식당. 그림과 함께 훑어보기</span></a>` : ''}
+
     <div class="cols">
       <section class="card">
         <h2>오늘 할 일</h2>

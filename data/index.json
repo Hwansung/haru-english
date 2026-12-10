@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10.1540",
+ "version": "2026-12-10.1727",
  "target": 3009,
  "words": [
   "ngsl-0001.json",
@@ -286,6 +286,46 @@
     12
    ],
    "audio": true
+  },
+  {
+   "id": "d1",
+   "art": [],
+   "audio": true
+  },
+  {
+   "id": "d2",
+   "art": [],
+   "audio": true
+  },
+  {
+   "id": "d3",
+   "art": [],
+   "audio": true
+  },
+  {
+   "id": "d4",
+   "art": [],
+   "audio": true
+  },
+  {
+   "id": "d5",
+   "art": [],
+   "audio": true
+  },
+  {
+   "id": "d6",
+   "art": [],
+   "audio": true
+  },
+  {
+   "id": "d7",
+   "art": [],
+   "audio": true
+  },
+  {
+   "id": "d8",
+   "art": [],
+   "audio": true
   }
  ],
  "speak": [
@@ -344,6 +384,38 @@
   {
    "id": "c7",
    "audio": true
+  },
+  {
+   "id": "d1",
+   "audio": true
+  },
+  {
+   "id": "d2",
+   "audio": true
+  },
+  {
+   "id": "d3",
+   "audio": true
+  },
+  {
+   "id": "d4",
+   "audio": true
+  },
+  {
+   "id": "d5",
+   "audio": true
+  },
+  {
+   "id": "d6",
+   "audio": true
+  },
+  {
+   "id": "d7",
+   "audio": true
+  },
+  {
+   "id": "d8",
+   "audio": true
   }
  ],
  "audio": {
@@ -376,5 +448,54 @@
   ],
   "sentences": true,
   "diag": true
+ },
+ "art": {
+  "cover": [
+   "b1",
+   "b2",
+   "b3",
+   "b4",
+   "b5",
+   "b6",
+   "b7",
+   "basic",
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6",
+   "c7",
+   "tense"
+  ],
+  "bg": [
+   "airport",
+   "hotel",
+   "meeting",
+   "office",
+   "plane",
+   "restaurant",
+   "street",
+   "taxi"
+  ],
+  "scene": [
+   "cards",
+   "directions",
+   "hotel",
+   "inflight",
+   "order",
+   "pay",
+   "present",
+   "taxi"
+  ],
+  "badge": [
+   "d100",
+   "d30",
+   "d7",
+   "w1000",
+   "w2000",
+   "w500"
+  ],
+  "map": true
  }
 }

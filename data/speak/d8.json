@@ -1,0 +1,87 @@
+{
+  "id": "d8",
+  "items": [
+    {
+      "who": "staff",
+      "q": "Excuse me, sir. Which bag is yours?",
+      "qko": "실례합니다, 손님. 어느 가방이 손님 것인가요?",
+      "cue": "내가 어제 산 가방이라고 대답하세요.",
+      "model": ["It's the bag that I bought yesterday.", "The bag that I bought yesterday.", "It's the bag I bought yesterday.", "It is the bag which I bought yesterday."],
+      "need": [
+        { "re": "\\bthe (bag|one) (that |which )?i bought\\b", "tip": "명사를 먼저 말하고 설명을 뒤에 붙입니다: the bag that I bought yesterday" },
+        { "re": "\\byesterday\\b", "tip": "언제 샀는지도 설명 끝에 붙이세요: … I bought yesterday" }
+      ],
+      "avoid": [
+        { "re": "\\bwhat i bought\\b", "tip": "what은 끈으로 쓰지 못합니다. that으로 이으세요: the bag that I bought" },
+        { "re": "\\bbought it\\b", "tip": "that이 이미 가방을 대신하므로 it을 다시 쓰지 않습니다: the bag that I bought" },
+        { "re": "\\byesterday bought\\b", "tip": "한국어 순서입니다. 명사 먼저, 설명은 뒤에: the bag that I bought yesterday" }
+      ],
+      "wrong": ["I yesterday bought bag.", "The bag what I bought yesterday.", "It's the bag that I bought it yesterday.", "Yesterday."]
+    },
+    {
+      "who": "tick",
+      "q": "Who is Sarah?",
+      "qko": "사라가 누구야?",
+      "cue": "뉴욕에서 일하는 매니저라고 대답하세요.",
+      "model": ["She is the manager who works in New York.", "She's the manager who works in New York.", "Sarah is the manager that works in New York.", "She's a manager who works in New York."],
+      "need": [
+        { "re": "\\b(the|a|my) manager (who|that) works\\b", "tip": "사람 뒤에는 who로 잇고 바로 동사를 붙입니다: the manager who works …" },
+        { "re": "\\bin new york\\b", "tip": "어디에서 일하는지 붙이세요: … works in New York" }
+      ],
+      "wrong": ["She is the manager who she works in New York.", "She is the manager which works in New York.", "She is the New York works manager.", "Manager."]
+    },
+    {
+      "who": "staff",
+      "q": "Oh, someone moved your bag? Who was it?",
+      "qko": "아, 누가 손님 가방을 옮겼나요? 누구였죠?",
+      "cue": "내 뒤에 앉아 있는 남자라고 대답하세요.",
+      "model": ["It was the man who is sitting behind me.", "The man who is sitting behind me.", "The man who's sitting behind me moved it.", "It was the man that is sitting behind me."],
+      "need": [
+        { "re": "\\bthe (man|guy) (who is|who's|that is|that's) sitting\\b", "tip": "사람 뒤에 who를 달고 바로 동사를 붙입니다: the man who is sitting …" },
+        { "re": "\\bbehind me\\b", "tip": "어디에 앉아 있는지 붙이세요: … sitting behind me" }
+      ],
+      "wrong": ["The man who he is sitting behind me.", "The man what is sitting behind me.", "Behind me sitting man.", "That man."]
+    },
+    {
+      "who": "staff",
+      "q": "Nice photo! What is this place?",
+      "qko": "사진 멋지네요! 여기는 어디인가요?",
+      "cue": "마이크가 추천한 식당이라고 대답하세요. (추천하다: recommend)",
+      "model": ["It's the restaurant that Mike recommended.", "It's the restaurant Mike recommended.", "It is the restaurant which Mike recommended.", "It's a restaurant Mike recommended."],
+      "need": [
+        { "re": "\\b(the|a) restaurant (that |which )?mike recommended\\b", "tip": "명사 먼저, 설명은 뒤에 붙입니다: the restaurant (that) Mike recommended" }
+      ],
+      "avoid": [
+        { "re": "\\brecommended it\\b", "tip": "that이 이미 식당을 대신하므로 it을 다시 쓰지 않습니다: the restaurant that Mike recommended" }
+      ],
+      "wrong": ["It's the Mike recommended restaurant.", "It's the restaurant what Mike recommended.", "It's the restaurant that Mike recommended it.", "Restaurant."]
+    },
+    {
+      "who": "staff",
+      "q": "Was it a good trip?",
+      "qko": "좋은 여행이었나요?",
+      "cue": "그렇다고 하고, 뉴욕에서 만난 사람들이 친절했다고 대답하세요.",
+      "model": ["Yes, the people I met in New York were kind.", "Yes. The people that I met in New York were very kind.", "The people who I met in New York were kind.", "Yes, the people I met were so kind."],
+      "need": [
+        { "re": "\\bthe people (who |that |whom )?i met\\b", "tip": "명사 먼저, 설명은 뒤에 붙입니다: the people (that) I met in New York" },
+        { "re": "\\bwere (very |so |really )?(kind|nice)\\b", "tip": "설명이 끝난 뒤에 문장의 동사를 말하세요: … were kind" }
+      ],
+      "avoid": [
+        { "re": "\\bmet them\\b", "tip": "설명 안에 them을 다시 쓰지 않습니다: the people I met" }
+      ],
+      "wrong": ["I met people in New York were kind.", "The people what I met in New York were kind.", "The people I met them in New York were kind.", "Kind."]
+    },
+    {
+      "who": "emma",
+      "q": "Welcome back, Jun! How was the trip?",
+      "qko": "잘 돌아왔어요, 준! 출장은 어땠어요?",
+      "cue": "이번이 내 영어를 바꾼 출장이라고 대답하세요. (바꾸다: change)",
+      "model": ["This is the trip that changed my English.", "It was the trip that changed my English.", "It's the trip which changed my English.", "It was great. This is the trip that changed my English."],
+      "need": [
+        { "re": "\\bthe trip (that|which) changed\\b", "tip": "끈 바로 뒤가 동사면 that을 뺄 수 없습니다: the trip that changed …" },
+        { "re": "\\bmy english\\b", "tip": "무엇을 바꿨는지 붙이세요: … changed my English" }
+      ],
+      "wrong": ["This is the trip changed my English.", "This is the trip that it changed my English.", "This is the trip what changed my English.", "Good."]
+    }
+  ]
+}

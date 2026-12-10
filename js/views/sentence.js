@@ -1,7 +1,7 @@
 // 오늘의 문장: 듣기 → 빈칸 받아쓰기 → 대본 → 따라 말하기 3회
 import { html, render, on, raw, dayKey, matchRatio, sameWord } from '../util.js';
 import { state, save, settings } from '../store.js';
-import { content, sentenceAudio } from '../content.js';
+import { content, sentenceAudio, artOf } from '../content.js';
 import { sentenceStatus, markPiece, attended } from '../logic.js';
 import { say, stopAudio, canRecognize, recognizeOnce, recognizeMessage } from '../audio.js';
 import { char } from '../tick.js';
@@ -21,6 +21,9 @@ function play(s, slow) {
   return say({ url: sentenceAudio(s), text: plain(s), rate: slow ? 0.75 : 1 });
 }
 
+// 그 편의 장소 그림(있을 때만)
+const scenePic = (s) => { const src = s.bg && artOf('bg', s.bg); return src ? html`<img class="scenepic" src="${src}" alt="" decoding="async">` : ''; };
+
 // ---------- 목록 ----------
 export function sentenceView(root) {
   const ss = sentenceStatus();
@@ -39,6 +42,7 @@ export function sentenceView(root) {
       <section class="card">
         <h2>오늘의 문장</h2>
         ${ss.doneToday ? html`<p class="note">오늘 문장은 끝냈습니다. 내일 다음 편이 열립니다.</p>` : ss.next ? html`
+          ${scenePic(ss.next)}
           <p class="stub__code">제${ss.next.ep}편</p>
           <p class="lead">${ss.next.title}</p>
           <p class="fine">${ss.next.scene}</p>
@@ -124,6 +128,7 @@ export function sentenceRun(root, id) {
       ${top('듣기')}
       <section class="panel">
         ${steps(0)}
+        ${scenePic(s)}
         <p class="scene">${s.scene}</p>
         <div class="listener">${char('jun-listen', 128)}<p class="speaker">${s.speaker}</p></div>
         <div class="hidden-line" aria-hidden="true">

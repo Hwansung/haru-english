@@ -1,0 +1,81 @@
+{
+  "id": "d2",
+  "items": [
+    {
+      "who": "mike",
+      "q": "What did Sarah give you at the meeting?",
+      "qko": "회의에서 사라가 뭘 줬어요?",
+      "cue": "그녀가 나에게 명함을 줬다고 대답하세요. (명함: card)",
+      "model": ["She gave me her card.", "She gave me a card.", "She gave me her business card.", "She gave her card to me."],
+      "need": [
+        { "re": "\\bshe gave (me (her |a |the )?(business )?card|(her |a |the )?(business )?card to me)\\b", "tip": "받는 사람 먼저, 물건 나중입니다: She gave me her card." }
+      ],
+      "wrong": ["She gave her card me.", "She gave to me her card.", "Card."]
+    },
+    {
+      "who": "mike",
+      "q": "Nice to meet you. What should I call you?",
+      "qko": "만나서 반가워요. 뭐라고 부르면 될까요?",
+      "cue": "준이라고 불러 달라고 말하세요.",
+      "model": ["Please call me Jun.", "Call me Jun, please.", "Just call me Jun.", "You can call me Jun."],
+      "need": [
+        { "re": "\\bcall me (jun|june|joon)\\b", "tip": "call + 목적어 + 부르는 이름 순서입니다: Please call me Jun." }
+      ],
+      "wrong": ["Call Jun me.", "Please call to me Jun.", "Jun."]
+    },
+    {
+      "who": "mike",
+      "q": "I have the sales file. Do you need it?",
+      "qko": "매출 파일이 저한테 있어요. 필요해요?",
+      "cue": "그 파일을 나에게 보내 달라고 공손하게 부탁하세요.",
+      "model": ["Could you send me the file?", "Yes. Could you send me the file?", "Could you send the file to me?", "Can you send me the file, please?"],
+      "need": [
+        { "re": "\\b(could|can|would|will) you (please )?send\\b", "tip": "부탁은 Could you로 시작하세요: Could you send …?" },
+        { "re": "\\bsend (me (the |that )?(sales )?file|(the |that )?(sales )?file to me|it to me)\\b", "tip": "사람 먼저, 물건 나중입니다: send me the file (또는 send the file to me)" }
+      ],
+      "avoid": [
+        { "re": "\\bfile me\\b|\\bsend to me\\b", "tip": "순서를 바꾸세요. 받는 사람이 동사 바로 뒤에: send me the file" }
+      ],
+      "wrong": ["Could you send the file me?", "Could you send to me the file?", "Send the file.", "File, please."]
+    },
+    {
+      "who": "mike",
+      "q": "The new plan has a lot of steps.",
+      "qko": "새 계획은 단계가 많아요.",
+      "cue": "그 계획을 나에게 설명해 달라고 부탁하세요. (설명하다: explain)",
+      "model": ["Could you explain the plan to me?", "Could you explain it to me?", "Can you explain the plan to me?", "Please explain the plan to me."],
+      "need": [
+        { "re": "\\bexplain (the |this |that )?(new )?(plan|it) to me\\b", "tip": "explain 뒤에는 '무엇을' 먼저, 그다음 to me입니다: explain the plan to me" }
+      ],
+      "avoid": [
+        { "re": "\\bexplain me\\b", "tip": "explain me는 '나를 설명해'가 됩니다. explain the plan to me로 말하세요." }
+      ],
+      "wrong": ["Could you explain me the plan?", "Explain me, please.", "Explain."]
+    },
+    {
+      "who": "sarah",
+      "q": "The client sent us a big order. How do you feel?",
+      "qko": "고객사가 큰 주문을 보냈어요. 기분이 어때요?",
+      "cue": "그 소식이 나를 기쁘게 했다고 대답하세요. (소식: news)",
+      "model": ["The news made me happy.", "This news made me very happy.", "The news makes me happy.", "That news made me so happy."],
+      "need": [
+        { "re": "\\b(news|it|that) (made|makes) me (very |so |really )?happy\\b", "tip": "make + 목적어 + 형용사 순서입니다: The news made me happy." }
+      ],
+      "avoid": [
+        { "re": "\\bhappily\\b", "tip": "목적어를 설명하는 칸에는 부사가 아니라 형용사 happy가 옵니다." }
+      ],
+      "wrong": ["The news made me happily.", "The news made happy me.", "Happy."]
+    },
+    {
+      "who": "sarah",
+      "q": "How was the meeting with the client today?",
+      "qko": "오늘 고객사와 한 회의는 어땠어요?",
+      "cue": "found를 써서 그 회의가 아주 유익했다고 대답하세요. (유익한: useful)",
+      "model": ["I found the meeting very useful.", "I found the meeting useful.", "I found it very useful.", "I found it really useful."],
+      "need": [
+        { "re": "\\bi found (the meeting|it) (very |really |so |quite )?useful\\b", "tip": "find + 목적어 + 형용사 순서입니다: I found the meeting very useful." }
+      ],
+      "wrong": ["I found useful the meeting.", "I found the meeting usefully.", "Useful."]
+    }
+  ]
+}

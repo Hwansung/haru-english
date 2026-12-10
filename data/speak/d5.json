@@ -1,0 +1,87 @@
+{
+  "id": "d5",
+  "items": [
+    {
+      "who": "mike",
+      "q": "What do you want to do this weekend?",
+      "qko": "이번 주말에 뭐 하고 싶어요?",
+      "cue": "센트럴 파크에 가고 싶다고 대답하세요.",
+      "model": ["I want to go to Central Park.", "I'd like to go to Central Park."],
+      "need": [
+        { "re": "\\b(want to|wanna|like to) go\\b", "tip": "want 뒤에 동사를 바로 붙일 수 없습니다. to로 포장하세요: I want to go …" },
+        { "re": "\\bgo to (the )?central park\\b", "tip": "'어디로'는 go to 뒤에 붙입니다: go to Central Park" }
+      ],
+      "avoid": [
+        { "re": "\\bwant (go|going)\\b", "tip": "want 뒤에는 to부정사(to + 동사)가 옵니다: I want to go." }
+      ],
+      "wrong": ["I want go to Central Park.", "I want going to Central Park.", "Central Park."]
+    },
+    {
+      "who": "mike",
+      "q": "What do you enjoy doing after work?",
+      "qko": "퇴근 후에 뭐 하는 걸 즐겨요?",
+      "cue": "공원에서 걷는 것을 즐긴다고 대답하세요.",
+      "model": ["I enjoy walking in the park.", "I enjoy walking."],
+      "need": [
+        { "re": "\\benjoy walking\\b", "tip": "enjoy 뒤에는 동명사(동사-ing)가 옵니다: I enjoy walking." }
+      ],
+      "avoid": [
+        { "re": "\\benjoy to\\b", "tip": "enjoy 뒤에는 to를 쓰지 않습니다. -ing로 바꾸세요: I enjoy walking." }
+      ],
+      "wrong": ["I enjoy to walk in the park.", "I enjoy walk in the park.", "Walking."]
+    },
+    {
+      "who": "mike",
+      "q": "I fixed your laptop. Is it okay now?",
+      "qko": "노트북을 고쳤어요. 이제 괜찮아요?",
+      "cue": "네, 도와줘서 고맙다고 말하세요. (Thank you for …)",
+      "model": ["Yes. Thank you for helping me.", "Thank you for helping me.", "Yes, thanks for helping me."],
+      "need": [
+        { "re": "\\b(thank you|thanks) (so much |very much )?for helping\\b", "tip": "전치사 for 뒤에는 동명사(동사-ing)가 옵니다: Thank you for helping me." }
+      ],
+      "wrong": ["Thank you for help me.", "Thank you for to help me.", "Thank you."]
+    },
+    {
+      "who": "sarah",
+      "q": "Do you like working here?",
+      "qko": "여기서 일하는 게 좋아요?",
+      "cue": "네, 여기서 일하는 것은 재미있다고 대답하세요. (Working으로 시작)",
+      "model": ["Yes, working here is fun.", "Working here is fun.", "Yes, working here is really fun."],
+      "need": [
+        { "re": "\\bworking here is\\b", "tip": "주어 자리에는 동명사(동사-ing)를 쓰고 동사는 is입니다: Working here is fun." },
+        { "re": "\\bfun\\b", "tip": "is 뒤에 '재미있다'를 붙이세요: … is fun." }
+      ],
+      "wrong": ["Yes, work here is fun.", "Yes, working here fun.", "Yes."]
+    },
+    {
+      "who": "sarah",
+      "q": "Why did you come to New York?",
+      "qko": "뉴욕에는 왜 오셨어요?",
+      "cue": "팀을 만나러 여기 왔다고 대답하세요.",
+      "model": ["I came here to meet the team.", "I came to meet the team.", "I came to New York to meet the team."],
+      "need": [
+        { "re": "\\bcame\\b.*\\bto meet\\b", "tip": "'~하려고'라는 목적은 to부정사(to + 동사)로 말합니다: I came here to meet …" },
+        { "re": "\\bmeet (the |your |our |my )?team\\b", "tip": "누구를 만나는지 붙이세요: to meet the team" }
+      ],
+      "avoid": [
+        { "re": "\\bfor (to )?(meet|meeting)\\b", "tip": "for를 빼고 to + 동사만 쓰세요: I came here to meet the team." }
+      ],
+      "wrong": ["I came here meet the team.", "I came here for meet the team.", "The team."]
+    },
+    {
+      "who": "mike",
+      "q": "It's raining. Do you still want to go to the park?",
+      "qko": "비가 와요. 그래도 공원에 가고 싶어요?",
+      "cue": "아니요, 호텔에 머물기로 정했다고 대답하세요. (정하다: decide)",
+      "model": ["No, I decided to stay at the hotel.", "I decided to stay at the hotel.", "No, I've decided to stay in the hotel."],
+      "need": [
+        { "re": "\\bdecided to stay\\b", "tip": "decide 뒤에는 to부정사(to + 동사)가 옵니다: I decided to stay …" },
+        { "re": "\\b(at|in) (the |my )?hotel\\b", "tip": "'어디에'를 뒤에 붙이세요: at the hotel" }
+      ],
+      "avoid": [
+        { "re": "\\bdecided? (stay|staying)\\b", "tip": "decided 뒤에 to를 넣으세요: I decided to stay at the hotel." }
+      ],
+      "wrong": ["No, I decided stay at the hotel.", "No, I decided staying at the hotel.", "No."]
+    }
+  ]
+}

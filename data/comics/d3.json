@@ -1,0 +1,138 @@
+{
+  "id": "d3",
+  "track": "expand",
+  "unit": 3,
+  "title": "시키고 부탁하고 돕는 말",
+  "sub": "want · ask · tell + 사람 + to / let · make · help",
+  "place": "뉴욕 사무소와 회의실",
+  "hook": "'네가 와 주면 좋겠어'는 that으로 잇지 않는다. 그 사람에게 바통을 넘긴다.",
+  "panels": [
+    {
+      "art": "아침의 뉴욕 사무소 복도. 매니저 사라(40대 여성, 곱슬머리, 남색 정장)가 서류철을 안고 걸어가며 준에게 말하고, 준은 노트북을 옆구리에 낀 채 고개를 끄덕인다. 큰 창밖으로 고층 건물들이 보인다.",
+      "ph": "office|sarah|jun:listen",
+      "cap": "출장 둘째 주, 뉴욕 사무소.",
+      "lines": [
+        { "who": "sarah", "en": "Jun, we need Mike at the meeting today.", "ko": "준, 오늘 회의에 마이크가 꼭 있어야 해요." },
+        { "who": "jun", "ko": "(마이크한테 회의에 와 달라고 말해야겠다.)", "think": true }
+      ]
+    },
+    {
+      "art": "동료 마이크(30대 남성, 짧은 수염, 체크 셔츠)의 책상 앞. 준이 진지한 얼굴로 말하자, 마이크는 책상 위의 머그잔, 스테이플러, 노란 탁상시계를 차례로 집어 들어 보이며 어느 것을 달라는 건지 묻는 표정을 짓는다. 마이크의 머리 위에 물음표가 떠 있다.",
+      "ph": "office|jun:front|mike",
+      "lines": [
+        { "who": "jun", "en": "Mike, I want that you come to the meeting.", "ko": "마이크, 회의에 와 주면 좋겠어요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "You want… that? What's \"that\"?", "ko": "'그거'를 원한다고요? '그거'가 뭔데요?" }
+      ]
+    },
+    {
+      "art": "마이크가 머그잔을 내려놓고 손목을 톡톡 두드리며 시간을 묻는다. 준은 허둥지둥 휴대전화를 꺼내 화면을 넘기고, 마이크는 눈썹을 한쪽만 치켜올린 채 고개를 갸웃한다. 준의 이마에 땀방울이 맺혀 있다.",
+      "ph": "office|mike|jun:face-worried",
+      "lines": [
+        { "who": "mike", "en": "Oh, the meeting? What time is it?", "ko": "아, 회의요? 몇 시인데요?" },
+        { "who": "jun", "en": "Wait. Let me to check.", "ko": "잠깐만요. 제가 확인해 볼게요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Sorry, what?", "ko": "네? 뭐라고요?" }
+      ]
+    },
+    {
+      "art": "마이크의 책상 위 노란 탁상시계가 덜컹거리더니 팔다리가 튀어나오며 로봇 틱으로 변신해 폴짝 뛰어오른다. 틱은 한 손에 이어달리기용 막대 바통을 높이 들고 있다. 준이 놀라서 휴대전화를 떨어뜨릴 뻔한다.",
+      "ph": "office|tick:jump|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "잠깐! want 뒤를 that으로 잇지 않아. 영어는 그 사람에게 바통을 넘겨." },
+        { "who": "jun", "ko": "바통? 이어달리기할 때 넘기는 그 막대?" }
+      ]
+    },
+    {
+      "art": "상상 속의 환한 이어달리기 트랙. 준이 달려와 앞에 서 있는 마이크 모습의 선수에게 막대 바통을 건네고 있다. 바통을 받는 선수는 벌써 뛰어나갈 자세를 잡았다. 틱이 호루라기를 목에 걸고 트랙 옆에서 두 사람 사이의 바통을 가리킨다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "5형식 기억나? 목적어 뒤에 보어(목적어를 설명하는 말)가 왔잖아. 그 자리에 동작도 올 수 있어." },
+        { "who": "tick", "ko": "주어가 목적어에게 바통을 넘기면, 받은 사람이 뒤의 동작을 하는 거야." }
+      ]
+    },
+    {
+      "art": "이어달리기 트랙. 준이 건네는 막대 바통의 끝에 앞쪽을 향한 커다란 화살표 깃발이 달려 있다. 바통을 받은 마이크 모습의 선수가 화살표가 가리키는 쪽으로 힘차게 달려 나간다. 틱이 화살표 깃발을 손으로 가리킨다.",
+      "ph": "idea|tick:point-l|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "want, ask, tell, need는 화살표 달린 바통을 써. 그 화살표가 to야. 사람 뒤에 to + 동사." },
+        { "who": "jun", "ko": "I want you to join. 원하는 건 나고, 참석하는 건 너구나!" }
+      ],
+      "after": { "type": "formula", "slots": [["I", "주어"], ["want", "동사"], ["you", "목적어 (바통 받는 사람)"], ["to join the meeting", "보어 (to + 동사)"]], "ko": "나는 네가 회의에 참석하기를 원한다" }
+    },
+    {
+      "art": "이어달리기 트랙. 이번에는 준이 화살표 깃발이 없는 매끈한 맨 막대 바통을 선수의 손에 바로 쥐여 준다. 두 사람의 손이 딱 붙어 있어 틈이 없다. 트랙 바닥에는 떼어 낸 화살표 깃발이 떨어져 있고, 틱이 그것을 발로 살짝 밀어낸다.",
+      "ph": "idea|tick:stand|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "let(하게 해 주다)과 make(하게 만들다)는 사역동사(시키는 동사)야. 화살표 없는 맨 바통을 써." },
+        { "who": "tick", "ko": "그래서 to 없이 동사원형(아무것도 안 붙은 동사)이 바로 와. She made me laugh.도 그래." }
+      ],
+      "after": { "type": "formula", "slots": [["Let", "동사 (하게 해 주다)"], ["me", "목적어"], ["check.", "보어 (동사원형, to 없음)"]], "ko": "제가 확인해 볼게요" }
+    },
+    {
+      "art": "이어달리기 트랙. 틱이 양손에 바통을 하나씩 들고 있다. 한 손에는 화살표 깃발이 달린 바통, 다른 손에는 맨 바통. 그 옆에서 준과 마이크 모습의 선수가 커다란 상자 하나를 함께 맞들고 웃으며 걸어간다.",
+      "ph": "idea|tick:face-wink|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "help(돕다)만 두 바통을 다 써. help me carry도, help me to carry도 맞아." },
+        { "who": "jun", "ko": "want·ask·tell은 to 바통, let·make는 맨 바통, help는 둘 다!" }
+      ],
+      "after": { "type": "formula", "slots": [["Could you", "~해 주시겠어요"], ["help", "동사 (돕다)"], ["me", "목적어"], ["carry this?", "보어 (to carry도 됨)"]], "ko": "이것 옮기는 걸 도와주시겠어요?" }
+    },
+    {
+      "art": "다시 마이크의 책상 앞. 준이 밝은 얼굴로 마이크를 손바닥으로 정중히 가리킨 뒤 회의실 쪽을 가리킨다. 마이크는 그제야 알아듣고 손가락으로 자기 가슴을 짚으며 활짝 웃는다. 준의 어깨 위에 작은 틱이 바통을 들고 앉아 있다.",
+      "ph": "office|jun:face-happy|mike|tick:face-smile",
+      "cap": "바통을 넘겨서, 다시.",
+      "lines": [
+        { "who": "jun", "en": "Mike, *I want you to join* the meeting today.", "ko": "마이크, 오늘 회의에 참석해 주면 좋겠어요.", "fix": true },
+        { "who": "mike", "en": "Oh, you want *me to come*! Sure.", "ko": "아, 저더러 오라는 거군요! 그럼요." }
+      ]
+    },
+    {
+      "art": "준이 여유 있게 휴대전화의 일정 화면을 확인하고 고개를 들어 대답한다. 마이크는 의자에서 일어나 재킷을 걸치며 엄지를 든다. 벽시계는 숫자 없이 바늘만 보인다.",
+      "ph": "office|mike|jun:face-proud",
+      "lines": [
+        { "who": "mike", "en": "What time does it start?", "ko": "몇 시에 시작해요?" },
+        { "who": "jun", "en": "*Let me check*. It starts at three.", "ko": "제가 확인해 볼게요. 3시에 시작해요.", "fix": true },
+        { "who": "mike", "en": "Great. *Let me know* if it changes.", "ko": "좋아요. 바뀌면 알려 줘요." }
+      ]
+    },
+    {
+      "art": "회의실로 가는 복도. 준이 노트북 위에 발표 자료 뭉치를 높이 쌓아 안고 비틀거린다. 종이 몇 장이 흘러내리려 한다. 마이크가 웃으며 두 팔을 뻗어 자료 뭉치의 절반을 받아 든다. 틱이 준의 머리 위에서 종이를 붙잡는다.",
+      "ph": "office|jun:walk|mike|tick:face-wow",
+      "lines": [
+        { "who": "jun", "en": "Sarah *asked me to present* today.", "ko": "사라가 오늘 저한테 발표해 달라고 부탁했어요.", "fix": true },
+        { "who": "jun", "en": "Could you *help me carry* this?", "ko": "이것 옮기는 것 좀 도와주시겠어요?", "fix": true },
+        { "who": "mike", "en": "Of course. *Let me take* that.", "ko": "물론이죠. 그건 제가 들게요." }
+      ]
+    },
+    {
+      "art": "발표가 끝난 유리벽 회의실. 큰 화면에는 바통을 들고 달리는 시계 로봇 그림이 떠 있다. 사라와 마이크가 웃음을 터뜨리며 손뼉을 치고, 준은 화면 앞에서 쑥스럽게 머리를 긁는다. 틱이 탁자 위에서 바통을 번쩍 들고 빙글 돈다.",
+      "ph": "meeting|sarah|jun:face-proud|tick:spin",
+      "cap": "다음 장: 동사 앞에 끼우는 작은 말, can · should · must.",
+      "lines": [
+        { "who": "sarah", "en": "Great job, Jun. You *made us laugh*!", "ko": "잘했어요, 준. 덕분에 우리 모두 웃었어요!" },
+        { "who": "tick", "ko": "want·ask·tell은 to 바통, let·make는 맨 바통. 바통을 받은 사람이 뛰는 거야!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "남에게 시키거나 부탁할 때는 동사 + 사람 + 동작 순서로 말한다. want·ask·tell·need 뒤에는 사람 + to 동사, let·make 뒤에는 사람 + 동사원형이 온다.",
+    "rows": [
+      { "en": "I *want you to join* the meeting.", "ko": "나는 네가 회의에 참석하기를 원한다.", "note": "5형식: 주어 + 동사 + 목적어 + 보어(to부정사 = to + 동사). want that you…는 쓰지 않는다. need도 같은 모양" },
+      { "en": "Sarah *asked me to present*.", "ko": "사라가 나에게 발표해 달라고 부탁했다.", "note": "ask(부탁하다) + 목적어 + to 동사" },
+      { "en": "She *told me not to worry*.", "ko": "그녀는 나에게 걱정하지 말라고 했다.", "note": "tell(~하라고 말하다) + 목적어 + to 동사. 하지 말라는 말은 not to 동사" },
+      { "en": "Do you *want me to help*?", "ko": "제가 도와드릴까요?", "note": "질문: Do you want me to 동사? (내가 ~해 주기를 원해요?)" },
+      { "en": "*Let me check*. / *Let me know*.", "ko": "제가 확인해 볼게요. / 저에게 알려 주세요.", "note": "사역동사 let(하게 해 주다) + 목적어 + 동사원형. to를 붙이지 않는다" },
+      { "en": "She *made me laugh*.", "ko": "그녀는 나를 웃게 했다.", "note": "사역동사 make(하게 만들다) + 목적어 + 동사원형. made me to laugh는 틀린다" },
+      { "en": "Could you *help me carry* this?", "ko": "이것 옮기는 걸 도와주시겠어요?", "note": "help + 목적어 + (to) 동사원형. to는 넣어도 빼도 된다" }
+    ],
+    "tips": [
+      "한국어 '네가 ~하면 좋겠어'를 I want that you…로 옮기지 마세요. want 바로 뒤에 사람(you, him, Mike)을 놓고 to 동사를 붙입니다.",
+      "바통을 받는 사람은 목적어 자리이므로 me, him, her, us, them 모양을 씁니다. (I want him to come. / Let her go.)",
+      "I want you to…는 조금 세게 들릴 수 있습니다. 부탁할 때는 I'd like you to… 또는 Could you…?가 더 공손합니다."
+    ]
+  },
+  "quiz": [
+    { "q": "빈칸에 알맞은 것은? I want ___ to the meeting.", "o": ["that you come", "you to come", "you come"], "a": 1, "why": "want 뒤에는 that으로 잇지 않고 목적어(you) + to 동사를 씁니다." },
+    { "q": "'제가 확인해 볼게요'를 바르게 쓴 것은?", "o": ["Let me to check.", "Let me checking.", "Let me check."], "a": 2, "why": "사역동사 let 뒤에는 목적어 + 동사원형이 오고 to나 -ing를 붙이지 않습니다." },
+    { "q": "빈칸에 알맞은 것은? Sarah asked ___ the report.", "o": ["me to send", "me send", "to me send"], "a": 0, "why": "ask는 목적어(me) 뒤에 to 동사가 오는 동사입니다." }
+  ]
+}

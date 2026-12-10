@@ -188,6 +188,7 @@ export function homeView(root) {
           <h2>더 해 보기</h2>
           <a class="morerow" href="#/quiz"><b>주간 퀴즈</b><span>${wq ? `이번 주 ${wq.score} / ${wq.total} · 다시 풀기` : weekend ? '이번 주 배운 것 스무 문제 · 약 8분' : '주말에 한 번, 스무 문제'}</span></a>
           <a class="morerow" href="#/listen"><b>유튜브 듣기</b><span>원어민의 실제 말소리에 귀 맞추기</span></a>
+          <a class="morerow" href="#/scenes"><b>장면으로 보는 출장 단어</b><span>공항, 호텔, 회의, 식당의 말을 그림과 함께</span></a>
         </section>
 
         <section class="card">

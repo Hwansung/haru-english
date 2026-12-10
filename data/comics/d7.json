@@ -1,0 +1,139 @@
+{
+  "id": "d7",
+  "track": "expand",
+  "unit": 7,
+  "title": "견주어 말하기",
+  "sub": "-er than · more · the -est · as … as",
+  "place": "뉴욕 기념품 가게",
+  "hook": "'더 싸다'에 more를 붙였더니 머그컵이 더 나왔다. 견주는 말에는 저울이 필요하다.",
+  "panels": [
+    {
+      "art": "뉴욕 거리의 아기자기한 기념품 가게 안. 선반에 머그컵, 자석, 열쇠고리가 가득하다. 앞치마를 두른 직원(20대 여성, 포니테일)이 작은 흰 머그컵과 큰 파란 머그컵을 양손에 들어 보인다. 준과 마이크(30대 남성, 짧은 수염, 체크 셔츠)가 계산대 앞에서 두 컵을 바라본다.",
+      "ph": "street|staff|jun:front|mike",
+      "cap": "귀국 전날, 에마에게 줄 선물을 고르는 중.",
+      "lines": [
+        { "who": "staff", "en": "This small mug is ten dollars. The big one is twenty.", "ko": "이 작은 머그컵은 10달러예요. 큰 것은 20달러고요." },
+        { "who": "jun", "ko": "(작은 게 더 싸네. '더'니까 more를 붙이면 되겠지?)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 한 손으로 작은 흰 머그컵을, 다른 손으로 큰 파란 머그컵을 번갈아 가리키며 자신 있게 말한다. 직원은 고개를 갸웃하며 귀를 기울이고, 직원의 머리 위에 물음표가 떠 있다. 마이크는 옆에서 눈을 깜빡인다.",
+      "ph": "street|jun:face-proud|staff|mike",
+      "lines": [
+        { "who": "jun", "en": "This one is more cheaper. But that one is more good.", "ko": "이게 더 싸네요. 그런데 저게 더 좋아요… 라고 한 건데.", "bad": true }
+      ]
+    },
+    {
+      "art": "직원이 환하게 웃으며 머그컵을 한 아름 안고 와서 계산대 위에 탑처럼 쌓는다. 준은 두 손을 내저으며 눈이 휘둥그레지고, 마이크는 배를 잡고 웃는다. 머그컵 탑이 아슬아슬하게 기울어 있다.",
+      "ph": "street|staff|jun:face-worried|mike",
+      "lines": [
+        { "who": "staff", "en": "More? Sure! How many more do you want?", "ko": "더요? 그럼요! 몇 개 더 드릴까요?" },
+        { "who": "mike", "en": "Jun, are you buying mugs for everyone?", "ko": "준, 모두에게 머그컵을 사 주려고요?" }
+      ]
+    },
+    {
+      "art": "선반 위에 놓인 노란 자명종 모양 기념품이 덜컹거리더니 팔다리가 튀어나오며 로봇 틱으로 변신해 계산대 위로 폴짝 뛰어내린다. 준은 머그컵 탑을 두 팔로 붙잡은 채 울상으로 틱을 바라본다.",
+      "ph": "street|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "jun", "ko": "아니, 더 달라는 게 아닌데!" },
+        { "who": "tick", "ko": "잠깐! cheap에 '더'를 두 번 붙였어. 그래서 more만 크게 들려서 더 달라는 말이 된 거야." }
+      ]
+    },
+    {
+      "art": "상상 속의 환한 공간. 틱이 자기 키보다 큰 양팔저울 옆에 서 있다. 왼쪽 접시에는 작은 흰 머그컵과 동전 몇 개, 오른쪽 접시에는 큰 파란 머그컵과 수북한 동전 더미가 놓여 저울이 오른쪽으로 기울어 있다. 준이 턱을 괴고 저울을 올려다본다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "둘을 견줄 땐 저울에 올려 봐. 저울이 기울면 그 말 뒤에 -er을 붙여. cheap은 cheaper가 돼." },
+        { "who": "tick", "ko": "이 모양을 비교급(더 ~한)이라고 해. 견주는 상대 앞에는 than(~보다)을 둬." }
+      ],
+      "after": { "type": "formula", "slots": [["This mug", "주어"], ["is", "동사"], ["cheaper", "보어 (비교급)"], ["than that one", "than + 견주는 상대"]], "ko": "이 머그컵은 저것보다 더 싸다" }
+    },
+    {
+      "art": "틱이 장난감 블록을 늘어놓는다. 짧은 블록 뒤에는 작은 꼬리 블록이 딱 붙어 있고, 긴 블록 앞에는 따로 떨어진 작은 수레가 놓여 있다. 꼬리와 수레를 둘 다 단 블록 하나는 저울 접시에서 굴러떨어지고 그 위에 가위표가 떠 있다. 준이 무릎을 탁 친다.",
+      "ph": "idea|tick:point-l|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "cheap, big처럼 짧은 말은 뒤에 -er을 붙여. expensive처럼 긴 말은 앞에 more를 놓아." },
+        { "who": "tick", "ko": "둘 중 하나만 골라. more cheaper처럼 둘 다 붙이면 안 돼." },
+        { "who": "jun", "ko": "아, 그래서 more만 들렸구나." }
+      ],
+      "after": { "type": "formula", "slots": [["That mug", "주어"], ["is", "동사"], ["more expensive", "보어 (비교급)"], ["than this one", "than + 견주는 상대"]], "ko": "저 머그컵은 이것보다 더 비싸다" }
+    },
+    {
+      "art": "양팔저울의 한쪽 접시에 별이 반짝이는 큰 파란 머그컵이 놓여 저울이 푹 기울어 있다. 틱이 작은 별 풍선을 놓자 풍선이 훨씬 큰 별 풍선으로 모양을 바꾸며 떠오른다. 준은 기운 저울의 각도를 두 팔로 흉내 낸다.",
+      "ph": "idea|tick:face-wink|jun:face-puzzled",
+      "lines": [
+        { "who": "tick", "ko": "good과 bad는 모양이 통째로 바뀌어. good은 better, bad는 worse야. more good이라는 말은 없어." },
+        { "who": "tick", "ko": "저울이 많이 기울면 앞에 much(훨씬)를, 조금 기울면 a little(조금)을 붙여." }
+      ],
+      "after": { "type": "formula", "slots": [["That one", "주어"], ["is", "동사"], ["much better", "보어 (much + 비교급)"], ["than this one", "than + 견주는 상대"]], "ko": "저것이 이것보다 훨씬 더 좋다" }
+    },
+    {
+      "art": "상상 속 공간에 높이가 다른 세 칸짜리 시상대가 놓여 있다. 가장 높은 가운데 칸에는 왕관을 쓴 작은 자석이, 양옆 낮은 칸에는 흰 머그컵과 파란 머그컵이 서 있다. 색종이가 흩날리고 틱이 가운데 칸을 향해 두 팔을 쭉 뻗는다. 준이 박수를 친다.",
+      "ph": "idea|tick:point-r|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "셋 이상에서 으뜸을 뽑을 땐 시상대야. 맨 위에 선 말에 the와 -est를 붙여: the cheapest." },
+        { "who": "tick", "ko": "긴 말은 the most expensive, good은 the best야. 이 모양을 최상급(가장 ~한)이라고 해." }
+      ],
+      "after": { "type": "formula", "slots": [["This", "주어"], ["is", "동사"], ["the cheapest gift", "보어 (최상급)"], ["in the shop", "어디에서"]], "ko": "이것이 가게에서 가장 싼 선물이다" }
+    },
+    {
+      "art": "다시 기념품 가게. 준이 머그컵 탑을 직원 쪽으로 살며시 밀어 돌려주고, 작은 흰 머그컵과 큰 파란 머그컵을 차례로 가리킨 뒤 큰 파란 머그컵을 집어 든다. 직원이 손뼉을 치며 웃고, 틱은 준의 어깨에 앉아 있다.",
+      "ph": "street|jun:face-happy|staff|tick:face-smile",
+      "cap": "저울에 올려서, 다시.",
+      "lines": [
+        { "who": "jun", "en": "This mug is *cheaper than* that one.", "ko": "이 머그컵이 저것보다 더 싸네요.", "fix": true },
+        { "who": "jun", "en": "But that one is *much better*. I'll take it.", "ko": "그런데 저게 훨씬 더 좋아요. 저걸로 할게요.", "fix": true },
+        { "who": "staff", "en": "Good choice! It's *bigger* and *more colorful*.", "ko": "잘 고르셨어요! 더 크고 색도 더 화려해요." }
+      ]
+    },
+    {
+      "art": "준이 가게 안을 둘러보며 손가락 하나를 들어 묻는다. 직원이 계산대 옆 바구니에서 노란 택시 모양과 사과 모양의 작은 냉장고 자석을 한 줌 집어 보여 준다. 바구니 위에 작은 왕관 장식이 달려 있다.",
+      "ph": "street|jun:front|staff|tick:stand",
+      "lines": [
+        { "who": "jun", "en": "What's *the cheapest* gift in this shop?", "ko": "이 가게에서 가장 싼 선물이 뭐예요?", "fix": true },
+        { "who": "staff", "en": "These magnets. They're *the most popular* gift, too.", "ko": "이 자석들이요. 가장 인기 있는 선물이기도 해요." }
+      ]
+    },
+    {
+      "art": "마이크가 노란 택시 모양 열쇠고리와 초록 조각상 모양 열쇠고리를 양손에 하나씩 들고 나란히 보여 준다. 틱이 계산대 위에서 작은 양팔저울을 들고 있는데 양쪽 접시가 수평이다. 준이 두 열쇠고리를 모두 집으며 웃는다.",
+      "ph": "street|mike|jun:face-happy|tick:stand",
+      "lines": [
+        { "who": "mike", "en": "Look! This keychain is *as cute as* that one.", "ko": "봐요! 이 열쇠고리가 저것만큼 귀여워요." },
+        { "who": "tick", "ko": "저울이 수평이면 as … as야. '~만큼 ~한'이지. 앞에 not을 붙이면 '~만큼은 아닌'이 돼." },
+        { "who": "jun", "en": "And they're *not as expensive as* the mug. I'll take both!", "ko": "그리고 머그컵만큼 비싸지도 않네요. 둘 다 살게요!", "fix": true }
+      ]
+    },
+    {
+      "art": "해 질 무렵 가게 앞 뉴욕 거리. 준이 선물이 담긴 종이 가방을 들고 뿌듯하게 웃으며 걷는다. 마이크가 준의 어깨를 두드리며 엄지를 든다. 종이 가방 위에 틱이 올라서서 작은 시상대 맨 위 칸에 선 것처럼 두 팔을 번쩍 든다.",
+      "ph": "street|mike|jun:face-proud|tick:wave",
+      "cap": "다음 장: 명사 뒤에 긴 설명을 다는 법. 무대는 서울로 가는 비행기.",
+      "lines": [
+        { "who": "mike", "en": "Emma will love it. It's *the best* gift!", "ko": "에마가 정말 좋아할 거예요. 최고의 선물이에요!" },
+        { "who": "jun", "en": "Thanks! Shopping in English is *easier than* before.", "ko": "고마워요! 영어로 쇼핑하는 게 전보다 더 쉬워요.", "fix": true },
+        { "who": "tick", "ko": "둘을 견줄 땐 저울, 셋 이상에서 으뜸은 시상대. 이것만 기억해." }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "둘을 견줄 때는 비교급(-er / more + than), 셋 이상에서 으뜸은 최상급(the -est / the most), 같은 만큼은 as … as로 말한다.",
+    "rows": [
+      { "en": "This mug is *cheaper than* that one.", "ko": "이 머그컵은 저것보다 더 싸다.", "note": "비교급: 짧은 말 + -er, 견주는 상대 앞에 than" },
+      { "en": "That one is *more expensive*.", "ko": "저것이 더 비싸다.", "note": "비교급: 긴 말은 앞에 more (-er과 함께 쓰지 않는다)" },
+      { "en": "This is *the cheapest* gift in the shop.", "ko": "이것이 가게에서 가장 싼 선물이다.", "note": "최상급: the + 짧은 말 + -est" },
+      { "en": "It's *the most popular* gift.", "ko": "그것이 가장 인기 있는 선물이다.", "note": "최상급: 긴 말은 the most" },
+      { "en": "This one is *better*. It's *the best*.", "ko": "이게 더 좋다. 이게 가장 좋다.", "note": "특별한 모양: good-better-best, bad-worse-worst" },
+      { "en": "It's *much* better. / It's *a little* bigger.", "ko": "훨씬 더 좋다. / 조금 더 크다.", "note": "비교급 앞에 much(훨씬), a little(조금)" },
+      { "en": "This one is *as* cute *as* that one.", "ko": "이것은 저것만큼 귀엽다.", "note": "원급 비교: as + 형용사 + as (not as … as = ~만큼은 아닌)" }
+    ],
+    "tips": [
+      "-er과 more는 하나만 씁니다. more cheaper, more better, the most tallest는 틀린 말입니다.",
+      "than(~보다)을 then(그때)으로 쓰지 않게 주의하세요. 철자는 big → bigger, easy → easier처럼 조금 바뀌기도 합니다.",
+      "물을 때는 Which one is cheaper? (어느 쪽이 더 싸요?) / What's the cheapest one? (가장 싼 게 뭐예요?)이라고 합니다."
+    ]
+  },
+  "quiz": [
+    { "q": "빈칸에 알맞은 것은? This hotel is ___ than that one.", "o": ["cheap", "cheaper", "more cheaper"], "a": 1, "why": "than 앞에는 비교급이 오고, cheap은 짧은 말이라 -er만 붙여 cheaper라고 합니다." },
+    { "q": "'가장 중요한 회의'를 바르게 쓴 것은?", "o": ["the most important meeting", "the importantest meeting", "the more important meeting"], "a": 0, "why": "important는 긴 말이라 최상급을 the most important로 만듭니다." },
+    { "q": "빈칸에 알맞은 것은? Today's lunch was ___ than yesterday's.", "o": ["more good", "gooder", "better"], "a": 2, "why": "good의 비교급은 모양이 바뀐 better입니다." }
+  ]
+}

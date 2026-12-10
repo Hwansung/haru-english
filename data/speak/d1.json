@@ -1,0 +1,85 @@
+{
+  "id": "d1",
+  "items": [
+    {
+      "who": "mike",
+      "q": "Good morning, Jun. How do you feel today?",
+      "qko": "좋은 아침이에요, 준. 오늘 기분이 어때요?",
+      "cue": "feel을 써서 피곤하다고 대답하세요.",
+      "model": ["I feel tired.", "I feel tired today.", "I feel a little tired."],
+      "need": [
+        { "re": "\\bi feel (a little |a bit |very |so |really |pretty )?tired\\b", "tip": "feel 뒤 보어 자리에 형용사를 담으세요: I feel tired." }
+      ],
+      "avoid": [
+        { "re": "\\btiredly\\b", "tip": "보어 자리에 부사는 못 옵니다. tiredly가 아니라 tired: I feel tired." }
+      ],
+      "wrong": ["I feel tiredly.", "I feel.", "Tired."]
+    },
+    {
+      "who": "mike",
+      "q": "Let's get pizza for lunch today.",
+      "qko": "오늘 점심은 피자 먹어요.",
+      "cue": "sound를 써서 좋다고 대답하세요.",
+      "model": ["That sounds good.", "Sounds good.", "It sounds good.", "That sounds great."],
+      "need": [
+        { "re": "\\bsounds? (really |very |so |pretty )?(good|great|nice|perfect)\\b", "tip": "sound 뒤 보어 자리에 형용사를 담으세요: That sounds good." }
+      ],
+      "avoid": [
+        { "re": "\\bsounds? well\\b", "tip": "well은 부사라서 보어 자리에 못 옵니다. 형용사 good으로: That sounds good." }
+      ],
+      "wrong": ["That sounds well.", "It sounds nicely.", "Good."]
+    },
+    {
+      "who": "sarah",
+      "q": "Where do you work in Korea?",
+      "qko": "한국에서는 어디에서 일해요?",
+      "cue": "서울에서 일한다고 대답하세요.",
+      "model": ["I work in Seoul.", "I work in Seoul, Korea."],
+      "need": [
+        { "re": "\\bi work\\b", "tip": "주어 + 동사만으로 틀이 완성됩니다: I work …" },
+        { "re": "\\bwork in (seoul|soul)\\b", "tip": "장소는 동사 뒤에 in과 함께 곁들입니다: work in Seoul" }
+      ],
+      "wrong": ["I work Seoul.", "I am work in Seoul.", "Seoul."]
+    },
+    {
+      "who": "sarah",
+      "q": "What do you think of the new plan?",
+      "qko": "새 계획을 어떻게 생각해요?",
+      "cue": "그 계획이 마음에 든다고 대답하세요.",
+      "model": ["I like the plan.", "I like the new plan.", "I like it.", "I really like the plan."],
+      "need": [
+        { "re": "\\bi (really )?like (the |this |that )?(new )?(plan|it)\\b", "tip": "like 바로 뒤에 목적어를 담으세요: I like the plan." }
+      ],
+      "wrong": ["I like.", "I am like the plan.", "I the plan like.", "Good."]
+    },
+    {
+      "who": "mike",
+      "q": "You worked late last night, right?",
+      "qko": "어젯밤에 늦게까지 일했죠?",
+      "cue": "내가 피곤해 보이는지 물어보세요.",
+      "model": ["Do I look tired?", "Yes. Do I look tired?", "Do I look that tired?"],
+      "need": [
+        { "re": "\\bdo i look (so |very |really |that )?tired\\b", "tip": "틀은 그대로 두고 앞에 Do만 놓으세요: Do I look tired?" }
+      ],
+      "avoid": [
+        { "re": "\\btiredly\\b", "tip": "look 뒤 보어 자리에는 형용사 tired가 옵니다: Do I look tired?" }
+      ],
+      "wrong": ["Do I look tiredly?", "Am I look tired?", "I look tired?"]
+    },
+    {
+      "who": "sarah",
+      "q": "Did you and Mike talk about the schedule?",
+      "qko": "마이크와 일정 이야기 좀 했어요?",
+      "cue": "오늘 아침에 그 일정을 의논했다고 대답하세요. (의논하다: discuss)",
+      "model": ["Yes, we discussed the schedule this morning.", "We discussed the schedule this morning.", "Yes, we discussed it this morning."],
+      "need": [
+        { "re": "\\bwe discussed (the |our |that )?(schedule|it)\\b", "tip": "discussed 바로 뒤에 목적어를 담으세요: We discussed the schedule." },
+        { "re": "\\bthis morning\\b", "tip": "때는 문장 끝에 곁들입니다: … this morning" }
+      ],
+      "avoid": [
+        { "re": "\\bdiscuss(ed)? about\\b", "tip": "discuss는 about 없이 목적어를 바로 받습니다: We discussed the schedule." }
+      ],
+      "wrong": ["We discussed about the schedule this morning.", "We this morning discussed about it.", "Yes."]
+    }
+  ]
+}

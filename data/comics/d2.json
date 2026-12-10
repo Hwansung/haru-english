@@ -1,0 +1,142 @@
+{
+  "id": "d2",
+  "track": "expand",
+  "unit": 2,
+  "title": "문장의 다섯 틀 ②",
+  "sub": "4형식 · 5형식",
+  "place": "뉴욕 사무소와 회의실",
+  "hook": "'파일 좀 주세요'가 왜 안 통할까? 식판에 칸이 하나 더 붙으면 순서가 생명이다.",
+  "panels": [
+    {
+      "art": "아침의 뉴욕 사무소. 동료 마이크(30대 남성, 짧은 수염, 체크 셔츠)가 자기 책상에서 노트북을 열어 놓고 기지개를 켜며 뿌듯하게 웃는다. 노트북 화면에는 막대 그래프가 그려진 서류 아이콘이 떠 있다. 준이 수첩을 들고 다가온다. 준의 책상 위에 노란 자명종 시계가 보인다.",
+      "ph": "office|mike|jun:walk",
+      "cap": "화요일 아침. 준은 내일 발표를 준비해야 한다.",
+      "lines": [
+        { "who": "mike", "en": "Morning, Jun! I finished the sales file last night.", "ko": "좋은 아침이에요, 준! 어젯밤에 매출 파일을 다 만들었어요." },
+        { "who": "jun", "ko": "(그 파일이 있어야 발표 준비를 하지. 달라고 해야겠다.)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 공손하게 두 손을 내밀며 말한다. 마이크는 눈을 가늘게 뜨고 노트북 화면을 이리저리 넘기며 무언가를 찾는다. 마이크의 머리 위 생각 구름 속에 준의 얼굴 스티커가 붙은 이상한 서류철과 커다란 물음표가 떠 있다.",
+      "ph": "office|jun:front|mike",
+      "lines": [
+        { "who": "jun", "en": "Mike, could you give the file me?", "ko": "마이크, 그 파일 저한테 주시겠어요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "The \"file me\"? Which file is that?", "ko": "'파일 미'요? 그게 어떤 파일이죠?" }
+      ]
+    },
+    {
+      "art": "준이 식은땀을 흘리며 화이트보드의 화살표 도표를 가리킨다. 마이크는 턱을 만지며 준을 위아래로 찬찬히 훑어보고, 발표하듯 한 손을 펴서 준을 소개하는 자세를 취한다. 준은 입을 벌린 채 굳어 있다.",
+      "ph": "office|jun:face-worried|mike",
+      "lines": [
+        { "who": "jun", "en": "And… explain me the plan, please.", "ko": "그리고… 계획을 저한테 설명해 주세요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Explain you? Well… you're a nice guy from Seoul.", "ko": "준을 설명하라고요? 음… 서울에서 온 좋은 사람이죠." }
+      ]
+    },
+    {
+      "art": "준의 책상 위 노란 자명종 시계가 팔다리를 펴고 로봇 틱으로 변신해 폴짝 뛰어오른다. 틱은 한 손에 등호 무늬 식판을, 다른 손에 식판에 덧붙일 작은 칸 조각을 들고 있다. 준은 두 손으로 머리를 감싸고 틱을 바라본다.",
+      "ph": "office|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "jun", "ko": "나를 설명해 달라는 게 아닌데! 뭐가 꼬인 거지?" },
+        { "who": "tick", "ko": "잠깐! 칸의 순서가 꼬였어. 어제 본 식판에 칸이 하나 더 붙는 식판이 있거든." }
+      ]
+    },
+    {
+      "art": "상상 속의 환한 구내식당 배식대. 요리사 모자를 쓴 틱 앞에 칸이 세 개인 긴 식판이 놓여 있다. 첫 칸에는 돌아가는 톱니바퀴, 가운데 칸에는 두 손을 내밀어 받으려는 사람 인형, 마지막 칸에는 리본을 맨 선물 상자가 담겨 있다. 톱니바퀴에서 사람 인형을 지나 선물 상자까지 화살표가 이어진다. 준이 칸을 하나씩 손가락으로 짚는다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "넷째 식판이야. 동사 뒤 앞 칸은 받는 사람(간접목적어), 뒤 칸은 물건(직접목적어)이야. 이게 4형식이지." },
+        { "who": "tick", "ko": "give, send, show, tell, buy가 이 식판을 골라. 사람 먼저, 물건 나중. 순서가 생명이야." }
+      ],
+      "after": { "type": "formula", "slots": [["She", "주어"], ["gave", "동사"], ["me", "간접목적어 (누구에게)"], ["her card", "직접목적어 (무엇을)"]], "ko": "그녀는 나에게 명함을 주었다 (4형식)" }
+    },
+    {
+      "art": "상상 속 배식대. 긴 식판의 가운데 칸에 선물 상자가 먼저 담겨 있고, 마지막 칸의 사람 인형 앞에는 화살표 모양의 작은 다리가 놓여 있다. 선물 상자가 그 다리를 건너 사람 인형 쪽으로 미끄러져 간다. 식판 옆에는 사람 인형이 칸에 잘못 들어가 돋보기로 관찰당하는 작은 그림이 가위표와 함께 있다. 틱이 다리를 가리킨다.",
+      "ph": "idea|tick:point-l|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "물건을 먼저 담고 싶으면 사람 앞에 to를 놓아. send the file to me. 사 주거나 만들어 줄 땐 for야." },
+        { "who": "tick", "ko": "explain은 넷째 식판을 못 골라. 늘 explain the plan to me야. explain me는 '나를 설명해'가 돼." }
+      ],
+      "after": { "type": "formula", "slots": [["Could you", "부탁 + 주어"], ["send", "동사"], ["the file", "목적어 (무엇을)"], ["to me?", "to + 받는 사람"]], "ko": "그 파일을 저에게 보내 주시겠어요?" }
+    },
+    {
+      "art": "상상 속 배식대. 또 다른 긴 식판. 첫 칸에는 톱니바퀴, 가운데 칸에는 준을 닮은 사람 인형이 담겨 있고, 마지막 칸은 가운데 칸과 등호 무늬로 이어져 있다. 마지막 칸에는 환하게 웃는 해님 얼굴이 담겨 있고, 그 빛을 받은 가운데 칸의 인형도 활짝 웃는다. 식판 위쪽에는 반짝이는 편지 봉투가 떠 있다. 틱이 등호를 두 손으로 가리킨다.",
+      "ph": "idea|tick:stand|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "다섯째 식판은 목적어 칸 옆에 설명 칸이 붙어. 거기 담는 말이 목적격 보어(목적어를 설명하는 말)야." },
+        { "who": "tick", "ko": "이게 5형식이야. make, call, keep, find가 이 식판을 골라. 목적어와 설명 칸 사이에 등호가 숨어 있지." }
+      ],
+      "after": { "type": "formula", "slots": [["This news", "주어"], ["made", "동사"], ["me", "목적어"], ["happy", "목적격 보어 (me = happy)"]], "ko": "이 소식은 나를 기쁘게 했다 (5형식)" }
+    },
+    {
+      "art": "상상 속 배식대에 긴 식판 두 개가 위아래로 놓여 있다. 위 식판은 사람 인형 칸과 선물 상자 칸 사이에 가위표가 쳐진 등호가 있고, 아래 식판은 사람 인형 칸과 이름표 목걸이 칸 사이에 또렷한 등호가 있다. 준이 아래 식판의 등호를 가리키며 눈을 크게 뜨고, 틱은 옆에서 엄지를 든다.",
+      "ph": "idea|tick:face-wink|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "설명 칸도 등호 칸이라서 형용사나 명사를 담아. made me happily처럼 부사를 담으면 안 돼." },
+        { "who": "jun", "ko": "call me Jun은 me = Jun, keep the door open은 the door = open. 진짜 등호네!" },
+        { "who": "tick", "ko": "send me the file은 me ≠ the file이라 4형식, 등호가 서면 5형식이야." }
+      ],
+      "after": { "type": "formula", "slots": [["Please", "부탁"], ["call", "동사"], ["me", "목적어"], ["Jun", "목적격 보어 (me = Jun)"]], "ko": "저를 준이라고 불러 주세요 (5형식)" }
+    },
+    {
+      "art": "다시 뉴욕 사무소. 준이 한 손으로 자기 가슴을 짚고 다른 손으로 마이크의 노트북을 가리키며 또박또박 말한다. 마이크는 이마를 탁 치며 크게 웃고 노트북 자판을 누른다. 노트북에서 준 쪽으로 종이비행기 아이콘이 날아간다. 준의 어깨 위에 작은 틱이 앉아 있다.",
+      "ph": "office|jun:front|mike|tick:face-smile",
+      "cap": "사람 먼저, 물건 나중.",
+      "lines": [
+        { "who": "jun", "en": "Mike, could you *send me the file*?", "ko": "마이크, 저한테 그 파일 좀 보내 주시겠어요?", "fix": true },
+        { "who": "jun", "en": "And could you *explain the plan to me*?", "ko": "그리고 그 계획을 저에게 설명해 주시겠어요?", "fix": true },
+        { "who": "mike", "en": "Oh, that file! Sure. I'll *send it to you* now.", "ko": "아, 그 파일이요! 그럼요. 지금 보내 드릴게요." }
+      ]
+    },
+    {
+      "art": "유리벽 회의실. 마이크가 화이트보드에 그린 화살표와 동그라미 도표 앞에서 펜 뚜껑을 닫으며 돌아본다. 준은 빼곡히 적은 수첩을 들고 환하게 웃으며 엄지를 든다. 탁자 위에서 틱이 등호 무늬가 있는 긴 식판을 들고 고개를 끄덕인다.",
+      "ph": "meeting|mike|jun:face-happy|tick:stand",
+      "cap": "마이크의 설명이 끝난 뒤, 회의실.",
+      "lines": [
+        { "who": "mike", "en": "So that's the plan. Any questions?", "ko": "이게 그 계획이에요. 질문 있어요?" },
+        { "who": "jun", "en": "No. You *made it easy*. I *found it very useful*.", "ko": "아니요. 쉽게 설명해 주셨어요. 아주 유익했어요.", "fix": true },
+        { "who": "tick", "ko": "it = easy, it = useful. 목적어 옆 설명 칸에 형용사를 잘 담았어!" }
+      ]
+    },
+    {
+      "art": "회의실 문이 열리고 매니저 사라(40대 여성, 곱슬머리, 남색 정장)가 휴대전화를 높이 들고 환한 얼굴로 들어온다. 준은 두 주먹을 불끈 쥐고 펄쩍 뛰며 기뻐하고, 마이크는 박수를 친다. 사라의 휴대전화에서 반짝이는 편지 봉투 아이콘이 튀어나온다.",
+      "ph": "meeting|sarah|jun:face-happy|mike",
+      "lines": [
+        { "who": "sarah", "en": "Good news! The client *sent us a big order*.", "ko": "좋은 소식이에요! 고객사가 우리에게 큰 주문을 보냈어요." },
+        { "who": "jun", "en": "Really? That *makes me so happy*!", "ko": "정말요? 너무 기뻐요!", "fix": true },
+        { "who": "tick", "ko": "happily가 아니라 happy! me = happy니까 설명 칸에는 형용사야." }
+      ]
+    },
+    {
+      "art": "회의실 탁자 위에 틱이 작은 식판 다섯 개를 작은 것부터 큰 것까지 한 줄로 늘어놓고 두 팔을 벌려 뽐낸다. 칸 하나짜리, 등호 칸이 있는 것, 화살표 칸이 있는 것, 사람 인형과 선물 상자 칸이 있는 것, 사람 인형과 등호로 이어진 칸이 있는 것 순서다. 뒤쪽 열린 문으로 피자 상자를 든 배달원의 팔이 보이고, 사라가 문을 손으로 잡고 웃는다. 준과 마이크가 손뼉을 마주친다.",
+      "ph": "meeting|sarah|jun:face-proud|tick:wave",
+      "cap": "다음 장: 시키고 부탁하고 돕는 말. 다섯째 식판이 더 길어진다.",
+      "lines": [
+        { "who": "sarah", "en": "Let's celebrate! Please *keep the door open*. Pizza is coming!", "ko": "축하합시다! 문 좀 열어 두세요. 피자가 오고 있어요!" },
+        { "who": "tick", "ko": "칸 하나, 등호 칸, 목적어 칸, 사람과 물건 칸, 목적어와 설명 칸. 다섯 식판을 다 모았어!" }
+      ],
+      "after": { "type": "formula", "slots": [["I work.", "1형식"], ["I'm happy.", "2형식"], ["I like it.", "3형식"], ["Give me time.", "4형식"], ["Call me Jun.", "5형식"]], "ko": "동사가 고르는 다섯 가지 식판" }
+    }
+  ],
+  "summary": {
+    "rule": "동사 뒤에 칸이 둘 붙는 틀이 있다. 4형식은 받는 사람 + 물건을, 5형식은 목적어 + 목적어를 설명하는 말(목적격 보어)을 차례로 담는다.",
+    "rows": [
+      { "en": "She gave *me her card*.", "ko": "그녀는 나에게 명함을 주었다.", "note": "4형식: 주어 + 동사 + 간접목적어(받는 사람) + 직접목적어(물건)" },
+      { "en": "Could you send *me the file*?", "ko": "저에게 그 파일을 보내 주시겠어요?", "note": "4형식의 부탁: 사람 먼저, 물건 나중 (send the file me ✗)" },
+      { "en": "Could you send the file *to me*?", "ko": "그 파일을 저에게 보내 주시겠어요?", "note": "순서를 바꾸면 사람 앞에 to (buy, make는 for). 이때는 3형식" },
+      { "en": "Please explain the plan *to me*.", "ko": "그 계획을 저에게 설명해 주세요.", "note": "explain은 4형식으로 못 쓴다: explain + 무엇을 + to 사람 (explain me ✗)" },
+      { "en": "This news made *me happy*.", "ko": "이 소식은 나를 기쁘게 했다.", "note": "5형식: 주어 + 동사 + 목적어 + 목적격 보어. 형용사를 쓴다 (happily ✗)" },
+      { "en": "Please call *me Jun*.", "ko": "저를 준이라고 불러 주세요.", "note": "5형식: 목적격 보어가 명사일 때 (me = Jun)" },
+      { "en": "Keep *the door open*. / I found *the meeting useful*.", "ko": "문을 열어 두세요. / 나는 그 회의가 유익하다고 느꼈다.", "note": "5형식: keep, find + 목적어 + 목적격 보어(형용사)" }
+    ],
+    "tips": [
+      "4형식과 5형식 가리기: 동사 뒤 두 말 사이에 등호(=)가 서면 5형식(me = happy), 안 서면 4형식(me ≠ the file)입니다.",
+      "물건이 it, them이면 꼭 to/for 모양으로 말합니다: Send it to me. (Send me it ✗) 사 주는 일은 for를 씁니다: I'll buy you lunch. = I'll buy lunch for you.",
+      "다섯 틀 한눈에: 1형식 주어+동사 / 2형식 주어+동사+보어 / 3형식 주어+동사+목적어 / 4형식 주어+동사+간접목적어+직접목적어 / 5형식 주어+동사+목적어+목적격 보어."
+    ]
+  },
+  "quiz": [
+    { "q": "다음 중 5형식(주어 + 동사 + 목적어 + 목적격 보어) 문장은?", "o": ["She gave me her card.", "We call him Mike.", "I sent the file to Sarah."], "a": 1, "why": "him = Mike로 목적어를 설명하므로 5형식이고, 나머지는 차례로 4형식과 3형식입니다." },
+    { "q": "빈칸에 알맞은 것은? The good news made me ___.", "o": ["happily", "happiness", "happy"], "a": 2, "why": "목적격 보어 자리에는 목적어 me가 어떤지 설명하는 형용사 happy가 옵니다." },
+    { "q": "'그 계획을 저에게 설명해 주세요'를 바르게 쓴 것은?", "o": ["Please explain the plan to me.", "Please explain me the plan.", "Please explain to the plan me."], "a": 0, "why": "explain은 4형식으로 쓸 수 없어서 '무엇을' 다음에 to me를 붙입니다." }
+  ]
+}

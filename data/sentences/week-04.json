@@ -1,6 +1,7 @@
 [
   {
-    "id": "s022", "ep": 22, "title": "방문 목적이 무엇입니까?",
+    "id": "s022",
+    "bg": "airport", "ep": 22, "title": "방문 목적이 무엇입니까?",
     "scene": "뉴욕 공항, 입국 심사대.",
     "speaker": "입국 심사관", "voice": "am_onyx",
     "en": "[What's] the purpose [of] your visit?",
@@ -10,7 +11,8 @@
     "reply": { "en": "I'm here on business.", "ko": "출장으로 왔어요." }
   },
   {
-    "id": "s023", "ep": 23, "title": "얼마나 머무르십니까?",
+    "id": "s023",
+    "bg": "airport", "ep": 23, "title": "얼마나 머무르십니까?",
     "scene": "심사관이 여권을 넘기며 다시 묻는다.",
     "speaker": "입국 심사관", "voice": "am_onyx",
     "en": "How long [are] you [staying]?",
@@ -20,7 +22,8 @@
     "reply": { "en": "For five days.", "ko": "5일 동안이요." }
   },
   {
-    "id": "s024", "ep": 24, "title": "어디로 가세요?",
+    "id": "s024",
+    "bg": "taxi", "ep": 24, "title": "어디로 가세요?",
     "scene": "공항 앞, 노란 택시에 오른다.",
     "speaker": "택시 기사", "voice": "am_adam",
     "en": "Where [are] you [headed]?",
@@ -30,7 +33,8 @@
     "reply": { "en": "To this hotel, please.", "ko": "이 호텔로 가 주세요." }
   },
   {
-    "id": "s025", "ep": 25, "title": "예약하셨나요?",
+    "id": "s025",
+    "bg": "hotel", "ep": 25, "title": "예약하셨나요?",
     "scene": "호텔 프런트.",
     "speaker": "호텔 직원", "voice": "af_sarah",
     "en": "[Do] you have a reservation [with] us?",
@@ -40,7 +44,8 @@
     "reply": { "en": "Yes, it's under Jun.", "ko": "네, 준이라는 이름으로 했어요." }
   },
   {
-    "id": "s026", "ep": 26, "title": "신분증과 카드가 필요해요",
+    "id": "s026",
+    "bg": "hotel", "ep": 26, "title": "신분증과 카드가 필요해요",
     "scene": "직원이 예약을 확인하고 말한다.",
     "speaker": "호텔 직원", "voice": "af_sarah",
     "en": "I just [need] to see your ID and [a] credit card.",
@@ -50,7 +55,8 @@
     "reply": { "en": "Here you are.", "ko": "여기 있어요." }
   },
   {
-    "id": "s027", "ep": 27, "title": "준이시군요",
+    "id": "s027",
+    "bg": "office", "ep": 27, "title": "준이시군요",
     "scene": "다음 날 아침, 뉴욕 사무소 로비. 사라가 손을 내민다.",
     "speaker": "사라 (뉴욕 매니저)", "voice": "af_bella",
     "en": "You [must] be Jun. How [was] your flight?",
@@ -60,7 +66,8 @@
     "reply": { "en": "It was long, but good.", "ko": "길었지만 괜찮았어요." }
   },
   {
-    "id": "s028", "ep": 28, "title": "회의 전에 커피 한잔",
+    "id": "s028",
+    "bg": "office", "ep": 28, "title": "회의 전에 커피 한잔",
     "scene": "마이크가 반갑게 다가와 말한다.",
     "speaker": "마이크 (뉴욕 동료)", "voice": "am_michael",
     "en": "[Let's] grab some coffee [before] the meeting.",

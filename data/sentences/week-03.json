@@ -1,6 +1,7 @@
 [
   {
-    "id": "s015", "ep": 15, "title": "여권을 보여 주세요",
+    "id": "s015",
+    "bg": "airport", "ep": 15, "title": "여권을 보여 주세요",
     "scene": "출국 날, 공항 체크인 카운터.",
     "speaker": "항공사 직원", "voice": "af_sarah",
     "en": "[Can] I see [your] passport, please?",
@@ -10,7 +11,8 @@
     "reply": { "en": "Here you go.", "ko": "여기 있어요." }
   },
   {
-    "id": "s016", "ep": 16, "title": "부칠 짐이 있나요?",
+    "id": "s016",
+    "bg": "airport", "ep": 16, "title": "부칠 짐이 있나요?",
     "scene": "직원이 저울을 가리키며 묻는다.",
     "speaker": "항공사 직원", "voice": "af_sarah",
     "en": "[Are] you checking [any] bags today?",
@@ -20,7 +22,8 @@
     "reply": { "en": "Yes, just one.", "ko": "네, 하나만요." }
   },
   {
-    "id": "s017", "ep": 17, "title": "창가 자리, 통로 자리?",
+    "id": "s017",
+    "bg": "airport", "ep": 17, "title": "창가 자리, 통로 자리?",
     "scene": "직원이 좌석을 고르라고 한다.",
     "speaker": "항공사 직원", "voice": "af_sarah",
     "en": "[Would] you like a window or [an] aisle seat?",
@@ -30,7 +33,8 @@
     "reply": { "en": "An aisle seat, please.", "ko": "통로 자리로 주세요." }
   },
   {
-    "id": "s018", "ep": 18, "title": "곧 탑승을 시작합니다",
+    "id": "s018",
+    "bg": "airport", "ep": 18, "title": "곧 탑승을 시작합니다",
     "scene": "탑승구 앞, 안내 방송이 흘러나온다.",
     "speaker": "안내 방송", "voice": "am_eric",
     "en": "[We'll] begin boarding [in] about ten minutes.",
@@ -40,7 +44,8 @@
     "reply": { "en": "", "ko": "" }
   },
   {
-    "id": "s019", "ep": 19, "title": "음료는 무엇으로?",
+    "id": "s019",
+    "bg": "plane", "ep": 19, "title": "음료는 무엇으로?",
     "scene": "기내. 승무원이 카트를 밀고 온다.",
     "speaker": "승무원", "voice": "af_nova",
     "en": "What [would] you like [to] drink?",
@@ -50,7 +55,8 @@
     "reply": { "en": "I'd like some water, please.", "ko": "물 좀 주세요." }
   },
   {
-    "id": "s020", "ep": 20, "title": "등받이를 세워 주세요",
+    "id": "s020",
+    "bg": "plane", "ep": 20, "title": "등받이를 세워 주세요",
     "scene": "착륙 준비. 승무원이 준에게 다가온다.",
     "speaker": "승무원", "voice": "af_nova",
     "en": "[Could] you put your seat [up], please?",
@@ -60,7 +66,8 @@
     "reply": { "en": "Oh, sure. Sorry.", "ko": "아, 네. 죄송해요." }
   },
   {
-    "id": "s021", "ep": 21, "title": "열두 시간째 비행 중",
+    "id": "s021",
+    "bg": "plane", "ep": 21, "title": "열두 시간째 비행 중",
     "scene": "창밖으로 뉴욕의 불빛이 보이기 시작한다.",
     "speaker": "틱 (조수)", "voice": "am_puck",
     "en": "[We've] been flying [for] twelve hours.",

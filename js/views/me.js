@@ -2,7 +2,7 @@
 import { html, render, on, toast, copyText, downloadText, dayKey, addDays, diffDays } from '../util.js';
 import { thisWeekQuiz } from './quiz.js';
 import { state, save, settings, exportAll, importAll, flush } from '../store.js';
-import { content } from '../content.js';
+import { content, artOf } from '../content.js';
 import { stats, attendance } from '../logic.js';
 import { weeklyReport } from '../export.js';
 import { weekRow } from './home.js';
@@ -29,6 +29,40 @@ function bars(title, rows, max, unit = '') {
       </div>
     </div>`;
 }
+// 배지: 조건을 채우면 색이 들어온다
+function badges(att, st, dl) {
+  if (!content.art.badge.size) return '';
+  const n = content.comics.length;
+  const read = content.comics.filter((c) => state.gram.done[c.id]).length;
+  const grew = dl.length > 1 && ((dl[dl.length - 1].vocab?.est || 0) > (dl[0].vocab?.est || 0) || (dl[dl.length - 1].grammar?.score || 0) > (dl[0].grammar?.score || 0));
+  const list = [
+    ['d7', '출석 7일', att.total >= 7, `${Math.min(att.total, 7)}/7일`],
+    ['d30', '출석 30일', att.total >= 30, `${Math.min(att.total, 30)}/30일`],
+    ['d100', '출석 100일', att.total >= 100, `${Math.min(att.total, 100)}/100일`],
+    ...[500, 1000, 2000, 3000].map((k) => [`w${k}`, `단어 ${k.toLocaleString()}개`, st.have >= k, `${Math.min(st.have, k).toLocaleString()}/${k.toLocaleString()}`]),
+    ['gram', '문법 만화 완주', n > 0 && read >= n, `${read}/${n}장`],
+    ['diag', '첫 진단', dl.length > 0, dl.length ? '완료' : '아직'],
+    ['grow', '진단 점수 향상', grew, grew ? '완료' : dl.length > 1 ? '다음 진단에서' : '두 번째 진단에서'],
+  ].filter((b) => artOf('badge', b[0]));
+  const got = list.filter((b) => b[2]).length;
+  return html`
+    <section class="card">
+      <div class="card__top">
+        <h2>배지</h2>
+        <p class="count"><b>${got}</b> / ${list.length}</p>
+      </div>
+      <ul class="badges">
+        ${list.map(([id, name, on, prog]) => html`
+          <li class="${on ? 'is-on' : ''}">
+            <img src="${artOf('badge', id)}" alt="" loading="lazy" decoding="async">
+            <b>${name}</b>
+            <span>${on ? '받음' : prog}</span>
+          </li>`)}
+      </ul>
+      <p class="fine">경쟁이나 벌점은 없습니다. 쌓인 만큼 색이 들어옵니다.</p>
+    </section>`;
+}
+
 const md = (key) => `${Number(key.slice(5, 7))}/${Number(key.slice(8, 10))}`;
 
 export function meView(root) {
@@ -58,6 +92,8 @@ export function meView(root) {
           ${weekRow(att)}
           <p class="fine">이번 주 ${att.weekCount} / 5일${att.streak > 1 ? ` · ${att.streak}일째 이어 가는 중` : ''} · 주 2일은 쉬어도 이어집니다.</p>
         </section>
+
+        ${badges(att, st, dl)}
 
         <section class="card">
           <h2>단어</h2>

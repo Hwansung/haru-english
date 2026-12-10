@@ -1,0 +1,74 @@
+{
+  "id": "d6",
+  "items": [
+    {
+      "who": "mike",
+      "q": "Where were you born, Jun?",
+      "qko": "준은 어디서 태어났어요?",
+      "cue": "서울에서 태어났다고 대답하세요.",
+      "model": ["I was born in Seoul."],
+      "need": [
+        { "re": "\\bi was born\\b", "tip": "'태어났다'는 수동태 was born으로 말합니다: I was born …" },
+        { "re": "\\bin (seoul|soul)\\b", "tip": "'어디서'를 뒤에 붙이세요: in Seoul" }
+      ],
+      "wrong": ["I born in Seoul.", "I am born in Seoul.", "Seoul."]
+    },
+    {
+      "who": "mike",
+      "q": "What happened to your bag?",
+      "qko": "가방에 무슨 일이 있었어요?",
+      "cue": "가방을 도둑맞았다고 대답하세요. (My bag으로 시작)",
+      "model": ["My bag was stolen.", "It was stolen.", "My bag was stolen at the cafe."],
+      "need": [
+        { "re": "\\b(bag|it) (was|got) stolen\\b", "tip": "가방은 당한 쪽이므로 be + 세 번째 모양으로 말합니다: My bag was stolen." }
+      ],
+      "wrong": ["My bag stole.", "My bag was steal.", "My bag stolen.", "Stolen."]
+    },
+    {
+      "who": "sarah",
+      "q": "Is the report finished?",
+      "qko": "보고서는 끝났어요?",
+      "cue": "아니요, 아직 끝나지 않았다고 대답하세요. (It으로 시작)",
+      "model": ["No, it isn't finished yet.", "No, it's not finished yet.", "It is not finished yet."],
+      "need": [
+        { "re": "\\b(it|report) (isn't|is not|wasn't|was not) finished\\b|\\bit's not finished\\b", "tip": "수동태 부정은 be 뒤에 not을 붙입니다: It isn't finished yet." }
+      ],
+      "wrong": ["No, it not finished yet.", "No, it doesn't finished yet.", "It isn't finish yet.", "No."]
+    },
+    {
+      "who": "sarah",
+      "q": "This is a great report. Who wrote it?",
+      "qko": "훌륭한 보고서네요. 누가 썼어요?",
+      "cue": "It으로 시작해서 '마이크에 의해 쓰였다'고 대답하세요.",
+      "model": ["It was written by Mike.", "The report was written by Mike."],
+      "need": [
+        { "re": "\\bwas written\\b", "tip": "be + 세 번째 모양으로 말하세요. write의 세 번째 모양은 written입니다: It was written …" },
+        { "re": "\\bby mike\\b", "tip": "한 사람은 끝에 by를 붙여 말합니다: by Mike" }
+      ],
+      "wrong": ["It was wrote by Mike.", "It written by Mike.", "It was written Mike.", "Mike."]
+    },
+    {
+      "who": "sarah",
+      "q": "When can I see the report?",
+      "qko": "보고서는 언제 볼 수 있어요?",
+      "cue": "보고서는 내일 보내질 거라고 대답하세요. (The report로 시작)",
+      "model": ["The report will be sent tomorrow.", "It will be sent tomorrow.", "It'll be sent tomorrow."],
+      "need": [
+        { "re": "(\\bwill|'ll) be sent\\b", "tip": "앞으로 당할 일은 will be + 세 번째 모양입니다: It will be sent." },
+        { "re": "\\btomorrow\\b", "tip": "'언제'를 맨 뒤에 붙이세요: … tomorrow" }
+      ],
+      "wrong": ["The report will sent tomorrow.", "The report will be send tomorrow.", "Tomorrow."]
+    },
+    {
+      "who": "mike",
+      "q": "Sarah was out sick this morning.",
+      "qko": "사라가 오늘 아침에 아파서 못 나왔어요.",
+      "cue": "그래서 회의가 취소되었는지 물어보세요. (Was로 시작)",
+      "model": ["Was the meeting canceled?", "So was the meeting canceled?", "Was the morning meeting canceled?"],
+      "need": [
+        { "re": "\\bwas (the |our |this |today's )?(morning )?meeting cancell?ed\\b", "tip": "수동태 질문은 be를 주어 앞으로 보냅니다: Was the meeting canceled?" }
+      ],
+      "wrong": ["The meeting canceled?", "Did the meeting canceled?", "Was the meeting cancel?", "The meeting was canceled?"]
+    }
+  ]
+}

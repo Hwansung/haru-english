@@ -1,0 +1,142 @@
+{
+  "id": "d1",
+  "track": "expand",
+  "unit": 1,
+  "title": "문장의 다섯 틀 ①",
+  "sub": "1형식 · 2형식 · 3형식",
+  "place": "뉴욕 사무소",
+  "hook": "낱말은 다 맞는데 왜 못 알아들을까? 동사가 고르는 식판이 따로 있다.",
+  "panels": [
+    {
+      "art": "아침 햇살이 드는 뉴욕 사무소. 동료 마이크(30대 남성, 짧은 수염, 체크 셔츠)가 눈 밑이 거뭇한 얼굴로 크게 하품하며 종이컵 커피를 들고 들어온다. 자리에 앉아 있던 준이 걱정스러운 눈으로 올려다본다. 준의 책상 위에 노란 자명종 시계가 놓여 있다.",
+      "ph": "office|mike|jun:face-worried",
+      "cap": "출장 둘째 주 월요일 아침, 뉴욕 사무소.",
+      "lines": [
+        { "who": "mike", "en": "Morning, Jun. The weekend was too short.", "ko": "좋은 아침이에요, 준. 주말이 너무 짧았어요." },
+        { "who": "jun", "ko": "(마이크가 엄청 피곤해 보이네. 한마디 건네야지.)", "think": true }
+      ]
+    },
+    {
+      "art": "준이 마이크를 손으로 가리키며 다정하게 말한다. 마이크는 어리둥절한 얼굴로 몸을 돌려 자기 등 뒤를 두리번거린다. 마이크의 머리 위에 커다란 물음표와, 무언가를 쳐다보는 눈 모양 아이콘이 떠 있다.",
+      "ph": "office|jun:front|mike",
+      "lines": [
+        { "who": "jun", "en": "Mike, you look tiredly.", "ko": "마이크, 피곤해 보여요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Tiredly? I look at… what?", "ko": "피곤하게요? 제가 뭘… 쳐다본다고요?" }
+      ]
+    },
+    {
+      "art": "마이크가 고개를 갸웃하다가 휴대전화 화면의 타코 사진을 준에게 내민다. 준은 엄지를 들고 활짝 웃으며 대답하지만, 마이크는 한쪽 눈썹을 올리고 입꼬리가 어색하게 굳어 있다. 두 사람 사이에 작은 물음표가 떠 있다.",
+      "ph": "office|mike|jun:face-happy",
+      "lines": [
+        { "who": "mike", "en": "Anyway, how about tacos for lunch?", "ko": "아무튼, 점심에 타코 어때요?" },
+        { "who": "jun", "en": "It sounds well.", "ko": "좋은데요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Uh… is that a yes?", "ko": "어… 좋다는 거죠?" }
+      ]
+    },
+    {
+      "art": "준의 책상 위 노란 자명종 시계가 덜컹거리며 팔다리를 펴고 로봇 틱으로 변신해 폴짝 뛰어오른다. 준은 머리를 긁적이며 당황한 얼굴로 틱을 바라본다. 뒤쪽에서는 마이크가 고개를 갸웃거리며 자기 자리로 걸어간다.",
+      "ph": "office|tick:jump|jun:face-puzzled",
+      "lines": [
+        { "who": "jun", "ko": "낱말은 다 맞게 쓴 것 같은데, 왜 못 알아듣지?" },
+        { "who": "tick", "ko": "잠깐! 낱말이 아니라 틀을 잘못 골랐어. 영어는 동사가 문장의 틀을 고르거든." }
+      ]
+    },
+    {
+      "art": "상상 속의 환한 구내식당 배식대. 요리사 모자를 쓴 틱이 배식대 뒤에 서 있고, 배식대 위에 모양이 다른 빈 식판 세 개가 나란히 놓여 있다. 첫째 식판은 칸이 하나뿐이고, 둘째 식판은 칸 옆에 등호 무늬가 새겨진 칸이 하나 더 있고, 셋째 식판은 칸 옆에 화살표가 꽂히는 칸이 하나 더 있다. 준이 줄 맨 앞에 서서 식판을 들여다본다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "문장은 식판이야. 주어가 줄을 서면, 동사가 자기한테 맞는 식판을 골라 줘." },
+        { "who": "tick", "ko": "식판마다 칸이 달라. 학교에서는 이 식판을 '문장의 형식'이라고 불러. 오늘은 세 개만 보자." }
+      ]
+    },
+    {
+      "art": "상상 속 배식대. 칸이 하나뿐인 작은 식판을 준이 두 손으로 들고 있다. 하나뿐인 칸에는 힘차게 돌아가는 톱니바퀴가 담겨 있다. 식판 바깥 옆에는 작은 종지 하나가 따로 놓여 있고, 그 안에 지도 핀 모양 장식이 들어 있다. 틱이 국자로 종지를 가리킨다.",
+      "ph": "idea|tick:point-l|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "첫째 식판은 칸이 하나야. 주어 뒤에 동사만 담으면 끝이지. 이게 1형식이야. The meeting started." },
+        { "who": "tick", "ko": "start, work, arrive가 이 식판을 골라. 장소나 때는 식판 밖에 곁들이는 말이라서 형식을 안 바꿔." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "주어"], ["work", "동사"], ["in Seoul", "곁들이는 말 (어디서)"]], "ko": "나는 서울에서 일한다 (1형식)" }
+    },
+    {
+      "art": "상상 속 배식대. 칸이 두 개인 식판. 두 칸 사이에 커다란 등호 무늬가 새겨져 있다. 식판을 든 사람 인형이 왼쪽에 서 있고, 등호 옆 칸에는 그 인형과 똑같이 생긴 작은 인형이 축 늘어져 하품하는 모습으로 담겨 있다. 식판 밖 바닥에는 무언가를 쳐다보는 눈 모양 장식이 가위표와 함께 떨어져 있다. 준이 손뼉을 친다.",
+      "ph": "idea|tick:stand|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "둘째 식판에는 등호 칸이 있어. 거기 담는 말이 보어(주어를 설명하는 말)야. 이게 2형식이야." },
+        { "who": "tick", "ko": "be 말고 look, feel, sound, seem, become, get도 이 식판을 골라. 등호 칸에는 형용사를 담아." },
+        { "who": "jun", "ko": "tiredly는 부사라서 등호 칸에 안 맞았구나. 그래서 마이크가 '쳐다본다'로 들은 거고!" }
+      ],
+      "after": { "type": "formula", "slots": [["You", "주어"], ["look", "동사"], ["tired", "보어 (You = tired)"]], "ko": "너는 피곤해 보인다 (2형식)" }
+    },
+    {
+      "art": "상상 속 배식대. 칸이 두 개인 식판인데 이번에는 두 칸 사이에 등호가 없고, 앞 칸의 톱니바퀴에서 뒤 칸으로 굵은 화살표가 뻗어 있다. 뒤 칸에는 돌돌 말린 설계도 두루마리가 담겨 있다. 식판 밖에는 화살표를 가로막는 작은 울타리 조각이 가위표와 함께 치워져 있다. 틱이 화살표를 따라 손가락을 움직인다.",
+      "ph": "idea|tick:point-r|jun:listen",
+      "lines": [
+        { "who": "tick", "ko": "셋째 식판에는 목적어 칸이 있어. 동사의 동작이 목적어에 바로 닿는 거야. 이게 3형식이야." },
+        { "who": "tick", "ko": "like, have, discuss가 이 식판을 골라. discuss는 '~을 의논하다'라서 about 없이 바로 목적어를 담아." }
+      ],
+      "after": { "type": "formula", "slots": [["I", "주어"], ["like", "동사"], ["this plan", "목적어 (I ≠ this plan)"]], "ko": "나는 이 계획이 마음에 든다 (3형식)" }
+    },
+    {
+      "art": "다시 뉴욕 사무소. 준이 마이크의 자리로 다가가 걱정스러운 얼굴로 말을 건넨다. 마이크는 이제야 알아들었다는 듯 환하게 웃으며 손으로 눈을 비비고 하품을 한다. 마이크의 머리 위 생각 구름 속에 한밤중의 텔레비전과 축구공이 그려져 있다. 준의 어깨 위에 작은 틱이 앉아 있다.",
+      "ph": "office|jun:front|mike|tick:face-smile",
+      "cap": "식판을 다시 골라서.",
+      "lines": [
+        { "who": "jun", "en": "Mike, you *look tired*. Are you okay?", "ko": "마이크, 피곤해 보여요. 괜찮아요?", "fix": true },
+        { "who": "mike", "en": "Oh, tired! Yeah, I *feel sleepy*. The game *ended* late.", "ko": "아, 피곤하다고요! 네, 졸려요. 경기가 늦게 끝났거든요." }
+      ]
+    },
+    {
+      "art": "마이크가 다시 휴대전화의 타코 사진을 내밀고, 준은 눈을 반짝이며 두 손 엄지를 든다. 이번에는 마이크도 활짝 웃으며 준과 주먹을 맞댄다. 준의 어깨 위 틱이 작은 등호 무늬 식판을 머리 위로 들어 보인다.",
+      "ph": "office|mike|jun:face-happy|tick:face-happy",
+      "lines": [
+        { "who": "mike", "en": "So… tacos for lunch?", "ko": "그래서… 점심은 타코 어때요?" },
+        { "who": "jun", "en": "That *sounds good*! I *like tacos*.", "ko": "좋아요! 저 타코 좋아해요.", "fix": true },
+        { "who": "tick", "ko": "sound도 등호 식판이야. well은 부사라서 안 되고, 형용사 good을 담아야 해." }
+      ]
+    },
+    {
+      "art": "오후의 유리벽 회의실 앞 복도. 매니저 사라(40대 여성, 곱슬머리, 남색 정장)가 서류철을 안고 준에게 묻는다. 준은 자신 있는 얼굴로 대답하며 한 손으로 서류를 가리킨다. 준의 뒤에서 마이크가 타코 포장 봉지를 든 채 고개를 끄덕인다.",
+      "ph": "meeting|sarah|jun:face-proud|mike",
+      "cap": "점심을 먹고 난 오후.",
+      "lines": [
+        { "who": "sarah", "en": "Did you and Mike talk about the new plan?", "ko": "마이크와 새 계획 이야기 좀 했어요?" },
+        { "who": "jun", "en": "Yes. We *discussed the plan* at lunch.", "ko": "네. 점심 때 그 계획을 의논했어요.", "fix": true },
+        { "who": "tick", "ko": "discuss about이라고 안 했네! 목적어 칸에 the plan을 바로 담았어." }
+      ],
+      "after": { "type": "formula", "slots": [["We", "주어"], ["discussed", "동사"], ["the plan", "목적어"], ["at lunch", "곁들이는 말 (언제)"]], "ko": "우리는 점심 때 그 계획을 의논했다 (3형식)" }
+    },
+    {
+      "art": "해 질 무렵의 뉴욕 사무소. 마이크가 책상에 턱을 괴고 또 하품을 하고, 준이 웃으며 커피가 든 종이컵을 건넨다. 준의 책상 위에서 틱이 빈 식판 세 개를 탑처럼 쌓아 들고 빙글 돈다. 틱의 등 뒤로 더 큰 식판 두 개의 그림자가 어른거린다.",
+      "ph": "office|mike|jun:face-happy|tick:spin",
+      "cap": "다음 장: 식판에 칸이 하나 더 붙는다. 4형식과 5형식.",
+      "lines": [
+        { "who": "jun", "en": "Mike, you still *look sleepy*.", "ko": "마이크, 아직도 졸려 보여요.", "fix": true },
+        { "who": "mike", "en": "Do I? I *need coffee*. Thanks, Jun!", "ko": "그래요? 커피가 필요해요. 고마워요, 준!" },
+        { "who": "tick", "ko": "칸 하나, 등호 칸, 목적어 칸. 동사가 식판을 고른다는 것만 기억해!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "동사가 문장의 틀(형식)을 고른다. 동사만으로 끝나면 1형식, 주어를 설명하는 보어가 오면 2형식, 목적어가 오면 3형식이다.",
+    "rows": [
+      { "en": "The meeting *started*.", "ko": "회의가 시작됐다.", "note": "1형식: 주어 + 동사" },
+      { "en": "I *work* in Seoul.", "ko": "나는 서울에서 일한다.", "note": "1형식: 주어 + 동사 (in Seoul은 곁들이는 말이라 형식에 안 들어간다)" },
+      { "en": "You look *tired*.", "ko": "너는 피곤해 보인다.", "note": "2형식: 주어 + 동사 + 보어. 보어 자리에는 형용사 (tiredly ✗)" },
+      { "en": "That sounds *good*.", "ko": "그거 좋게 들린다. (좋아요.)", "note": "2형식: look, feel, sound, seem, become, get + 형용사 (well ✗)" },
+      { "en": "*Do* I look tired?", "ko": "나 피곤해 보여?", "note": "2형식의 질문: 틀은 그대로 두고 앞에 Do만 놓는다" },
+      { "en": "I like *this plan*.", "ko": "나는 이 계획이 마음에 든다.", "note": "3형식: 주어 + 동사 + 목적어" },
+      { "en": "We discussed *the plan*.", "ko": "우리는 그 계획을 의논했다.", "note": "3형식: discuss는 about 없이 목적어를 바로 (discuss about ✗)" }
+    ],
+    "tips": [
+      "보어와 목적어 가리기: 주어와 등호(=)로 이어지면 보어, 아니면 목적어입니다. You look tired(You = tired)는 2형식, I like tacos(I ≠ tacos)는 3형식.",
+      "'피곤해 보인다, 좋게 들린다'는 한국어로 '~하게'라서 부사를 쓰기 쉽지만 영어는 형용사를 씁니다. 부정과 질문에서도 같습니다: You don't look tired. / Do I look tired?",
+      "discuss처럼 한국어의 '~에, ~에 대해' 때문에 전치사를 붙이기 쉬운 3형식 동사: attend the meeting(회의에 참석하다), enter the room(방에 들어가다), answer the question(질문에 답하다)."
+    ]
+  },
+  "quiz": [
+    { "q": "빈칸에 알맞은 것은? You look ___ today.", "o": ["happily", "happy", "happiness"], "a": 1, "why": "look은 2형식 동사라서 보어 자리에 주어를 설명하는 형용사 happy가 옵니다." },
+    { "q": "바르게 쓴 문장은?", "o": ["We discussed the plan.", "We discussed about the plan.", "We discussed to the plan."], "a": 0, "why": "discuss는 3형식 동사라서 전치사 없이 목적어 the plan을 바로 받습니다." },
+    { "q": "다음 중 2형식(주어 + 동사 + 보어) 문장은?", "o": ["The meeting started.", "I like this plan.", "That sounds good."], "a": 2, "why": "That = good으로 주어를 설명하므로 2형식이고, 나머지는 차례로 1형식과 3형식입니다." }
+  ]
+}

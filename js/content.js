@@ -12,6 +12,7 @@ export const content = {
   diagForms: {},
   listen: null,
   comics: [],
+  art: { cover: new Set(), bg: new Set(), scene: new Set(), badge: new Set(), map: false },
   comicById: new Map(),
   speakById: new Map(),
   audioChunks: new Set(),
@@ -23,9 +24,19 @@ async function getJSON(url) {
   return res.json();
 }
 
+const TRACK_ORDER = ['tense', 'basic', 'expand'];
+export const TRACK_NAME = { tense: '시제', basic: '기초', expand: '넓히기' };
+
+// 덧붙인 그림이 있으면 주소를, 없으면 null을 돌려준다. kind: cover | bg | scene | badge
+export function artOf(kind, name) {
+  return content.art[kind]?.has(name) ? `img/${kind}/${name}.webp` : null;
+}
+
 export async function loadContent() {
   const idx = await getJSON('data/index.json');
   content.index = idx;
+  const a = idx.art || {};
+  content.art = { cover: new Set(a.cover || []), bg: new Set(a.bg || []), scene: new Set(a.scene || []), badge: new Set(a.badge || []), map: !!a.map };
   content.audioChunks = new Set(idx.audio?.words || []);
 
   const lists = await Promise.all(
@@ -62,8 +73,8 @@ export async function loadContent() {
     (idx.comics || []).map((m) => getJSON(`data/comics/${m.id}.json`).then((c) => ({ ...c, artSet: new Set(m.art || []), hasAudio: !!m.audio })).catch(() => null)),
   );
   // 시제 갈래(c)가 먼저, 기초 문법 갈래(b)가 다음
-  const rank = (c) => (c.track === 'basic' ? 100 : 0) + c.unit;
-  content.comics = comics.filter(Boolean).map((c) => ({ ...c, label: `${c.track === 'basic' ? '기초' : '시제'} ${c.unit}장` })).sort((a, b) => rank(a) - rank(b));
+  const rank = (c) => (TRACK_ORDER.indexOf(c.track || 'tense')) * 100 + c.unit;
+  content.comics = comics.filter(Boolean).map((c) => ({ ...c, label: `${TRACK_NAME[c.track || 'tense']} ${c.unit}장` })).sort((a, b) => rank(a) - rank(b));
   content.comicById = new Map(content.comics.map((c) => [c.id, c]));
 
   // 말로 대답하기: 만화가 공개된 장만

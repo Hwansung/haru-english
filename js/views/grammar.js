@@ -1,7 +1,7 @@
 // 문법 만화: 일곱 장의 지도, 만화 읽기, 한 장 정리
 import { html, render, raw, on, dayKey } from '../util.js';
 import { state, save } from '../store.js';
-import { content, comicAudio, comicArt } from '../content.js';
+import { content, comicAudio, comicArt, artOf } from '../content.js';
 import { markPiece, attended, grammarStatus } from '../logic.js';
 import { say, stopAudio } from '../audio.js';
 import { char } from '../tick.js';
@@ -133,7 +133,23 @@ function summaryCard(c) {
 const TRACKS = [
   { key: 'tense', title: '시제: 언제 일어난 일인가', sub: '준의 출장길을 따라 끝난 일, 지금 하는 일, 앞으로 할 일을 구분합니다.' },
   { key: 'basic', title: '기초 문법: 문장은 어떻게 생겼나', sub: '주어, 동사, 목적어 같은 문장의 재료와 낱말의 종류를 알아봅니다.' },
+  { key: 'expand', title: '문장 넓히기: 5형식과 중요 문법', sub: '문장의 다섯 가지 틀, 조동사, to와 -ing, 수동태, 비교, 관계대명사를 뉴욕 출장 둘째 주 이야기로 익힙니다.' },
 ];
+const cover = (name, cls) => { const src = artOf('cover', name); return src ? html`<img class="${cls}" src="${src}" alt="" loading="lazy" decoding="async">` : ''; };
+
+// 시제 갈래의 출장 지도: 그림 위 일곱 정거장 자리에 번호를 얹는다 (자리: 왼쪽 %, 위 %)
+const STOPS = [[15, 87.2], [58.3, 71.3], [30.2, 59.1], [71.2, 44.7], [24.4, 33.2], [66, 25.4], [77.5, 17.4]];
+function tripMap(list, done, next) {
+  if (!content.art.map || list.length !== STOPS.length) return '';
+  return html`
+    <details class="tmap">
+      <summary>출장 지도 보기 <small>서울에서 뉴욕까지 ${list.filter((c) => done[c.id]).length} / ${list.length} 정거장</small></summary>
+      <div class="tmap__pic">
+        <img src="img/map.webp" alt="서울에서 뉴욕까지 일곱 정거장이 이어진 길" loading="lazy" decoding="async">
+        ${list.map((c, i) => html`<a class="tmap__stop ${done[c.id] ? 'is-done' : ''} ${next && next.id === c.id ? 'is-next' : ''}" style="left:${STOPS[i][0]}%;top:${STOPS[i][1]}%" href="#/grammar/read/${c.id}" aria-label="${c.unit}장 ${c.title}">${c.unit}</a>`)}
+      </div>
+    </details>`;
+}
 
 // ---------- 지도 ----------
 export function grammarView(root) {
@@ -142,7 +158,7 @@ export function grammarView(root) {
   render(root, html`
     <header class="page-head">
       <h1>문법 만화</h1>
-      <p>만화로 먼저 이해하고, 한 장 정리는 필요할 때 꺼내 보세요. 두 갈래 중 어느 쪽부터 읽어도 됩니다.</p>
+      <p>만화로 먼저 이해하고, 한 장 정리는 필요할 때 꺼내 보세요. 어느 갈래부터 읽어도 되지만, 문장 넓히기는 앞의 두 갈래를 읽은 뒤가 쉽습니다.</p>
     </header>
 
     ${TRACKS.map((t) => {
@@ -150,8 +166,10 @@ export function grammarView(root) {
       if (!list.length) return '';
       return html`
     <section class="track">
+      ${cover(t.key, 'track__art')}
       <h2 class="track__title">${t.title} <small>${list.filter((c) => done[c.id]).length}/${list.length}</small></h2>
       <p class="fine">${t.sub}</p>
+      ${t.key === 'tense' ? tripMap(list, done, gs.next) : ''}
     <ol class="route">
       ${list.map((c) => {
         const isDone = !!done[c.id];
@@ -160,10 +178,12 @@ export function grammarView(root) {
           <li class="station ${isDone ? 'is-done' : ''} ${isNext ? 'is-next' : ''}">
             <span class="station__no" aria-hidden="true">${c.unit}</span>
             <div class="station__body">
+              ${cover(c.id, 'station__art')}
               <p class="station__place">${c.place}</p>
               <h2>${c.title}</h2>
               <p class="station__sub">${c.sub}</p>
               <p class="fine">${c.hook}</p>
+              ${c.artSet.size ? '' : html`<p class="fine">그림은 준비 중입니다. 지금은 캐릭터 임시 그림으로 읽을 수 있어요.</p>`}
               <div class="row">
                 <a class="btn ${isNext ? '' : 'btn--ghost'}" href="#/grammar/read/${c.id}">${isDone ? '다시 읽기' : '만화 읽기'}</a>
                 <a class="btn btn--ghost" href="#/grammar/sum/${c.id}">한 장 정리</a>
@@ -210,10 +230,11 @@ export function grammarRead(root, id) {
       <button class="runbar__close" data-act="ko" aria-pressed="true">해석 켬</button>
     </div>
     <article class="comic">
+      ${cover(c.id, 'cover__art')}
       <header class="cover">
         <p class="cover__no">${c.unit}<small>장</small></p>
         <div>
-          <p class="cover__place">${c.track === 'basic' ? '기초 문법' : '시제'} · ${c.place}</p>
+          <p class="cover__place">${{ tense: '시제', basic: '기초 문법', expand: '문장 넓히기' }[c.track || 'tense']} · ${c.place}</p>
           <h1>${c.title}</h1>
           <p class="cover__sub">${c.sub}</p>
         </div>

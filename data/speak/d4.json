@@ -1,0 +1,83 @@
+{
+  "id": "d4",
+  "items": [
+    {
+      "who": "sarah",
+      "q": "Can Mike drive?",
+      "qko": "마이크가 운전할 수 있어요?",
+      "cue": "그는 운전할 수 있다고 문장으로 대답하세요.",
+      "model": ["Yes, he can drive.", "He can drive.", "Yes, Mike can drive."],
+      "need": [
+        { "re": "\\b(he|mike) can drive\\b", "tip": "can 뒤에 동사를 그대로 붙이세요: He can drive." }
+      ],
+      "avoid": [
+        { "re": "\\bcans\\b|\\bcan to\\b", "tip": "can에는 -s도 to도 붙이지 않습니다: He can drive." }
+      ],
+      "wrong": ["He cans drive.", "He can drives.", "He can to drive.", "Yes."]
+    },
+    {
+      "who": "staff",
+      "q": "Good evening. Welcome to our restaurant.",
+      "qko": "안녕하세요. 저희 식당에 오신 것을 환영합니다.",
+      "cue": "여기 앉아도 되는지 물어보세요.",
+      "model": ["Can I sit here?", "Could I sit here?", "May I sit here?", "Hi. Can I sit here, please?"],
+      "need": [
+        { "re": "\\b(can|could|may) i sit\\b", "tip": "질문은 조동사를 앞으로 보내세요: Can I sit here?" }
+      ],
+      "wrong": ["I can sit here?", "Can I to sit here?", "Sit here."]
+    },
+    {
+      "who": "mike",
+      "q": "I'm so tired today.",
+      "qko": "오늘 너무 피곤해요.",
+      "cue": "일찍 집에 가는 게 좋겠다고 충고하세요.",
+      "model": ["You should go home early.", "You should go home early today.", "I think you should go home early."],
+      "need": [
+        { "re": "\\byou should go\\b", "tip": "충고는 should + 동사 그대로입니다: You should go …" },
+        { "re": "\\bgo (back )?home\\b", "tip": "'집에 가다'는 go home입니다: You should go home early." }
+      ],
+      "wrong": ["You should to go home early.", "You should going home early.", "Go home."]
+    },
+    {
+      "who": "sarah",
+      "q": "Do we need umbrellas tomorrow?",
+      "qko": "내일 우산이 필요할까요?",
+      "cue": "내일 비가 올지도 모른다고 대답하세요.",
+      "model": ["It might rain tomorrow.", "Yes, it might rain tomorrow.", "It may rain tomorrow.", "Maybe. It might rain."],
+      "need": [
+        { "re": "\\bit (might|may) rain\\b", "tip": "'~일지도 모른다'는 might + 동사 그대로입니다: It might rain." }
+      ],
+      "wrong": ["It might rains tomorrow.", "It might to rain tomorrow.", "Maybe."]
+    },
+    {
+      "who": "mike",
+      "q": "Do I have to wear a suit tomorrow?",
+      "qko": "내일 정장을 입어야 해요?",
+      "cue": "아니라고 하고, 정장을 안 입어도 된다고 대답하세요.",
+      "model": ["No, you don't have to wear a suit.", "No, you do not have to wear a suit.", "You don't have to wear a suit tomorrow."],
+      "need": [
+        { "re": "\\byou (don'?t|do not) have to wear\\b", "tip": "'안 해도 된다'는 don't have to + 동사입니다: You don't have to wear a suit." }
+      ],
+      "avoid": [
+        { "re": "\\bmust not\\b|\\bmustn'?t\\b", "tip": "must not은 '하면 안 된다'(금지)입니다. 안 해도 될 때는 don't have to를 쓰세요." }
+      ],
+      "wrong": ["No, you must not wear a suit.", "You don't must wear a suit.", "No."]
+    },
+    {
+      "who": "mike",
+      "q": "Can I bring my phone into the lab?",
+      "qko": "연구실에 휴대전화를 가지고 들어가도 돼요?",
+      "cue": "안 된다고 하고, 사무실에 두고 가야 한다고 말하세요. (두다: leave)",
+      "model": ["No, you can't. You have to leave it at the office.", "No. You have to leave it at the office.", "You must leave your phone at the office.", "No, you must not. You have to leave it at the office."],
+      "need": [
+        { "re": "\\byou (have to|must) leave\\b", "tip": "'해야 한다'는 have to + 동사 그대로입니다: You have to leave it …" },
+        { "re": "\\b(at|in) (the|our) office\\b", "tip": "'어디에'를 뒤에 붙이세요: … at the office" }
+      ],
+      "avoid": [
+        { "re": "\\bmust to\\b", "tip": "must 뒤에는 to를 넣지 않습니다: You must leave it." },
+        { "re": "\\b(don'?t|do not) have to\\b", "tip": "don't have to는 '안 해도 된다'입니다. 꼭 해야 할 때는 have to를 쓰세요." }
+      ],
+      "wrong": ["You must to leave it at the office.", "You don't have to leave it at the office.", "You have to leaving it at the office.", "No."]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "d4",
+  "track": "expand",
+  "unit": 4,
+  "title": "동사를 돕는 말",
+  "sub": "can · should · have to · must · may · might",
+  "place": "뉴욕 사무소와 고객사 가는 길",
+  "hook": "'안 해도 돼'와 '하면 안 돼'는 전혀 다른 말이다. 동사 앞 색안경이 뜻을 바꾼다.",
+  "panels": [
+    {
+      "art": "오후의 뉴욕 사무소. 매니저 사라(40대 여성, 곱슬머리, 남색 정장)가 준의 자리로 와서 휴대전화를 들어 보인 뒤 다른 손으로 가위표를 그리듯 손을 젓는다. 준은 수첩에 받아 적으며 고개를 끄덕인다. 책상 위에 노란 탁상시계가 놓여 있다.",
+      "ph": "office|sarah|jun:listen",
+      "cap": "고객사 연구실 방문 하루 전.",
+      "lines": [
+        { "who": "sarah", "en": "Tomorrow we're visiting the client's lab.", "ko": "내일 고객사 연구실을 방문해요." },
+        { "who": "sarah", "en": "No phones inside, okay? Please tell Mike.", "ko": "안에는 휴대전화를 못 가지고 들어가요, 알겠죠? 마이크에게 전해 줘요." }
+      ]
+    },
+    {
+      "art": "사라가 자동차 열쇠를 손가락에 걸고 흔들며 묻는다. 준이 자신 있게 대답하자, 사라의 머리 위 생각 구름 속에 동료 마이크(30대 남성, 짧은 수염, 체크 셔츠)가 양팔 가득 통조림 깡통을 안고 운전대 앞에 앉아 있는 모습이 떠오른다. 사라는 고개를 갸웃한다.",
+      "ph": "office|sarah|jun:front",
+      "lines": [
+        { "who": "sarah", "en": "Can Mike drive us there?", "ko": "마이크가 우리를 거기까지 태워다 줄 수 있어요?" },
+        { "who": "jun", "en": "Yes, he cans drive.", "ko": "네, 그는 운전할 수 있어요… 라고 한 건데.", "bad": true },
+        { "who": "sarah", "en": "He… cans? Like, tin cans?", "ko": "캔이요? 깡통 말이에요?" }
+      ]
+    },
+    {
+      "art": "마이크의 책상 앞. 준이 마이크의 휴대전화를 가리키며 말하고, 마이크는 대수롭지 않다는 듯 어깨를 으쓱하며 휴대전화를 바지 주머니에 쏙 넣는다. 준은 뭔가 잘못됐다는 표정으로 손을 뻗는다.",
+      "ph": "office|jun:face-puzzled|mike",
+      "lines": [
+        { "who": "jun", "en": "Mike, you don't have to bring your phone tomorrow.", "ko": "마이크, 내일 휴대전화를 가져오면 안 돼요… 라고 한 건데.", "bad": true },
+        { "who": "mike", "en": "Okay. But I'll bring it anyway, just in case.", "ko": "알겠어요. 그래도 혹시 모르니까 그냥 가져갈게요." }
+      ]
+    },
+    {
+      "art": "마이크가 휘파람을 불며 멀어져 간다. 준의 책상 위 노란 탁상시계가 덜컹거리더니 팔다리가 튀어나오며 로봇 틱으로 변신해 폴짝 뛰어오른다. 틱은 알록달록한 색안경 여러 개를 팔에 걸고 있다. 준은 머리를 감싸 쥔다.",
+      "ph": "office|tick:jump|jun:face-worried",
+      "lines": [
+        { "who": "jun", "ko": "가져오면 안 된다는 말이었는데! 왜 가져온다는 거지?" },
+        { "who": "tick", "ko": "잠깐! don't have to는 '안 해도 돼'야. 가져와도 괜찮다는 말이 돼 버렸어." }
+      ]
+    },
+    {
+      "art": "상상 속의 환한 안경 가게. 진열대에 초록, 파랑, 빨강, 뿌연 회색 렌즈의 색안경이 나란히 걸려 있다. 가게 한가운데에 달리는 자세의 나무 인형이 서 있고, 틱이 초록 색안경을 들어 인형의 눈앞에 대 보인다. 준은 진열대를 신기하게 들여다본다.",
+      "ph": "idea|tick:point-r|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "can, should, must 같은 말을 조동사(동사를 돕는 말)라고 해. 동사 앞에 끼우는 색안경이야." },
+        { "who": "tick", "ko": "같은 동사도 어떤 안경을 끼우느냐에 따라 '할 수 있다', '해야 한다'로 다르게 보여." }
+      ]
+    },
+    {
+      "art": "안경 가게. 초록 색안경을 쓴 나무 인형이 아무 장식 없이 맨몸으로 반듯하게 서 있다. 인형 발밑에는 떼어 낸 리본과 꼬리 장식이 떨어져 있고, 그 옆에 찌그러진 통조림 깡통 하나가 가위표와 함께 놓여 있다. 틱이 인형의 맨몸을 가리킨다.",
+      "ph": "idea|tick:point-l|jun:face-happy",
+      "lines": [
+        { "who": "tick", "ko": "안경을 쓰면 동사는 꾸밈없이 그대로야. 이걸 동사원형이라고 해. -s도 to도 안 붙어." },
+        { "who": "tick", "ko": "안경에도 -s를 안 붙여. 주어가 he여도 can은 그냥 can이야." },
+        { "who": "jun", "ko": "그래서 he cans가 깡통으로 들렸구나!" }
+      ],
+      "after": { "type": "formula", "slots": [["He", "주어"], ["can", "조동사 (할 수 있다)"], ["drive.", "동사원형 (그대로)"]], "ko": "그는 운전할 수 있다" }
+    },
+    {
+      "art": "안경 가게. 나무 인형 세 개가 나란히 서 있다. 초록 안경을 쓴 인형은 두 팔을 번쩍 들고, 파란 안경을 쓴 인형 옆에는 엄지를 든 손 아이콘이 떠 있고, 뿌연 회색 안경을 쓴 인형의 머리 위에는 구름과 물음표가 떠 있다. 틱이 세 인형을 차례로 가리킨다.",
+      "ph": "idea|tick:stand|jun:face-think",
+      "lines": [
+        { "who": "tick", "ko": "초록 안경 can은 '할 수 있다, 해도 된다'. 파란 안경 should는 '하는 게 좋다'야." },
+        { "who": "tick", "ko": "뿌연 안경 may, might는 '~일지도 몰라'. 확실하지 않을 때 써." }
+      ],
+      "after": { "type": "formula", "slots": [["It", "주어"], ["might", "조동사 (~일지도 모른다)"], ["rain", "동사원형"], ["tomorrow.", "언제"]], "ko": "내일 비가 올지도 모른다" }
+    },
+    {
+      "art": "안경 가게. 빨간 안경을 쓴 나무 인형이 둘 있다. 왼쪽 인형 앞에는 굳게 닫힌 문과 커다란 가위표가 있고, 오른쪽 인형 앞에는 활짝 열린 문이 있어 인형이 편안히 의자에 앉아 쉬고 있다. 틱이 두 인형 사이에서 양팔을 벌려 둘을 번갈아 가리킨다.",
+      "ph": "idea|tick:face-wow|jun:face-worried",
+      "lines": [
+        { "who": "tick", "ko": "빨간 안경 have to, must는 '해야 한다'야. 그런데 not이 붙으면 둘이 완전히 갈라져." },
+        { "who": "tick", "ko": "must not은 '하면 안 돼'(금지), don't have to는 '안 해도 돼'(필요 없음)야." },
+        { "who": "jun", "ko": "내가 한 말은 '안 가져와도 돼'였네. 큰일 날 뻔했다!" }
+      ],
+      "after": { "type": "formula", "slots": [["You", "주어"], ["must not", "조동사 (하면 안 된다)"], ["bring", "동사원형"], ["your phone.", "목적어"]], "ko": "휴대전화를 가져오면 안 된다" }
+    },
+    {
+      "art": "사무소 복도. 준이 달려가 마이크를 붙잡고 두 팔로 크게 가위표를 만든다. 마이크는 눈이 휘둥그레져 주머니에서 휴대전화를 꺼내 들고, 다른 손으로 자기 책상 쪽을 가리킨다. 준의 어깨 위에 빨간 색안경을 쓴 작은 틱이 앉아 있다.",
+      "ph": "office|jun:wave|mike|tick:face-smile",
+      "cap": "안경을 바꿔 끼우고, 다시.",
+      "lines": [
+        { "who": "jun", "en": "Mike! You *must not bring* your phone tomorrow.", "ko": "마이크! 내일 휴대전화를 가져오면 안 돼요.", "fix": true },
+        { "who": "mike", "en": "Oh! So I *have to leave* it here?", "ko": "아! 그럼 여기 두고 가야 해요?" },
+        { "who": "jun", "en": "Yes, you *have to leave* it at the office.", "ko": "네, 사무실에 두고 가야 해요.", "fix": true }
+      ]
+    },
+    {
+      "art": "마이크가 자기 체크 셔츠의 목깃을 잡아당기며 넥타이 매는 시늉을 하고 싫은 표정을 짓는다. 준은 웃으며 손을 가볍게 내젓고, 목에 건 사원증을 들어 보인다. 틱은 파란 색안경으로 바꿔 쓰고 고개를 끄덕인다.",
+      "ph": "office|mike|jun:face-happy|tick:face-wink",
+      "lines": [
+        { "who": "mike", "en": "*Do I have to wear* a suit?", "ko": "정장을 입어야 해요?" },
+        { "who": "jun", "en": "No, you *don't have to*. But you *should bring* your ID.", "ko": "아니요, 안 입어도 돼요. 그런데 신분증은 가져오는 게 좋아요.", "fix": true },
+        { "who": "tick", "ko": "질문은 Do I have to…?로 물어. can, should는 Can I…? Should I…?처럼 앞으로 보내고." }
+      ]
+    },
+    {
+      "art": "사라가 다시 자동차 열쇠를 들고 준에게 다가온다. 준이 또박또박 대답하자 사라의 머리 위 생각 구름 속 마이크는 이번에는 깡통 없이 두 손으로 운전대를 잡고 웃고 있다. 사라는 창밖의 먹구름을 가리킨다. 틱은 초록 색안경을 쓰고 엄지를 든다.",
+      "ph": "office|sarah|jun:face-proud|tick:face-happy",
+      "lines": [
+        { "who": "sarah", "en": "So, *can* Mike *drive* tomorrow?", "ko": "그래서, 내일 마이크가 운전할 수 있어요?" },
+        { "who": "jun", "en": "Yes, he *can drive*. *Can I sit* in the front?", "ko": "네, 그는 운전할 수 있어요. 제가 앞자리에 앉아도 돼요?", "fix": true },
+        { "who": "sarah", "en": "Sure. It *might rain*, so we *should leave* early.", "ko": "그럼요. 비가 올지도 모르니까 일찍 출발하는 게 좋겠어요." }
+      ]
+    },
+    {
+      "art": "다음 날 아침, 비 내리는 뉴욕 거리를 달리는 자동차 안. 마이크가 운전대를 잡고, 준은 앞자리에, 사라는 뒷자리에 앉아 있다. 와이퍼가 움직이고 앞길에 차들이 밀려 있다. 계기판 위에 색안경을 쓴 틱이 느긋하게 앉아 있다. 모두 편안히 웃는다.",
+      "ph": "taxi|mike|jun:face-happy|tick:face-wink",
+      "cap": "다음 장: 동사를 명사처럼 쓰기, to + 동사와 동사-ing.",
+      "lines": [
+        { "who": "mike", "en": "Sorry, we *may be* a little late.", "ko": "미안해요, 우리 조금 늦을지도 몰라요." },
+        { "who": "jun", "en": "It's okay. We *don't have to hurry*.", "ko": "괜찮아요. 서두르지 않아도 돼요.", "fix": true },
+        { "who": "tick", "ko": "색안경은 동사 앞에, 동사는 꾸밈없이 그대로. 안경만 바꾸면 뜻이 달라져!" }
+      ]
+    }
+  ],
+  "summary": {
+    "rule": "조동사(can, should, must, may, might)는 동사 앞에 놓고, 그 뒤의 동사는 동사원형 그대로 쓴다. 조동사에는 -s를 붙이지 않는다.",
+    "rows": [
+      { "en": "He *can drive*.", "ko": "그는 운전할 수 있다.", "note": "조동사 can(할 수 있다, 해도 된다) + 동사원형. cans, can drives, can to drive는 틀린다" },
+      { "en": "*Can I sit* here?", "ko": "여기 앉아도 돼요?", "note": "질문은 조동사를 주어 앞으로: Can I…? Should I…?" },
+      { "en": "You *should take* a taxi.", "ko": "택시를 타는 게 좋겠어요.", "note": "should(하는 게 좋다): 충고. 부정은 shouldn't" },
+      { "en": "I *have to go* now.", "ko": "나는 지금 가야 한다.", "note": "have to(해야 한다): he/she는 has to, 질문은 Do I have to…?" },
+      { "en": "You *don't have to hurry*.", "ko": "서두르지 않아도 된다.", "note": "don't have to: 안 해도 된다(필요 없음). 금지가 아니다" },
+      { "en": "You *must not bring* your phone.", "ko": "휴대전화를 가져오면 안 된다.", "note": "must(꼭 해야 한다), must not: 하면 안 된다(금지). must to go는 틀린다" },
+      { "en": "It *might rain* tomorrow.", "ko": "내일 비가 올지도 모른다.", "note": "may / might(~일지도 모른다): 추측. 부정은 might not" }
+    ],
+    "tips": [
+      "조동사 뒤에는 to를 넣지 않습니다. I must go. / You should go. (must to go, should to go는 틀립니다.) have to만 원래 to가 들어 있는 말입니다.",
+      "'하면 안 된다'는 must not, '안 해도 된다'는 don't have to입니다. 둘을 바꾸면 뜻이 정반대가 됩니다.",
+      "일상 대화에서는 금지를 You can't park here.처럼 can't로도 많이 말하고, 의무는 must보다 have to를 더 자주 씁니다."
+    ]
+  },
+  "quiz": [
+    { "q": "빈칸에 알맞은 것은? He ___ drive.", "o": ["cans", "can", "can to"], "a": 1, "why": "조동사에는 -s를 붙이지 않고, 뒤에는 to 없이 동사원형이 바로 옵니다." },
+    { "q": "'여기서 담배를 피우면 안 됩니다'를 바르게 쓴 것은?", "o": ["You don't have to smoke here.", "You should smoke here.", "You must not smoke here."], "a": 2, "why": "금지는 must not이고, don't have to는 '안 해도 된다'는 뜻입니다." },
+    { "q": "바르게 쓴 문장은?", "o": ["I have to go now.", "I must to go now.", "I should to go now."], "a": 0, "why": "must와 should 뒤에는 to 없이 동사원형이 오고, have to는 원래 to가 들어 있는 말입니다." }
+  ]
+}

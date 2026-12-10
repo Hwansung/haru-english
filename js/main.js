@@ -12,6 +12,7 @@ import { grammarView, grammarRead, grammarSum } from './views/grammar.js';
 import { speakView } from './views/speak.js';
 import { quizView } from './views/quiz.js';
 import { listenView, listenPlay } from './views/listen.js';
+import { scenesView } from './views/scenes.js';
 
 const view = document.getElementById('view');
 const tabs = document.getElementById('tabs');
@@ -37,6 +38,7 @@ function match(path) {
   const [a, b, c] = seg;
   if (!a) return { tab: 'home', draw: (el) => homeView(el) };
   if (a === 'words' && b === 'run') return { tab: 'words', run: true, draw: (el) => wordsRun(el, c || 'all') };
+  if (a === 'scenes') return { tab: 'words', run: true, draw: (el) => scenesView(el) };
   if (a === 'words') return { tab: 'words', draw: (el) => wordsView(el) };
   if (a === 'sentence' && b === 'run') return { tab: 'sentence', run: true, draw: (el) => sentenceRun(el, c) };
   if (a === 'sentence') return { tab: 'sentence', draw: (el) => sentenceView(el) };
