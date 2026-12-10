@@ -101,7 +101,7 @@
 {"id":"n0475","w":"health","r":475,"pos":"n","ko":"건강","ex":"Your {health} comes first.","exko":"건강이 제일 중요해요."},
 {"id":"n0476","w":"eat","r":476,"pos":"v","ko":"먹다","ex":"Let's {eat} out tonight.","exko":"오늘 밤엔 외식해요."},
 {"id":"n0477","w":"step","r":477,"pos":"n","ko":"단계, 걸음","ex":"That's the first {step}.","exko":"그게 첫 단계예요."},
-{"id":"n0478","w":"TRUE","r":478,"pos":"adj","ko":"사실인, 참인","ex":"That story isn't {true}.","exko":"그 이야기는 사실이 아니에요."},
+{"id":"n0478","w":"true","r":478,"pos":"adj","ko":"사실인, 참인","ex":"That story isn't {true}.","exko":"그 이야기는 사실이 아니에요."},
 {"id":"n0479","w":"phone","r":479,"pos":"n","ko":"전화, 휴대폰","ex":"I left my {phone} at home.","exko":"휴대폰을 집에 두고 왔어요."},
 {"id":"n0480","w":"themselves","r":480,"pos":"pron","ko":"그들 자신, 직접","ex":"They did it {themselves}.","exko":"그들이 직접 했어요."},
 {"id":"n0481","w":"draw","r":481,"pos":"v","ko":"그리다","ex":"Can you {draw} a map?","exko":"지도를 그려 줄래요?"},

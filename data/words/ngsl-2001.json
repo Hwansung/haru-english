@@ -96,7 +96,7 @@
 {"id":"n2095","w":"crew","r":2095,"pos":"n","ko":"승무원, 팀","ex":"The flight {crew} was very kind.","exko":"승무원들이 아주 친절했어요."},
 {"id":"n2096","w":"phenomenon","r":2096,"pos":"n","ko":"현상","ex":"Fog is a common {phenomenon} here.","exko":"여기서는 안개가 흔한 현상이에요."},
 {"id":"n2097","w":"pupil","r":2097,"pos":"n","ko":"학생, 제자","ex":"She is my best {pupil}.","exko":"그녀는 제 가장 뛰어난 제자예요."},
-{"id":"n2098","w":"FALSE","r":2098,"pos":"adj","ko":"거짓의","ex":"That statement is {false}.","exko":"그 말은 거짓이에요."},
+{"id":"n2098","w":"false","r":2098,"pos":"adj","ko":"거짓의","ex":"That statement is {false}.","exko":"그 말은 거짓이에요."},
 {"id":"n2099","w":"assist","r":2099,"pos":"v","ko":"돕다","ex":"Can I {assist} you with that?","exko":"그 일을 도와드릴까요?"},
 {"id":"n2100","w":"restore","r":2100,"pos":"v","ko":"복구하다","ex":"Can you {restore} my deleted files?","exko":"삭제된 파일을 복구해 줄 수 있어요?"},
 {"id":"n2101","w":"formula","r":2101,"pos":"n","ko":"공식","ex":"I use a simple {formula} in Excel.","exko":"저는 엑셀에서 간단한 공식을 써요."},
