@@ -1,8 +1,9 @@
 // 오프라인 동작을 위한 서비스 워커.
 // 앱 파일과 학습 자료: 인터넷이 되면 새 것을 받고, 안 되면 저장해 둔 것을 쓴다.
 // 음성 파일: 한 번 받은 것은 저장해 두고 그대로 쓴다.
-const APP = 'haru-app-v4';
+const APP = 'haru-app-v5';
 const AUDIO = 'haru-audio-v1';
+const IMG = 'haru-img-v2';   // 그림을 다시 그리면 이 숫자를 올린다
 
 const SHELL = [
   './',
@@ -60,13 +61,13 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const names = await caches.keys();
-    await Promise.all(names.filter((n) => n.startsWith('haru-') && n !== APP && n !== AUDIO).map((n) => caches.delete(n)));
+    await Promise.all(names.filter((n) => n.startsWith('haru-') && n !== APP && n !== AUDIO && n !== IMG).map((n) => caches.delete(n)));
     await self.clients.claim();
   })());
 });
 
-async function audioFirst(request) {
-  const cache = await caches.open(AUDIO);
+async function audioFirst(request, name = AUDIO) {
+  const cache = await caches.open(name);
   const hit = await cache.match(request.url);
   if (hit) return hit;
   // 일부만 달라는 요청(Range)은 저장할 수 없으므로 전체를 받아 저장한다
@@ -98,7 +99,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.includes('/audio/') || url.pathname.includes('/img/')) {
-    event.respondWith(audioFirst(request));
+    event.respondWith(audioFirst(request, url.pathname.includes('/img/') ? IMG : AUDIO));
     return;
   }
   event.respondWith(networkFirst(request));
