@@ -158,7 +158,7 @@ export function quizView(root) {
     render(root, html`
       <section class="panel done">
         <div class="done__stamp is-fresh"><span class="stamp stamp--big">완료</span></div>
-        ${char(score >= total * 0.8 ? 'tick-jump' : 'tick-wave', 96)}
+        ${char(score >= total * 0.8 ? 'tick-party' : 'tick-cheer', 96)}
         <h1 class="panel__title">${score} / ${total}</h1>
         <dl class="facts">
           ${['v', 'g', 'l'].map((p) => html`<div><dt>${PART[p]}</dt><dd>${result[p][0]} <small>/ ${result[p][1]}</small></dd></div>`)}

@@ -300,7 +300,7 @@ export function grammarRead(root, id) {
     const next = content.comics.find((x) => !state.gram.done[x.id]);
     render(root.querySelector('[data-end]'), html`
       <div class="done__stamp is-fresh"><span class="stamp stamp--big">완료</span></div>
-      ${char(score === answers.length ? 'tick-jump' : 'tick-wave', 96)}
+      ${char(score === answers.length ? 'tick-party' : 'tick-cheer', 96)}
       <p class="panel__title">${c.label} 읽기 끝 · ${score} / ${answers.length}</p>
       <p class="panel__sub">${fresh ? '오늘 출석 도장을 찍었어요. ' : ''}${first && next ? `다음 정거장은 ${next.label} '${next.title}'입니다.` : '한 장 정리는 문법 지도에서 언제든 다시 볼 수 있어요.'}</p>
       <div class="stack">
